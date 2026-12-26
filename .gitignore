@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+MUJOCO_LOG.TXT
+outputs/ros_logs/

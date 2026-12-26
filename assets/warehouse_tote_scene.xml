@@ -1,0 +1,239 @@
+<mujoco model="g1_warehouse_tote_scene">
+  <option integrator="implicitfast" timestep="0.002"/>
+
+  <visual>
+    <headlight diffuse="0.45 0.45 0.45" ambient="0.3 0.3 0.3" specular="0.2 0.2 0.2"/>
+    <rgba haze="0.75 0.78 0.82 1"/>
+    <global azimuth="140" elevation="-20" offwidth="1920" offheight="1080"/>
+    <quality shadowsize="4096" offsamples="8"/>
+    <map znear="0.01" shadowclip="4"/>
+  </visual>
+
+  <asset>
+    <model name="g1" file="unitree_g1/g1.xml"/>
+
+    <texture type="skybox" builtin="gradient" rgb1="0.78 0.81 0.85" rgb2="0.55 0.58 0.62" width="512" height="3072"/>
+    <texture type="2d" name="concrete" builtin="flat" rgb1="0.52 0.53 0.55" width="512" height="512"/>
+    <material name="concrete" texture="concrete" reflectance="0.08"/>
+    <material name="rack_upright" rgba="0.12 0.28 0.55 1" specular="0.4" shininess="0.4"/>
+    <material name="rack_beam" rgba="0.92 0.42 0.08 1" specular="0.4" shininess="0.4"/>
+    <material name="rack_shelf" rgba="0.62 0.64 0.66 1" specular="0.3" shininess="0.3"/>
+    <material name="cardboard" rgba="0.72 0.56 0.36 1"/>
+    <material name="cardboard_dark" rgba="0.62 0.47 0.29 1"/>
+    <material name="stock_tote" rgba="0.20 0.36 0.55 1"/>
+    <material name="tote_blue" rgba="0.10 0.32 0.62 1" specular="0.5" shininess="0.5"/>
+    <material name="tote_handle" rgba="0.08 0.08 0.09 1" specular="0.3" shininess="0.3"/>
+    <material name="tote_label" rgba="0.92 0.92 0.90 1"/>
+    <material name="line_yellow" rgba="0.95 0.78 0.10 1"/>
+    <material name="lamp" rgba="1 1 0.95 1" emission="0.8"/>
+  </asset>
+
+  <worldbody>
+    <light name="lamp_0" pos="0.5 0 4.2" dir="0 0 -1" directional="true" diffuse="0.55 0.55 0.55" specular="0.2 0.2 0.2" castshadow="true"/>
+    <light name="lamp_1" pos="4.0 0 3.8" dir="0 0 -1" diffuse="0.4 0.4 0.4" castshadow="false"/>
+    <light name="lamp_2" pos="-3.0 0 3.8" dir="0 0 -1" diffuse="0.4 0.4 0.4" castshadow="false"/>
+
+    <geom name="floor" type="plane" size="12 6 0.05" material="concrete"/>
+    <geom name="aisle_line_left" type="box" size="12 0.04 0.001" pos="0 0.78 0.001" material="line_yellow" contype="0" conaffinity="0"/>
+    <geom name="aisle_line_right" type="box" size="12 0.04 0.001" pos="0 -0.78 0.001" material="line_yellow" contype="0" conaffinity="0"/>
+
+    <geom name="ceiling_lamp_0" type="box" size="0.6 0.12 0.02" pos="0.5 0 4.0" material="lamp" contype="0" conaffinity="0"/>
+    <geom name="ceiling_lamp_1" type="box" size="0.6 0.12 0.02" pos="4.0 0 4.0" material="lamp" contype="0" conaffinity="0"/>
+    <geom name="ceiling_lamp_2" type="box" size="0.6 0.12 0.02" pos="-3.0 0 4.0" material="lamp" contype="0" conaffinity="0"/>
+
+    <attach model="g1" body="pelvis" prefix=""/>
+
+    <body name="tote" pos="0.38 0 0.83">
+      <freejoint name="tote_freejoint"/>
+      <inertial pos="0 0 -0.01" mass="3.0" diaginertia="0.045 0.055 0.075"/>
+      <geom name="tote_bottom" type="box" size="0.19 0.17 0.008" pos="0 0 -0.122" material="tote_blue"/>
+      <geom name="tote_wall_front" type="box" size="0.008 0.17 0.13" pos="0.182 0 0" material="tote_blue"/>
+      <geom name="tote_wall_back" type="box" size="0.008 0.17 0.13" pos="-0.182 0 0" material="tote_blue"/>
+      <geom name="tote_wall_left" type="box" size="0.19 0.008 0.13" pos="0 0.162 0" material="tote_blue"/>
+      <geom name="tote_wall_right" type="box" size="0.19 0.008 0.13" pos="0 -0.162 0" material="tote_blue"/>
+      <geom name="tote_rim_front" type="box" size="0.014 0.176 0.010" pos="0.182 0 0.125" material="tote_blue" contype="0" conaffinity="0"/>
+      <geom name="tote_rim_back" type="box" size="0.014 0.176 0.010" pos="-0.182 0 0.125" material="tote_blue" contype="0" conaffinity="0"/>
+      <geom name="tote_rim_left" type="box" size="0.19 0.014 0.010" pos="0 0.162 0.125" material="tote_blue" contype="0" conaffinity="0"/>
+      <geom name="tote_rim_right" type="box" size="0.19 0.014 0.010" pos="0 -0.162 0.125" material="tote_blue" contype="0" conaffinity="0"/>
+      <geom name="tote_label" type="box" size="0.001 0.06 0.035" pos="0.191 0 0.0" material="tote_label" contype="0" conaffinity="0"/>
+
+      <geom name="left_handle_bar" type="box" size="0.075 0.011 0.011" pos="0 0.215 0.075" material="tote_handle"/>
+      <geom name="left_handle_post_front" type="box" size="0.011 0.024 0.011" pos="0.075 0.186 0.075" material="tote_handle"/>
+      <geom name="left_handle_post_back" type="box" size="0.011 0.024 0.011" pos="-0.075 0.186 0.075" material="tote_handle"/>
+      <geom name="right_handle_bar" type="box" size="0.075 0.011 0.011" pos="0 -0.215 0.075" material="tote_handle"/>
+      <geom name="right_handle_post_front" type="box" size="0.011 0.024 0.011" pos="0.075 -0.186 0.075" material="tote_handle"/>
+      <geom name="right_handle_post_back" type="box" size="0.011 0.024 0.011" pos="-0.075 -0.186 0.075" material="tote_handle"/>
+      <site name="left_handle" pos="0 0.215 0.075" size="0.008" rgba="1 0.2 0.2 0.0" group="4"/>
+      <site name="right_handle" pos="0 -0.215 0.075" size="0.008" rgba="1 0.2 0.2 0.0" group="4"/>
+    </body>
+
+    <geom name="rack_left_upright_0_in" type="box" size="0.045 0.045 1.5" pos="-4.20 1.05 1.5" material="rack_upright"/>
+    <geom name="rack_left_upright_0_out" type="box" size="0.045 0.045 1.5" pos="-4.20 1.95 1.5" material="rack_upright"/>
+    <geom name="rack_left_upright_1_in" type="box" size="0.045 0.045 1.5" pos="-2.80 1.05 1.5" material="rack_upright"/>
+    <geom name="rack_left_upright_1_out" type="box" size="0.045 0.045 1.5" pos="-2.80 1.95 1.5" material="rack_upright"/>
+    <geom name="rack_left_upright_2_in" type="box" size="0.045 0.045 1.5" pos="-1.40 1.05 1.5" material="rack_upright"/>
+    <geom name="rack_left_upright_2_out" type="box" size="0.045 0.045 1.5" pos="-1.40 1.95 1.5" material="rack_upright"/>
+    <geom name="rack_left_upright_3_in" type="box" size="0.045 0.045 1.5" pos="0.00 1.05 1.5" material="rack_upright"/>
+    <geom name="rack_left_upright_3_out" type="box" size="0.045 0.045 1.5" pos="0.00 1.95 1.5" material="rack_upright"/>
+    <geom name="rack_left_upright_4_in" type="box" size="0.045 0.045 1.5" pos="1.40 1.05 1.5" material="rack_upright"/>
+    <geom name="rack_left_upright_4_out" type="box" size="0.045 0.045 1.5" pos="1.40 1.95 1.5" material="rack_upright"/>
+    <geom name="rack_left_upright_5_in" type="box" size="0.045 0.045 1.5" pos="2.80 1.05 1.5" material="rack_upright"/>
+    <geom name="rack_left_upright_5_out" type="box" size="0.045 0.045 1.5" pos="2.80 1.95 1.5" material="rack_upright"/>
+    <geom name="rack_left_upright_6_in" type="box" size="0.045 0.045 1.5" pos="4.20 1.05 1.5" material="rack_upright"/>
+    <geom name="rack_left_upright_6_out" type="box" size="0.045 0.045 1.5" pos="4.20 1.95 1.5" material="rack_upright"/>
+    <geom name="rack_left_upright_7_in" type="box" size="0.045 0.045 1.5" pos="5.60 1.05 1.5" material="rack_upright"/>
+    <geom name="rack_left_upright_7_out" type="box" size="0.045 0.045 1.5" pos="5.60 1.95 1.5" material="rack_upright"/>
+    <geom name="rack_left_beam_0_in" type="box" size="4.95 0.03 0.05" pos="0.7 1.05 0.23" material="rack_beam"/>
+    <geom name="rack_left_beam_0_out" type="box" size="4.95 0.03 0.05" pos="0.7 1.95 0.23" material="rack_beam"/>
+    <geom name="rack_left_shelf_0" type="box" size="4.95 0.45 0.012" pos="0.7 1.50 0.280" material="rack_shelf"/>
+    <geom name="rack_left_beam_1_in" type="box" size="4.95 0.03 0.05" pos="0.7 1.05 0.93" material="rack_beam"/>
+    <geom name="rack_left_beam_1_out" type="box" size="4.95 0.03 0.05" pos="0.7 1.95 0.93" material="rack_beam"/>
+    <geom name="rack_left_shelf_1" type="box" size="4.95 0.45 0.012" pos="0.7 1.50 0.980" material="rack_shelf"/>
+    <geom name="rack_left_beam_2_in" type="box" size="4.95 0.03 0.05" pos="0.7 1.05 1.63" material="rack_beam"/>
+    <geom name="rack_left_beam_2_out" type="box" size="4.95 0.03 0.05" pos="0.7 1.95 1.63" material="rack_beam"/>
+    <geom name="rack_left_shelf_2" type="box" size="4.95 0.45 0.012" pos="0.7 1.50 1.680" material="rack_shelf"/>
+    <geom name="rack_left_beam_3_in" type="box" size="4.95 0.03 0.05" pos="0.7 1.05 2.33" material="rack_beam"/>
+    <geom name="rack_left_beam_3_out" type="box" size="4.95 0.03 0.05" pos="0.7 1.95 2.33" material="rack_beam"/>
+    <geom name="rack_left_shelf_3" type="box" size="4.95 0.45 0.012" pos="0.7 1.50 2.380" material="rack_shelf"/>
+    <geom name="stock_left_0" type="box" size="0.260 0.200 0.160" pos="-3.640 1.50 0.452" material="cardboard"/>
+    <geom name="stock_left_1" type="box" size="0.220 0.180 0.220" pos="-3.080 1.50 0.512" material="cardboard_dark"/>
+    <geom name="stock_left_2" type="box" size="0.280 0.190 0.140" pos="-2.500 1.50 0.432" material="stock_tote"/>
+    <geom name="stock_left_3" type="box" size="0.300 0.210 0.180" pos="-1.840 1.50 0.472" material="cardboard"/>
+    <geom name="stock_left_4" type="box" size="0.240 0.190 0.200" pos="-0.970 1.50 0.492" material="cardboard_dark"/>
+    <geom name="stock_left_5" type="box" size="0.192 0.152 0.120" pos="-0.970 1.50 0.812" material="cardboard"/>
+    <geom name="stock_left_6" type="box" size="0.280 0.190 0.140" pos="-0.370 1.50 0.432" material="stock_tote"/>
+    <geom name="stock_left_7" type="box" size="0.270 0.200 0.150" pos="0.260 1.50 0.442" material="cardboard"/>
+    <geom name="stock_left_8" type="box" size="0.260 0.200 0.160" pos="0.870 1.50 0.452" material="cardboard"/>
+    <geom name="stock_left_9" type="box" size="0.208 0.160 0.096" pos="0.870 1.50 0.708" material="cardboard"/>
+    <geom name="stock_left_10" type="box" size="0.220 0.180 0.220" pos="1.430 1.50 0.512" material="cardboard_dark"/>
+    <geom name="stock_left_11" type="box" size="0.280 0.190 0.140" pos="2.010 1.50 0.432" material="stock_tote"/>
+    <geom name="stock_left_12" type="box" size="0.300 0.210 0.180" pos="2.670 1.50 0.472" material="cardboard"/>
+    <geom name="stock_left_13" type="box" size="0.240 0.168 0.108" pos="2.670 1.50 0.760" material="cardboard"/>
+    <geom name="stock_left_14" type="box" size="0.240 0.190 0.200" pos="3.540 1.50 0.492" material="cardboard_dark"/>
+    <geom name="stock_left_15" type="box" size="0.280 0.190 0.140" pos="4.140 1.50 0.432" material="stock_tote"/>
+    <geom name="stock_left_16" type="box" size="0.270 0.200 0.150" pos="4.770 1.50 0.442" material="cardboard"/>
+    <geom name="stock_left_17" type="box" size="0.260 0.200 0.160" pos="5.380 1.50 0.452" material="cardboard"/>
+    <geom name="stock_left_18" type="box" size="0.220 0.180 0.220" pos="-3.680 1.50 1.212" material="cardboard_dark"/>
+    <geom name="stock_left_19" type="box" size="0.280 0.190 0.140" pos="-3.100 1.50 1.132" material="stock_tote"/>
+    <geom name="stock_left_20" type="box" size="0.300 0.210 0.180" pos="-2.440 1.50 1.172" material="cardboard"/>
+    <geom name="stock_left_21" type="box" size="0.240 0.190 0.200" pos="-1.570 1.50 1.192" material="cardboard_dark"/>
+    <geom name="stock_left_22" type="box" size="0.192 0.152 0.120" pos="-1.570 1.50 1.512" material="cardboard"/>
+    <geom name="stock_left_23" type="box" size="0.280 0.190 0.140" pos="-0.970 1.50 1.132" material="stock_tote"/>
+    <geom name="stock_left_24" type="box" size="0.270 0.200 0.150" pos="-0.340 1.50 1.142" material="cardboard"/>
+    <geom name="stock_left_25" type="box" size="0.260 0.200 0.160" pos="0.270 1.50 1.152" material="cardboard"/>
+    <geom name="stock_left_26" type="box" size="0.208 0.160 0.096" pos="0.270 1.50 1.408" material="cardboard"/>
+    <geom name="stock_left_27" type="box" size="0.220 0.180 0.220" pos="0.830 1.50 1.212" material="cardboard_dark"/>
+    <geom name="stock_left_28" type="box" size="0.280 0.190 0.140" pos="1.410 1.50 1.132" material="stock_tote"/>
+    <geom name="stock_left_29" type="box" size="0.300 0.210 0.180" pos="2.070 1.50 1.172" material="cardboard"/>
+    <geom name="stock_left_30" type="box" size="0.240 0.168 0.108" pos="2.070 1.50 1.460" material="cardboard"/>
+    <geom name="stock_left_31" type="box" size="0.240 0.190 0.200" pos="2.940 1.50 1.192" material="cardboard_dark"/>
+    <geom name="stock_left_32" type="box" size="0.280 0.190 0.140" pos="3.540 1.50 1.132" material="stock_tote"/>
+    <geom name="stock_left_33" type="box" size="0.270 0.200 0.150" pos="4.170 1.50 1.142" material="cardboard"/>
+    <geom name="stock_left_34" type="box" size="0.260 0.200 0.160" pos="4.780 1.50 1.152" material="cardboard"/>
+    <geom name="stock_left_35" type="box" size="0.220 0.180 0.220" pos="5.340 1.50 1.212" material="cardboard_dark"/>
+    <geom name="stock_left_36" type="box" size="0.176 0.144 0.132" pos="5.340 1.50 1.564" material="cardboard"/>
+    <geom name="stock_left_37" type="box" size="0.280 0.190 0.140" pos="-3.620 1.50 1.832" material="stock_tote"/>
+    <geom name="stock_left_38" type="box" size="0.300 0.210 0.180" pos="-2.960 1.50 1.872" material="cardboard"/>
+    <geom name="stock_left_39" type="box" size="0.240 0.190 0.200" pos="-2.090 1.50 1.892" material="cardboard_dark"/>
+    <geom name="stock_left_40" type="box" size="0.192 0.152 0.120" pos="-2.090 1.50 2.212" material="cardboard"/>
+    <geom name="stock_left_41" type="box" size="0.280 0.190 0.140" pos="-1.490 1.50 1.832" material="stock_tote"/>
+    <geom name="stock_left_42" type="box" size="0.270 0.200 0.150" pos="-0.860 1.50 1.842" material="cardboard"/>
+    <geom name="stock_left_43" type="box" size="0.260 0.200 0.160" pos="-0.250 1.50 1.852" material="cardboard"/>
+    <geom name="stock_left_44" type="box" size="0.208 0.160 0.096" pos="-0.250 1.50 2.108" material="cardboard"/>
+    <geom name="stock_left_45" type="box" size="0.220 0.180 0.220" pos="0.310 1.50 1.912" material="cardboard_dark"/>
+    <geom name="stock_left_46" type="box" size="0.280 0.190 0.140" pos="0.890 1.50 1.832" material="stock_tote"/>
+    <geom name="stock_left_47" type="box" size="0.300 0.210 0.180" pos="1.550 1.50 1.872" material="cardboard"/>
+    <geom name="stock_left_48" type="box" size="0.240 0.168 0.108" pos="1.550 1.50 2.160" material="cardboard"/>
+    <geom name="stock_left_49" type="box" size="0.240 0.190 0.200" pos="2.420 1.50 1.892" material="cardboard_dark"/>
+    <geom name="stock_left_50" type="box" size="0.280 0.190 0.140" pos="3.020 1.50 1.832" material="stock_tote"/>
+    <geom name="stock_left_51" type="box" size="0.270 0.200 0.150" pos="3.650 1.50 1.842" material="cardboard"/>
+    <geom name="stock_left_52" type="box" size="0.260 0.200 0.160" pos="4.260 1.50 1.852" material="cardboard"/>
+    <geom name="stock_left_53" type="box" size="0.220 0.180 0.220" pos="4.820 1.50 1.912" material="cardboard_dark"/>
+    <geom name="stock_left_54" type="box" size="0.176 0.144 0.132" pos="4.820 1.50 2.264" material="cardboard"/>
+    <geom name="stock_left_55" type="box" size="0.280 0.190 0.140" pos="5.400 1.50 1.832" material="stock_tote"/>
+    <geom name="rack_right_upright_0_in" type="box" size="0.045 0.045 1.5" pos="-4.20 -1.05 1.5" material="rack_upright"/>
+    <geom name="rack_right_upright_0_out" type="box" size="0.045 0.045 1.5" pos="-4.20 -1.95 1.5" material="rack_upright"/>
+    <geom name="rack_right_upright_1_in" type="box" size="0.045 0.045 1.5" pos="-2.80 -1.05 1.5" material="rack_upright"/>
+    <geom name="rack_right_upright_1_out" type="box" size="0.045 0.045 1.5" pos="-2.80 -1.95 1.5" material="rack_upright"/>
+    <geom name="rack_right_upright_2_in" type="box" size="0.045 0.045 1.5" pos="-1.40 -1.05 1.5" material="rack_upright"/>
+    <geom name="rack_right_upright_2_out" type="box" size="0.045 0.045 1.5" pos="-1.40 -1.95 1.5" material="rack_upright"/>
+    <geom name="rack_right_upright_3_in" type="box" size="0.045 0.045 1.5" pos="0.00 -1.05 1.5" material="rack_upright"/>
+    <geom name="rack_right_upright_3_out" type="box" size="0.045 0.045 1.5" pos="0.00 -1.95 1.5" material="rack_upright"/>
+    <geom name="rack_right_upright_4_in" type="box" size="0.045 0.045 1.5" pos="1.40 -1.05 1.5" material="rack_upright"/>
+    <geom name="rack_right_upright_4_out" type="box" size="0.045 0.045 1.5" pos="1.40 -1.95 1.5" material="rack_upright"/>
+    <geom name="rack_right_upright_5_in" type="box" size="0.045 0.045 1.5" pos="2.80 -1.05 1.5" material="rack_upright"/>
+    <geom name="rack_right_upright_5_out" type="box" size="0.045 0.045 1.5" pos="2.80 -1.95 1.5" material="rack_upright"/>
+    <geom name="rack_right_upright_6_in" type="box" size="0.045 0.045 1.5" pos="4.20 -1.05 1.5" material="rack_upright"/>
+    <geom name="rack_right_upright_6_out" type="box" size="0.045 0.045 1.5" pos="4.20 -1.95 1.5" material="rack_upright"/>
+    <geom name="rack_right_upright_7_in" type="box" size="0.045 0.045 1.5" pos="5.60 -1.05 1.5" material="rack_upright"/>
+    <geom name="rack_right_upright_7_out" type="box" size="0.045 0.045 1.5" pos="5.60 -1.95 1.5" material="rack_upright"/>
+    <geom name="rack_right_beam_0_in" type="box" size="4.95 0.03 0.05" pos="0.7 -1.05 0.23" material="rack_beam"/>
+    <geom name="rack_right_beam_0_out" type="box" size="4.95 0.03 0.05" pos="0.7 -1.95 0.23" material="rack_beam"/>
+    <geom name="rack_right_shelf_0" type="box" size="4.95 0.45 0.012" pos="0.7 -1.50 0.280" material="rack_shelf"/>
+    <geom name="rack_right_beam_1_in" type="box" size="4.95 0.03 0.05" pos="0.7 -1.05 0.93" material="rack_beam"/>
+    <geom name="rack_right_beam_1_out" type="box" size="4.95 0.03 0.05" pos="0.7 -1.95 0.93" material="rack_beam"/>
+    <geom name="rack_right_shelf_1" type="box" size="4.95 0.45 0.012" pos="0.7 -1.50 0.980" material="rack_shelf"/>
+    <geom name="rack_right_beam_2_in" type="box" size="4.95 0.03 0.05" pos="0.7 -1.05 1.63" material="rack_beam"/>
+    <geom name="rack_right_beam_2_out" type="box" size="4.95 0.03 0.05" pos="0.7 -1.95 1.63" material="rack_beam"/>
+    <geom name="rack_right_shelf_2" type="box" size="4.95 0.45 0.012" pos="0.7 -1.50 1.680" material="rack_shelf"/>
+    <geom name="rack_right_beam_3_in" type="box" size="4.95 0.03 0.05" pos="0.7 -1.05 2.33" material="rack_beam"/>
+    <geom name="rack_right_beam_3_out" type="box" size="4.95 0.03 0.05" pos="0.7 -1.95 2.33" material="rack_beam"/>
+    <geom name="rack_right_shelf_3" type="box" size="4.95 0.45 0.012" pos="0.7 -1.50 2.380" material="rack_shelf"/>
+    <geom name="stock_right_56" type="box" size="0.260 0.200 0.160" pos="-3.640 -1.50 0.452" material="cardboard"/>
+    <geom name="stock_right_57" type="box" size="0.220 0.180 0.220" pos="-3.080 -1.50 0.512" material="cardboard_dark"/>
+    <geom name="stock_right_58" type="box" size="0.280 0.190 0.140" pos="-2.500 -1.50 0.432" material="stock_tote"/>
+    <geom name="stock_right_59" type="box" size="0.300 0.210 0.180" pos="-1.840 -1.50 0.472" material="cardboard"/>
+    <geom name="stock_right_60" type="box" size="0.240 0.190 0.200" pos="-0.970 -1.50 0.492" material="cardboard_dark"/>
+    <geom name="stock_right_61" type="box" size="0.192 0.152 0.120" pos="-0.970 -1.50 0.812" material="cardboard"/>
+    <geom name="stock_right_62" type="box" size="0.280 0.190 0.140" pos="-0.370 -1.50 0.432" material="stock_tote"/>
+    <geom name="stock_right_63" type="box" size="0.270 0.200 0.150" pos="0.260 -1.50 0.442" material="cardboard"/>
+    <geom name="stock_right_64" type="box" size="0.260 0.200 0.160" pos="0.870 -1.50 0.452" material="cardboard"/>
+    <geom name="stock_right_65" type="box" size="0.208 0.160 0.096" pos="0.870 -1.50 0.708" material="cardboard"/>
+    <geom name="stock_right_66" type="box" size="0.220 0.180 0.220" pos="1.430 -1.50 0.512" material="cardboard_dark"/>
+    <geom name="stock_right_67" type="box" size="0.280 0.190 0.140" pos="2.010 -1.50 0.432" material="stock_tote"/>
+    <geom name="stock_right_68" type="box" size="0.300 0.210 0.180" pos="2.670 -1.50 0.472" material="cardboard"/>
+    <geom name="stock_right_69" type="box" size="0.240 0.168 0.108" pos="2.670 -1.50 0.760" material="cardboard"/>
+    <geom name="stock_right_70" type="box" size="0.240 0.190 0.200" pos="3.540 -1.50 0.492" material="cardboard_dark"/>
+    <geom name="stock_right_71" type="box" size="0.280 0.190 0.140" pos="4.140 -1.50 0.432" material="stock_tote"/>
+    <geom name="stock_right_72" type="box" size="0.270 0.200 0.150" pos="4.770 -1.50 0.442" material="cardboard"/>
+    <geom name="stock_right_73" type="box" size="0.260 0.200 0.160" pos="5.380 -1.50 0.452" material="cardboard"/>
+    <geom name="stock_right_74" type="box" size="0.220 0.180 0.220" pos="-3.680 -1.50 1.212" material="cardboard_dark"/>
+    <geom name="stock_right_75" type="box" size="0.280 0.190 0.140" pos="-3.100 -1.50 1.132" material="stock_tote"/>
+    <geom name="stock_right_76" type="box" size="0.300 0.210 0.180" pos="-2.440 -1.50 1.172" material="cardboard"/>
+    <geom name="stock_right_77" type="box" size="0.240 0.190 0.200" pos="-1.570 -1.50 1.192" material="cardboard_dark"/>
+    <geom name="stock_right_78" type="box" size="0.192 0.152 0.120" pos="-1.570 -1.50 1.512" material="cardboard"/>
+    <geom name="stock_right_79" type="box" size="0.280 0.190 0.140" pos="-0.970 -1.50 1.132" material="stock_tote"/>
+    <geom name="stock_right_80" type="box" size="0.270 0.200 0.150" pos="-0.340 -1.50 1.142" material="cardboard"/>
+    <geom name="stock_right_81" type="box" size="0.260 0.200 0.160" pos="0.270 -1.50 1.152" material="cardboard"/>
+    <geom name="stock_right_82" type="box" size="0.208 0.160 0.096" pos="0.270 -1.50 1.408" material="cardboard"/>
+    <geom name="stock_right_83" type="box" size="0.220 0.180 0.220" pos="0.830 -1.50 1.212" material="cardboard_dark"/>
+    <geom name="stock_right_84" type="box" size="0.280 0.190 0.140" pos="1.410 -1.50 1.132" material="stock_tote"/>
+    <geom name="stock_right_85" type="box" size="0.300 0.210 0.180" pos="2.070 -1.50 1.172" material="cardboard"/>
+    <geom name="stock_right_86" type="box" size="0.240 0.168 0.108" pos="2.070 -1.50 1.460" material="cardboard"/>
+    <geom name="stock_right_87" type="box" size="0.240 0.190 0.200" pos="2.940 -1.50 1.192" material="cardboard_dark"/>
+    <geom name="stock_right_88" type="box" size="0.280 0.190 0.140" pos="3.540 -1.50 1.132" material="stock_tote"/>
+    <geom name="stock_right_89" type="box" size="0.270 0.200 0.150" pos="4.170 -1.50 1.142" material="cardboard"/>
+    <geom name="stock_right_90" type="box" size="0.260 0.200 0.160" pos="4.780 -1.50 1.152" material="cardboard"/>
+    <geom name="stock_right_91" type="box" size="0.220 0.180 0.220" pos="5.340 -1.50 1.212" material="cardboard_dark"/>
+    <geom name="stock_right_92" type="box" size="0.176 0.144 0.132" pos="5.340 -1.50 1.564" material="cardboard"/>
+    <geom name="stock_right_93" type="box" size="0.280 0.190 0.140" pos="-3.620 -1.50 1.832" material="stock_tote"/>
+    <geom name="stock_right_94" type="box" size="0.300 0.210 0.180" pos="-2.960 -1.50 1.872" material="cardboard"/>
+    <geom name="stock_right_95" type="box" size="0.240 0.190 0.200" pos="-2.090 -1.50 1.892" material="cardboard_dark"/>
+    <geom name="stock_right_96" type="box" size="0.192 0.152 0.120" pos="-2.090 -1.50 2.212" material="cardboard"/>
+    <geom name="stock_right_97" type="box" size="0.280 0.190 0.140" pos="-1.490 -1.50 1.832" material="stock_tote"/>
+    <geom name="stock_right_98" type="box" size="0.270 0.200 0.150" pos="-0.860 -1.50 1.842" material="cardboard"/>
+    <geom name="stock_right_99" type="box" size="0.260 0.200 0.160" pos="-0.250 -1.50 1.852" material="cardboard"/>
+    <geom name="stock_right_100" type="box" size="0.208 0.160 0.096" pos="-0.250 -1.50 2.108" material="cardboard"/>
+    <geom name="stock_right_101" type="box" size="0.220 0.180 0.220" pos="0.310 -1.50 1.912" material="cardboard_dark"/>
+    <geom name="stock_right_102" type="box" size="0.280 0.190 0.140" pos="0.890 -1.50 1.832" material="stock_tote"/>
+    <geom name="stock_right_103" type="box" size="0.300 0.210 0.180" pos="1.550 -1.50 1.872" material="cardboard"/>
+    <geom name="stock_right_104" type="box" size="0.240 0.168 0.108" pos="1.550 -1.50 2.160" material="cardboard"/>
+    <geom name="stock_right_105" type="box" size="0.240 0.190 0.200" pos="2.420 -1.50 1.892" material="cardboard_dark"/>
+    <geom name="stock_right_106" type="box" size="0.280 0.190 0.140" pos="3.020 -1.50 1.832" material="stock_tote"/>
+    <geom name="stock_right_107" type="box" size="0.270 0.200 0.150" pos="3.650 -1.50 1.842" material="cardboard"/>
+    <geom name="stock_right_108" type="box" size="0.260 0.200 0.160" pos="4.260 -1.50 1.852" material="cardboard"/>
+    <geom name="stock_right_109" type="box" size="0.220 0.180 0.220" pos="4.820 -1.50 1.912" material="cardboard_dark"/>
+    <geom name="stock_right_110" type="box" size="0.176 0.144 0.132" pos="4.820 -1.50 2.264" material="cardboard"/>
+    <geom name="stock_right_111" type="box" size="0.280 0.190 0.140" pos="5.400 -1.50 1.832" material="stock_tote"/>
+  </worldbody>
+</mujoco>

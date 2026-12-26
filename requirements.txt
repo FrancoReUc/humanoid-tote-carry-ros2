@@ -1,0 +1,13 @@
+ImageIO==2.39.0
+jax==0.12.2
+jaxlib==0.12.2
+matplotlib==3.11.2
+mujoco==4.2.0
+mujoco-mjx==4.2.0
+numpy==2.5.5
+onnx==1.24.0
+onnxruntime==1.32.0
+pillow==13.0.0
+Pygments==2.21.1
+pytest==9.2.0
+scipy==1.18.1
