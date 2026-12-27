@@ -22,12 +22,20 @@ if __name__ == "__main__":
     parser.add_argument("--num-envs", type=int, default=4096)
     parser.add_argument("--seed", type=int, default=0)
     parser.add_argument("--run-name", default="isaac_sim2sim")
+    # Reward scale overrides; None keeps the REWARD_SCALES value.
+    parser.add_argument("--action-rate-scale", type=float, default=None)
+    parser.add_argument("--action-acc-scale", type=float, default=None)
+    parser.add_argument("--heading-scale", type=float, default=None)
+    parser.add_argument("--yaw-rate-scale", type=float, default=None)
     AppLauncher.add_app_launcher_args(parser)
     args = parser.parse_args()
     args.headless = True
     app = AppLauncher(args).app
 else:
-    args = argparse.Namespace(iterations=600, num_envs=4096, seed=0, run_name="isaac_sim2sim")
+    args = argparse.Namespace(
+        iterations=600, num_envs=4096, seed=0, run_name="isaac_sim2sim",
+        action_rate_scale=None, action_acc_scale=None, heading_scale=None, yaw_rate_scale=None,
+    )
 
 import numpy as np
 import torch
@@ -353,23 +361,22 @@ class G1ToteCarryEnv(DirectRLEnv):
             "stall": ((cmd[:, 0] > 0.1) & (lin_b[:, 0] < 0.25)).float(),
         }
         reward = torch.zeros(self.num_envs, device=self.device)
-        self.heading_penalty = torch.zeros(self.num_envs, device=self.device)
+        unfloored_penalty = torch.zeros(self.num_envs, device=self.device)
         for name, value in terms.items():
             scaled = value * REWARD_SCALES[name]
             self.episode_sums[name] += scaled
-            if name in ("heading", "yaw_rate"):
-                self.heading_penalty = self.heading_penalty + scaled
+            if name in ("action_rate", "action_acc", "heading", "yaw_rate"):
+                unfloored_penalty += scaled
             else:
                 reward += scaled
         self.vel_error = (cmd[:, :2] - lin_b[:, :2]).norm(dim=-1)
-        # Keep the per-step reward non-negative so ending an episode early is never profitable,
+        # Keep the floored part non-negative so ending an episode early is not profitable,
         # and apply the fall penalty on top of that.
-        # Heading penalties are applied after the floor so they keep discouraging turns
-        # even when the other penalties already pushed the raw reward below zero.
-        heading_penalty = self.heading_penalty
-        # The constant keeps every surviving step positive even with the largest heading penalty,
-        # so falling early is never better than staying upright.
-        reward = reward.clamp(min=0.0) + heading_penalty + 6.0
+        # Smoothness penalties must stay active even when the other terms are floored, and so
+        # must the heading penalties, so all of them are applied after the floor.
+        # The +6.0 survival offset covers the heading penalties (at most 4.5 at default scales),
+        # but very jerky actions or larger scales can still make a surviving step negative.
+        reward = reward.clamp(min=0.0) + unfloored_penalty + 6.0
         reward = reward - 30.0 * self.fell.float()
         return reward
 
@@ -468,6 +475,12 @@ def main():
     from isaaclab_rl.rsl_rl import RslRlVecEnvWrapper
     from rsl_rl.runners import OnPolicyRunner
 
+    for name in ("action_rate", "action_acc", "heading", "yaw_rate"):
+        value = getattr(args, f"{name}_scale")
+        if value is not None:
+            REWARD_SCALES[name] = value
+    print(f"[isaac_sim2sim] reward scales: {REWARD_SCALES}", flush=True)
+
     torch.manual_seed(args.seed)
     cfg = G1ToteCarryEnvCfg()
     cfg.scene.num_envs = args.num_envs
@@ -520,6 +533,7 @@ def main():
             save("early", it)
         if it == mid_iter:
             save("mid", it)
+            save("pre_farming", it)
         if len(logger.rewbuffer) > 0 and it > early_iter and mean_ret > best_score:
             best_score = mean_ret
             save("best", it)
@@ -530,6 +544,7 @@ def main():
     elapsed = time.time() - start
     result = {
         "run": args.run_name,
+        "reward_scales": dict(REWARD_SCALES),
         "num_envs": args.num_envs,
         "iterations": args.iterations,
         "steps_per_env_per_iteration": 24,
@@ -541,7 +556,7 @@ def main():
         "history": history,
         "final": history[-1],
     }
-    (ROOT / "outputs" / "phase2b_isaac_training.json").write_text(json.dumps(result, indent=2))
+    (ROOT / "outputs" / f"{args.run_name}_training.json").write_text(json.dumps(result, indent=2))
     print(f"done {args.run_name}: {result['total_steps']} steps in {elapsed:.1f} s", flush=True)
     sys.stdout.flush()
     os._exit(0)

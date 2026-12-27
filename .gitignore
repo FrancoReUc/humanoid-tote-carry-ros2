@@ -11,3 +11,8 @@ assets/unitree_g1/usd/isaac_g1/g1.usd
 assets/unitree_g1/usd/isaac_g1/configuration/g1_29dof_with_hand_rev_1_0_robot.usd
 assets/unitree_g1/usd/isaac_g1/configuration/g1_29dof_with_hand_rev_1_0_robot.usda
 assets/unitree_g1/usd/isaac_g1/configuration/g1_29dof_with_hand_rev_1_0_sensor.usd
+
+outputs/isaac_logs/
+outputs/v7_work/
+outputs/isaac_v7.log
+outputs/isaac_v8.log
