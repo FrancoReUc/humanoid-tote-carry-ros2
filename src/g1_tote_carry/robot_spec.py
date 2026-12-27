@@ -49,9 +49,11 @@ ALL_JOINTS = LEG_JOINTS + WAIST_JOINTS + ARM_JOINTS
 NUM_ACTUATED_DOF = 29
 
 # Palm center of the rubber hand, expressed in the wrist yaw link frame.
+# Shifted 3 cm forward from the palm center along the hand axis so the wrist
+# links stay clear of the tote handle bars in the carry posture.
 GRASP_OFFSET = {
-    "left": np.array([0.105, -0.005, 0.0]),
-    "right": np.array([0.105, 0.005, 0.0]),
+    "left": np.array([0.135, -0.005, 0.0]),
+    "right": np.array([0.135, 0.005, 0.0]),
 }
 
 # Handle centers in the tote body frame.

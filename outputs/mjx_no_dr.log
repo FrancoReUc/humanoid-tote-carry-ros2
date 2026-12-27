@@ -1,0 +1,154 @@
+WARNING: Attaching a spec with an empty prefix may prevent the model from being saved correctly.
+
+Failed to import warp: No module named 'warp'
+Failed to import mujoco_warp: No module named 'warp'
+[mjx_no_dr] it 1/350 steps 98304 return -165.75 len 22.5 vel_err 0.538 std 0.60 2,146 steps/s
+[mjx_no_dr] it 10/350 steps 983040 return -238.33 len 36.9 vel_err 0.585 std 0.59 8,274 steps/s
+[mjx_no_dr] it 20/350 steps 1966080 return -141.55 len 24.1 vel_err 0.497 std 0.56 12,167 steps/s
+[mjx_no_dr] it 30/350 steps 2949120 return -98.24 len 19.8 vel_err 0.446 std 0.50 14,435 steps/s
+saved early checkpoint at step 3440640
+saved best checkpoint at step 3538944
+saved best checkpoint at step 3637248
+saved best checkpoint at step 3735552
+saved best checkpoint at step 3833856
+[mjx_no_dr] it 40/350 steps 3932160 return -57.59 len 16.0 vel_err 0.519 std 0.43 15,917 steps/s
+saved best checkpoint at step 3932160
+saved best checkpoint at step 4030464
+saved best checkpoint at step 4128768
+saved best checkpoint at step 4227072
+saved best checkpoint at step 4325376
+saved best checkpoint at step 4423680
+saved best checkpoint at step 4521984
+saved best checkpoint at step 4620288
+saved best checkpoint at step 4718592
+saved best checkpoint at step 4816896
+[mjx_no_dr] it 50/350 steps 4915200 return -38.13 len 16.2 vel_err 0.499 std 0.36 16,951 steps/s
+saved best checkpoint at step 5013504
+saved best checkpoint at step 5111808
+saved best checkpoint at step 5210112
+saved best checkpoint at step 5308416
+saved best checkpoint at step 5406720
+saved best checkpoint at step 5505024
+saved best checkpoint at step 5603328
+saved best checkpoint at step 5701632
+saved best checkpoint at step 5799936
+[mjx_no_dr] it 60/350 steps 5898240 return -20.98 len 21.8 vel_err 0.420 std 0.32 17,726 steps/s
+saved best checkpoint at step 5898240
+saved best checkpoint at step 5996544
+saved best checkpoint at step 6094848
+saved best checkpoint at step 6193152
+saved best checkpoint at step 6291456
+saved best checkpoint at step 6389760
+saved best checkpoint at step 6488064
+saved best checkpoint at step 6586368
+saved best checkpoint at step 6684672
+saved best checkpoint at step 6782976
+[mjx_no_dr] it 70/350 steps 6881280 return 2.13 len 30.5 vel_err 0.373 std 0.29 18,308 steps/s
+saved best checkpoint at step 6881280
+saved best checkpoint at step 6979584
+saved best checkpoint at step 7077888
+saved best checkpoint at step 7176192
+saved best checkpoint at step 7274496
+saved best checkpoint at step 7372800
+saved best checkpoint at step 7471104
+saved best checkpoint at step 7569408
+saved best checkpoint at step 7667712
+saved best checkpoint at step 7766016
+[mjx_no_dr] it 80/350 steps 7864320 return 41.16 len 43.3 vel_err 0.356 std 0.27 18,784 steps/s
+saved best checkpoint at step 7864320
+saved best checkpoint at step 7962624
+saved best checkpoint at step 8060928
+saved best checkpoint at step 8159232
+saved best checkpoint at step 8257536
+saved best checkpoint at step 8355840
+saved best checkpoint at step 8552448
+saved best checkpoint at step 8650752
+saved best checkpoint at step 8749056
+[mjx_no_dr] it 90/350 steps 8847360 return 73.44 len 61.4 vel_err 0.369 std 0.26 19,167 steps/s
+saved best checkpoint at step 8847360
+saved best checkpoint at step 8945664
+saved best checkpoint at step 9043968
+saved best checkpoint at step 9142272
+saved best checkpoint at step 9240576
+saved best checkpoint at step 9338880
+saved best checkpoint at step 9437184
+saved best checkpoint at step 9535488
+saved best checkpoint at step 9633792
+saved best checkpoint at step 9732096
+[mjx_no_dr] it 100/350 steps 9830400 return 102.52 len 84.5 vel_err 0.390 std 0.25 19,489 steps/s
+saved best checkpoint at step 10027008
+saved best checkpoint at step 10223616
+saved best checkpoint at step 10321920
+saved best checkpoint at step 10420224
+saved best checkpoint at step 10616832
+[mjx_no_dr] it 110/350 steps 10813440 return 135.70 len 132.4 vel_err 0.455 std 0.25 19,762 steps/s
+saved best checkpoint at step 11108352
+saved best checkpoint at step 11206656
+[mjx_no_dr] it 120/350 steps 11796480 return 198.57 len 189.1 vel_err 0.551 std 0.24 19,998 steps/s
+saved best checkpoint at step 11796480
+saved best checkpoint at step 11894784
+saved best checkpoint at step 12091392
+[mjx_no_dr] it 130/350 steps 12779520 return 156.63 len 246.8 vel_err 0.461 std 0.24 20,195 steps/s
+saved best checkpoint at step 13565952
+[mjx_no_dr] it 140/350 steps 13762560 return 196.46 len 330.3 vel_err 0.428 std 0.24 20,368 steps/s
+saved best checkpoint at step 14155776
+saved best checkpoint at step 14254080
+saved best checkpoint at step 14352384
+saved best checkpoint at step 14647296
+[mjx_no_dr] it 150/350 steps 14745600 return 444.50 len 437.6 vel_err 0.698 std 0.24 20,521 steps/s
+saved best checkpoint at step 14843904
+[mjx_no_dr] it 160/350 steps 15728640 return 270.01 len 409.4 vel_err 0.471 std 0.23 20,650 steps/s
+saved best checkpoint at step 16318464
+[mjx_no_dr] it 170/350 steps 16711680 return 423.07 len 585.3 vel_err 0.433 std 0.23 20,771 steps/s
+saved mid checkpoint at step 17203200
+saved best checkpoint at step 17203200
+saved best checkpoint at step 17399808
+[mjx_no_dr] it 180/350 steps 17694720 return 763.75 len 637.6 vel_err 0.406 std 0.23 20,879 steps/s
+saved best checkpoint at step 17694720
+saved best checkpoint at step 17891328
+saved best checkpoint at step 18186240
+saved best checkpoint at step 18284544
+saved best checkpoint at step 18382848
+saved best checkpoint at step 18481152
+saved best checkpoint at step 18579456
+[mjx_no_dr] it 190/350 steps 18677760 return 1147.46 len 848.2 vel_err 0.363 std 0.22 20,980 steps/s
+saved best checkpoint at step 18677760
+saved best checkpoint at step 18776064
+[mjx_no_dr] it 200/350 steps 19660800 return 956.88 len 708.4 vel_err 0.290 std 0.22 21,069 steps/s
+saved best checkpoint at step 20348928
+saved best checkpoint at step 20447232
+[mjx_no_dr] it 210/350 steps 20643840 return 1043.90 len 799.9 vel_err 0.278 std 0.22 21,150 steps/s
+saved best checkpoint at step 20742144
+[mjx_no_dr] it 220/350 steps 21626880 return 1264.17 len 850.2 vel_err 0.255 std 0.22 21,225 steps/s
+[mjx_no_dr] it 230/350 steps 22609920 return 1581.94 len 912.4 vel_err 0.359 std 0.22 21,295 steps/s
+saved best checkpoint at step 22904832
+saved best checkpoint at step 23003136
+saved best checkpoint at step 23298048
+saved best checkpoint at step 23396352
+[mjx_no_dr] it 240/350 steps 23592960 return 1829.94 len 913.4 vel_err 0.369 std 0.21 21,356 steps/s
+saved best checkpoint at step 23691264
+[mjx_no_dr] it 250/350 steps 24576000 return 1435.00 len 841.0 vel_err 0.332 std 0.21 21,415 steps/s
+saved best checkpoint at step 24772608
+saved best checkpoint at step 25165824
+[mjx_no_dr] it 260/350 steps 25559040 return 1905.58 len 910.6 vel_err 0.270 std 0.21 21,469 steps/s
+saved best checkpoint at step 26148864
+saved best checkpoint at step 26345472
+[mjx_no_dr] it 270/350 steps 26542080 return 2204.28 len 971.3 vel_err 0.252 std 0.20 21,519 steps/s
+saved best checkpoint at step 27033600
+saved best checkpoint at step 27230208
+[mjx_no_dr] it 280/350 steps 27525120 return 2509.23 len 964.8 vel_err 0.260 std 0.20 21,567 steps/s
+[mjx_no_dr] it 290/350 steps 28508160 return 2236.99 len 908.0 vel_err 0.254 std 0.20 21,614 steps/s
+[mjx_no_dr] it 300/350 steps 29491200 return 2377.34 len 923.4 vel_err 0.277 std 0.20 21,655 steps/s
+saved best checkpoint at step 29786112
+[mjx_no_dr] it 310/350 steps 30474240 return 2557.43 len 939.6 vel_err 0.300 std 0.20 21,694 steps/s
+saved best checkpoint at step 30769152
+saved best checkpoint at step 31064064
+[mjx_no_dr] it 320/350 steps 31457280 return 2707.75 len 966.4 vel_err 0.282 std 0.20 21,727 steps/s
+[mjx_no_dr] it 330/350 steps 32440320 return 2426.67 len 930.9 vel_err 0.283 std 0.19 21,752 steps/s
+saved best checkpoint at step 32833536
+[mjx_no_dr] it 340/350 steps 33423360 return 2461.41 len 936.1 vel_err 0.258 std 0.19 21,778 steps/s
+saved best checkpoint at step 33718272
+saved best checkpoint at step 34209792
+[mjx_no_dr] it 350/350 steps 34406400 return 2682.63 len 974.2 vel_err 0.267 std 0.19 21,801 steps/s
+saved latest checkpoint at step 34406400
+done mjx_no_dr: 34406400 steps in 1578.2 s

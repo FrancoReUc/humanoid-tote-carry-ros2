@@ -1,0 +1,45 @@
+WARNING: Attaching a spec with an empty prefix may prevent the model from being saved correctly.
+
+Failed to import warp: No module named 'warp'
+Failed to import mujoco_warp: No module named 'warp'
+[mjx_dr] it 1/350 steps 98304 return -158.10 len 22.2 vel_err 0.529 std 0.60 2,388 steps/s
+[mjx_dr] it 10/350 steps 983040 return -188.69 len 30.2 vel_err 0.544 std 0.59 9,083 steps/s
+[mjx_dr] it 20/350 steps 1966080 return -112.40 len 20.1 vel_err 0.462 std 0.54 12,973 steps/s
+[mjx_dr] it 30/350 steps 2949120 return -76.39 len 18.2 vel_err 0.443 std 0.47 15,126 steps/s
+saved early checkpoint at step 3440640
+[mjx_dr] it 40/350 steps 3932160 return -50.24 len 19.8 vel_err 0.383 std 0.40 16,495 steps/s
+[mjx_dr] it 50/350 steps 4915200 return -28.18 len 22.5 vel_err 0.380 std 0.35 17,451 steps/s
+[mjx_dr] it 60/350 steps 5898240 return -1.76 len 29.6 vel_err 0.408 std 0.31 18,143 steps/s
+[mjx_dr] it 70/350 steps 6881280 return 26.54 len 35.7 vel_err 0.367 std 0.28 18,676 steps/s
+[mjx_dr] it 80/350 steps 7864320 return 49.30 len 47.5 vel_err 0.389 std 0.27 19,096 steps/s
+[mjx_dr] it 90/350 steps 8847360 return 72.05 len 58.6 vel_err 0.399 std 0.25 19,431 steps/s
+[mjx_dr] it 100/350 steps 9830400 return 97.45 len 76.2 vel_err 0.409 std 0.24 19,711 steps/s
+[mjx_dr] it 110/350 steps 10813440 return 145.66 len 126.0 vel_err 0.458 std 0.24 19,951 steps/s
+[mjx_dr] it 120/350 steps 11796480 return 146.34 len 162.8 vel_err 0.557 std 0.23 20,150 steps/s
+[mjx_dr] it 130/350 steps 12779520 return 174.13 len 199.2 vel_err 0.587 std 0.23 20,322 steps/s
+[mjx_dr] it 140/350 steps 13762560 return 195.42 len 225.7 vel_err 0.589 std 0.23 20,474 steps/s
+[mjx_dr] it 150/350 steps 14745600 return 244.08 len 278.7 vel_err 0.601 std 0.22 20,594 steps/s
+[mjx_dr] it 160/350 steps 15728640 return 370.34 len 287.0 vel_err 0.645 std 0.22 20,713 steps/s
+[mjx_dr] it 170/350 steps 16711680 return 340.14 len 311.3 vel_err 0.648 std 0.22 20,820 steps/s
+saved mid checkpoint at step 17203200
+[mjx_dr] it 180/350 steps 17694720 return 393.72 len 336.9 vel_err 0.721 std 0.21 20,913 steps/s
+[mjx_dr] it 190/350 steps 18677760 return 461.74 len 362.9 vel_err 0.715 std 0.21 20,983 steps/s
+[mjx_dr] it 200/350 steps 19660800 return 508.20 len 383.1 vel_err 0.591 std 0.21 21,049 steps/s
+[mjx_dr] it 210/350 steps 20643840 return 550.69 len 424.1 vel_err 0.619 std 0.21 21,109 steps/s
+[mjx_dr] it 220/350 steps 21626880 return 680.27 len 479.7 vel_err 0.534 std 0.20 21,170 steps/s
+[mjx_dr] it 230/350 steps 22609920 return 756.94 len 505.5 vel_err 0.618 std 0.20 21,232 steps/s
+[mjx_dr] it 240/350 steps 23592960 return 780.56 len 515.5 vel_err 0.687 std 0.20 21,290 steps/s
+[mjx_dr] it 250/350 steps 24576000 return 690.95 len 473.1 vel_err 0.692 std 0.20 21,334 steps/s
+[mjx_dr] it 260/350 steps 25559040 return 727.61 len 496.7 vel_err 0.636 std 0.19 21,375 steps/s
+[mjx_dr] it 270/350 steps 26542080 return 802.42 len 504.8 vel_err 0.623 std 0.19 21,412 steps/s
+[mjx_dr] it 280/350 steps 27525120 return 911.52 len 584.8 vel_err 0.582 std 0.19 21,454 steps/s
+[mjx_dr] it 290/350 steps 28508160 return 949.07 len 621.3 vel_err 0.585 std 0.19 21,492 steps/s
+[mjx_dr] it 300/350 steps 29491200 return 1041.25 len 622.4 vel_err 0.657 std 0.18 21,529 steps/s
+[mjx_dr] it 310/350 steps 30474240 return 1082.46 len 624.9 vel_err 0.678 std 0.18 21,563 steps/s
+[mjx_dr] it 320/350 steps 31457280 return 1006.96 len 643.7 vel_err 0.679 std 0.18 21,598 steps/s
+saved best checkpoint at step 32342016
+[mjx_dr] it 330/350 steps 32440320 return 1116.15 len 633.4 vel_err 0.707 std 0.18 21,629 steps/s
+[mjx_dr] it 340/350 steps 33423360 return 1063.15 len 621.4 vel_err 0.733 std 0.18 21,658 steps/s
+[mjx_dr] it 350/350 steps 34406400 return 1067.03 len 610.0 vel_err 0.737 std 0.18 21,684 steps/s
+saved latest checkpoint at step 34406400
+done mjx_dr: 34406400 steps in 1586.7 s
