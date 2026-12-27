@@ -1,0 +1,5638 @@
+{
+  "run": "isaac_v6",
+  "num_envs": 4096,
+  "iterations": 700,
+  "steps_per_env_per_iteration": 24,
+  "total_steps": 68812800,
+  "wall_time_s": 1989.7400500774384,
+  "steps_per_second": 34583.81410040065,
+  "checkpoints": {
+    "early": {
+      "path": "checkpoints/isaac_v6/early.pt",
+      "iteration": 70
+    },
+    "best": {
+      "path": "checkpoints/isaac_v6/best.pt",
+      "iteration": 465
+    },
+    "mid": {
+      "path": "checkpoints/isaac_v6/mid.pt",
+      "iteration": 350
+    },
+    "latest": {
+      "path": "checkpoints/isaac_v6/latest.pt",
+      "iteration": 700
+    }
+  },
+  "best_score": 3711.3088623046874,
+  "history": [
+    {
+      "iteration": 1,
+      "steps": 98304,
+      "episode_return": 85.88908752441407,
+      "episode_length": 23.85,
+      "velocity_error": 0.9358216524124146,
+      "wall_time_s": 3.525374412536621
+    },
+    {
+      "iteration": 2,
+      "steps": 196608,
+      "episode_return": 103.49690473556518,
+      "episode_length": 27.6,
+      "velocity_error": 0.9173411130905151,
+      "wall_time_s": 6.376392126083374
+    },
+    {
+      "iteration": 3,
+      "steps": 294912,
+      "episode_return": 97.74439157485962,
+      "episode_length": 27.67,
+      "velocity_error": 0.9001238346099854,
+      "wall_time_s": 9.26093578338623
+    },
+    {
+      "iteration": 4,
+      "steps": 393216,
+      "episode_return": 99.08961963653564,
+      "episode_length": 27.65,
+      "velocity_error": 0.9070253968238831,
+      "wall_time_s": 12.098819732666016
+    },
+    {
+      "iteration": 5,
+      "steps": 491520,
+      "episode_return": 106.72423719406127,
+      "episode_length": 27.76,
+      "velocity_error": 0.9306730031967163,
+      "wall_time_s": 14.987945556640625
+    },
+    {
+      "iteration": 6,
+      "steps": 589824,
+      "episode_return": 97.62836282730103,
+      "episode_length": 28.15,
+      "velocity_error": 0.9295422434806824,
+      "wall_time_s": 17.76590871810913
+    },
+    {
+      "iteration": 7,
+      "steps": 688128,
+      "episode_return": 113.43884553909302,
+      "episode_length": 30.0,
+      "velocity_error": 0.9107162952423096,
+      "wall_time_s": 20.6614773273468
+    },
+    {
+      "iteration": 8,
+      "steps": 786432,
+      "episode_return": 102.62099649429321,
+      "episode_length": 28.34,
+      "velocity_error": 0.9268332123756409,
+      "wall_time_s": 23.449845790863037
+    },
+    {
+      "iteration": 9,
+      "steps": 884736,
+      "episode_return": 96.58670351028442,
+      "episode_length": 28.38,
+      "velocity_error": 0.9049675464630127,
+      "wall_time_s": 26.24294090270996
+    },
+    {
+      "iteration": 10,
+      "steps": 983040,
+      "episode_return": 109.21257873535156,
+      "episode_length": 29.16,
+      "velocity_error": 0.9380896687507629,
+      "wall_time_s": 29.048362493515015
+    },
+    {
+      "iteration": 11,
+      "steps": 1081344,
+      "episode_return": 109.30993530273437,
+      "episode_length": 29.27,
+      "velocity_error": 0.9215939044952393,
+      "wall_time_s": 31.901143312454224
+    },
+    {
+      "iteration": 12,
+      "steps": 1179648,
+      "episode_return": 107.64471881866456,
+      "episode_length": 29.71,
+      "velocity_error": 0.9287679195404053,
+      "wall_time_s": 34.70592641830444
+    },
+    {
+      "iteration": 13,
+      "steps": 1277952,
+      "episode_return": 106.64805004119873,
+      "episode_length": 29.59,
+      "velocity_error": 0.9234167337417603,
+      "wall_time_s": 37.583621978759766
+    },
+    {
+      "iteration": 14,
+      "steps": 1376256,
+      "episode_return": 112.3568762588501,
+      "episode_length": 29.79,
+      "velocity_error": 0.9286286234855652,
+      "wall_time_s": 40.438902616500854
+    },
+    {
+      "iteration": 15,
+      "steps": 1474560,
+      "episode_return": 110.00267227172851,
+      "episode_length": 29.6,
+      "velocity_error": 0.9314571619033813,
+      "wall_time_s": 43.271732807159424
+    },
+    {
+      "iteration": 16,
+      "steps": 1572864,
+      "episode_return": 114.65053859710693,
+      "episode_length": 31.12,
+      "velocity_error": 0.9273989200592041,
+      "wall_time_s": 46.01570105552673
+    },
+    {
+      "iteration": 17,
+      "steps": 1671168,
+      "episode_return": 106.36807613372802,
+      "episode_length": 30.21,
+      "velocity_error": 0.9609405994415283,
+      "wall_time_s": 48.8710355758667
+    },
+    {
+      "iteration": 18,
+      "steps": 1769472,
+      "episode_return": 106.26915252685546,
+      "episode_length": 29.17,
+      "velocity_error": 0.9597328901290894,
+      "wall_time_s": 51.71173858642578
+    },
+    {
+      "iteration": 19,
+      "steps": 1867776,
+      "episode_return": 116.44939958572388,
+      "episode_length": 31.52,
+      "velocity_error": 0.9284031391143799,
+      "wall_time_s": 54.59731578826904
+    },
+    {
+      "iteration": 20,
+      "steps": 1966080,
+      "episode_return": 105.63532077789307,
+      "episode_length": 30.81,
+      "velocity_error": 0.9416807889938354,
+      "wall_time_s": 57.4224898815155
+    },
+    {
+      "iteration": 21,
+      "steps": 2064384,
+      "episode_return": 105.50058492660523,
+      "episode_length": 28.9,
+      "velocity_error": 0.950093150138855,
+      "wall_time_s": 60.23685264587402
+    },
+    {
+      "iteration": 22,
+      "steps": 2162688,
+      "episode_return": 127.19737749099731,
+      "episode_length": 31.75,
+      "velocity_error": 0.9426813125610352,
+      "wall_time_s": 63.12280821800232
+    },
+    {
+      "iteration": 23,
+      "steps": 2260992,
+      "episode_return": 119.12165403366089,
+      "episode_length": 30.54,
+      "velocity_error": 0.9508515000343323,
+      "wall_time_s": 65.92577242851257
+    },
+    {
+      "iteration": 24,
+      "steps": 2359296,
+      "episode_return": 104.90807004928588,
+      "episode_length": 29.33,
+      "velocity_error": 0.9378414750099182,
+      "wall_time_s": 68.76365113258362
+    },
+    {
+      "iteration": 25,
+      "steps": 2457600,
+      "episode_return": 114.46312717437745,
+      "episode_length": 30.58,
+      "velocity_error": 0.9439265727996826,
+      "wall_time_s": 71.57294774055481
+    },
+    {
+      "iteration": 26,
+      "steps": 2555904,
+      "episode_return": 113.43181518554688,
+      "episode_length": 30.64,
+      "velocity_error": 0.9542779922485352,
+      "wall_time_s": 74.34536790847778
+    },
+    {
+      "iteration": 27,
+      "steps": 2654208,
+      "episode_return": 131.81607734680176,
+      "episode_length": 35.13,
+      "velocity_error": 0.9451918601989746,
+      "wall_time_s": 77.16156816482544
+    },
+    {
+      "iteration": 28,
+      "steps": 2752512,
+      "episode_return": 114.52949146270753,
+      "episode_length": 30.05,
+      "velocity_error": 0.9690186977386475,
+      "wall_time_s": 79.95171093940735
+    },
+    {
+      "iteration": 29,
+      "steps": 2850816,
+      "episode_return": 116.50498268127441,
+      "episode_length": 31.05,
+      "velocity_error": 0.9513624906539917,
+      "wall_time_s": 82.81020832061768
+    },
+    {
+      "iteration": 30,
+      "steps": 2949120,
+      "episode_return": 124.7595528793335,
+      "episode_length": 33.98,
+      "velocity_error": 0.9652272462844849,
+      "wall_time_s": 85.62332487106323
+    },
+    {
+      "iteration": 31,
+      "steps": 3047424,
+      "episode_return": 124.07453365325928,
+      "episode_length": 34.16,
+      "velocity_error": 0.9520648717880249,
+      "wall_time_s": 88.48560929298401
+    },
+    {
+      "iteration": 32,
+      "steps": 3145728,
+      "episode_return": 124.3085345840454,
+      "episode_length": 33.33,
+      "velocity_error": 0.9702185392379761,
+      "wall_time_s": 91.36454343795776
+    },
+    {
+      "iteration": 33,
+      "steps": 3244032,
+      "episode_return": 126.31554080963134,
+      "episode_length": 32.74,
+      "velocity_error": 0.9603831171989441,
+      "wall_time_s": 94.17845726013184
+    },
+    {
+      "iteration": 34,
+      "steps": 3342336,
+      "episode_return": 127.47643707275391,
+      "episode_length": 32.95,
+      "velocity_error": 0.9646838903427124,
+      "wall_time_s": 96.98521971702576
+    },
+    {
+      "iteration": 35,
+      "steps": 3440640,
+      "episode_return": 127.28936855316162,
+      "episode_length": 33.17,
+      "velocity_error": 0.9773199558258057,
+      "wall_time_s": 99.82769298553467
+    },
+    {
+      "iteration": 36,
+      "steps": 3538944,
+      "episode_return": 128.6926502799988,
+      "episode_length": 32.98,
+      "velocity_error": 0.9501713514328003,
+      "wall_time_s": 102.67816948890686
+    },
+    {
+      "iteration": 37,
+      "steps": 3637248,
+      "episode_return": 124.74274709701538,
+      "episode_length": 32.72,
+      "velocity_error": 0.9730210304260254,
+      "wall_time_s": 105.5717921257019
+    },
+    {
+      "iteration": 38,
+      "steps": 3735552,
+      "episode_return": 124.13189167022705,
+      "episode_length": 32.18,
+      "velocity_error": 0.9624998569488525,
+      "wall_time_s": 108.40725088119507
+    },
+    {
+      "iteration": 39,
+      "steps": 3833856,
+      "episode_return": 119.20213068008422,
+      "episode_length": 31.25,
+      "velocity_error": 0.9477269649505615,
+      "wall_time_s": 111.28377151489258
+    },
+    {
+      "iteration": 40,
+      "steps": 3932160,
+      "episode_return": 137.94384666442872,
+      "episode_length": 36.7,
+      "velocity_error": 0.966565728187561,
+      "wall_time_s": 114.09787178039551
+    },
+    {
+      "iteration": 41,
+      "steps": 4030464,
+      "episode_return": 134.02895469665526,
+      "episode_length": 33.82,
+      "velocity_error": 0.9852337837219238,
+      "wall_time_s": 116.98041701316833
+    },
+    {
+      "iteration": 42,
+      "steps": 4128768,
+      "episode_return": 137.59584087371826,
+      "episode_length": 35.77,
+      "velocity_error": 0.9656224250793457,
+      "wall_time_s": 119.73527026176453
+    },
+    {
+      "iteration": 43,
+      "steps": 4227072,
+      "episode_return": 136.44443037033082,
+      "episode_length": 35.49,
+      "velocity_error": 0.9860678315162659,
+      "wall_time_s": 122.59315133094788
+    },
+    {
+      "iteration": 44,
+      "steps": 4325376,
+      "episode_return": 135.5652314376831,
+      "episode_length": 34.78,
+      "velocity_error": 0.9677388668060303,
+      "wall_time_s": 125.42820858955383
+    },
+    {
+      "iteration": 45,
+      "steps": 4423680,
+      "episode_return": 137.20028888702393,
+      "episode_length": 36.2,
+      "velocity_error": 0.9692472219467163,
+      "wall_time_s": 128.29501390457153
+    },
+    {
+      "iteration": 46,
+      "steps": 4521984,
+      "episode_return": 127.32494861602783,
+      "episode_length": 34.32,
+      "velocity_error": 0.9805281162261963,
+      "wall_time_s": 131.1015989780426
+    },
+    {
+      "iteration": 47,
+      "steps": 4620288,
+      "episode_return": 146.3926155090332,
+      "episode_length": 37.37,
+      "velocity_error": 1.000788688659668,
+      "wall_time_s": 133.98169493675232
+    },
+    {
+      "iteration": 48,
+      "steps": 4718592,
+      "episode_return": 130.64961290359497,
+      "episode_length": 35.79,
+      "velocity_error": 0.9773132801055908,
+      "wall_time_s": 136.84934735298157
+    },
+    {
+      "iteration": 49,
+      "steps": 4816896,
+      "episode_return": 149.05436798095704,
+      "episode_length": 36.77,
+      "velocity_error": 0.9832942485809326,
+      "wall_time_s": 139.61291432380676
+    },
+    {
+      "iteration": 50,
+      "steps": 4915200,
+      "episode_return": 140.18602478027344,
+      "episode_length": 37.47,
+      "velocity_error": 0.9802249073982239,
+      "wall_time_s": 142.45134353637695
+    },
+    {
+      "iteration": 51,
+      "steps": 5013504,
+      "episode_return": 142.9000162887573,
+      "episode_length": 35.77,
+      "velocity_error": 0.9961031675338745,
+      "wall_time_s": 145.34342908859253
+    },
+    {
+      "iteration": 52,
+      "steps": 5111808,
+      "episode_return": 152.07997608184814,
+      "episode_length": 39.3,
+      "velocity_error": 0.9745660424232483,
+      "wall_time_s": 148.12033939361572
+    },
+    {
+      "iteration": 53,
+      "steps": 5210112,
+      "episode_return": 140.99183559417725,
+      "episode_length": 36.6,
+      "velocity_error": 0.983780026435852,
+      "wall_time_s": 150.9997136592865
+    },
+    {
+      "iteration": 54,
+      "steps": 5308416,
+      "episode_return": 159.36524906158448,
+      "episode_length": 39.16,
+      "velocity_error": 0.9817870855331421,
+      "wall_time_s": 153.7766990661621
+    },
+    {
+      "iteration": 55,
+      "steps": 5406720,
+      "episode_return": 153.7825645828247,
+      "episode_length": 38.4,
+      "velocity_error": 0.9886335730552673,
+      "wall_time_s": 156.64136624336243
+    },
+    {
+      "iteration": 56,
+      "steps": 5505024,
+      "episode_return": 175.15817153930664,
+      "episode_length": 45.05,
+      "velocity_error": 0.976466953754425,
+      "wall_time_s": 159.4922387599945
+    },
+    {
+      "iteration": 57,
+      "steps": 5603328,
+      "episode_return": 160.31768722534179,
+      "episode_length": 40.75,
+      "velocity_error": 0.9900602102279663,
+      "wall_time_s": 162.25142526626587
+    },
+    {
+      "iteration": 58,
+      "steps": 5701632,
+      "episode_return": 147.78054904937744,
+      "episode_length": 36.88,
+      "velocity_error": 0.9828831553459167,
+      "wall_time_s": 165.08436489105225
+    },
+    {
+      "iteration": 59,
+      "steps": 5799936,
+      "episode_return": 150.75643714904785,
+      "episode_length": 38.43,
+      "velocity_error": 0.9740253686904907,
+      "wall_time_s": 167.90384149551392
+    },
+    {
+      "iteration": 60,
+      "steps": 5898240,
+      "episode_return": 171.17796558380127,
+      "episode_length": 42.23,
+      "velocity_error": 0.999550461769104,
+      "wall_time_s": 170.7772138118744
+    },
+    {
+      "iteration": 61,
+      "steps": 5996544,
+      "episode_return": 161.8402415084839,
+      "episode_length": 41.53,
+      "velocity_error": 0.9904969930648804,
+      "wall_time_s": 173.70898127555847
+    },
+    {
+      "iteration": 62,
+      "steps": 6094848,
+      "episode_return": 158.6326950454712,
+      "episode_length": 41.22,
+      "velocity_error": 0.9944214820861816,
+      "wall_time_s": 176.51581811904907
+    },
+    {
+      "iteration": 63,
+      "steps": 6193152,
+      "episode_return": 161.43846729278565,
+      "episode_length": 40.4,
+      "velocity_error": 1.0009132623672485,
+      "wall_time_s": 179.36982798576355
+    },
+    {
+      "iteration": 64,
+      "steps": 6291456,
+      "episode_return": 184.2625260925293,
+      "episode_length": 44.2,
+      "velocity_error": 1.0134189128875732,
+      "wall_time_s": 182.12545013427734
+    },
+    {
+      "iteration": 65,
+      "steps": 6389760,
+      "episode_return": 167.99256076812745,
+      "episode_length": 42.7,
+      "velocity_error": 0.9961287975311279,
+      "wall_time_s": 184.99465417861938
+    },
+    {
+      "iteration": 66,
+      "steps": 6488064,
+      "episode_return": 193.7645149230957,
+      "episode_length": 45.52,
+      "velocity_error": 0.9863587021827698,
+      "wall_time_s": 187.86554288864136
+    },
+    {
+      "iteration": 67,
+      "steps": 6586368,
+      "episode_return": 169.99618480682372,
+      "episode_length": 44.1,
+      "velocity_error": 1.0035054683685303,
+      "wall_time_s": 190.73353624343872
+    },
+    {
+      "iteration": 68,
+      "steps": 6684672,
+      "episode_return": 183.6805080795288,
+      "episode_length": 45.91,
+      "velocity_error": 1.0133323669433594,
+      "wall_time_s": 193.58363842964172
+    },
+    {
+      "iteration": 69,
+      "steps": 6782976,
+      "episode_return": 185.71767267227173,
+      "episode_length": 45.37,
+      "velocity_error": 1.0079102516174316,
+      "wall_time_s": 196.397034406662
+    },
+    {
+      "iteration": 70,
+      "steps": 6881280,
+      "episode_return": 172.61521045684813,
+      "episode_length": 43.24,
+      "velocity_error": 0.9956117272377014,
+      "wall_time_s": 199.2554349899292
+    },
+    {
+      "iteration": 71,
+      "steps": 6979584,
+      "episode_return": 176.7730951309204,
+      "episode_length": 45.45,
+      "velocity_error": 0.9997778534889221,
+      "wall_time_s": 202.11391472816467
+    },
+    {
+      "iteration": 72,
+      "steps": 7077888,
+      "episode_return": 184.29758457183837,
+      "episode_length": 46.3,
+      "velocity_error": 0.9932879209518433,
+      "wall_time_s": 204.9386875629425
+    },
+    {
+      "iteration": 73,
+      "steps": 7176192,
+      "episode_return": 160.68651527404785,
+      "episode_length": 41.91,
+      "velocity_error": 1.0194754600524902,
+      "wall_time_s": 207.83076739311218
+    },
+    {
+      "iteration": 74,
+      "steps": 7274496,
+      "episode_return": 171.4877783203125,
+      "episode_length": 45.76,
+      "velocity_error": 1.0030499696731567,
+      "wall_time_s": 210.62893509864807
+    },
+    {
+      "iteration": 75,
+      "steps": 7372800,
+      "episode_return": 194.81907400131226,
+      "episode_length": 47.24,
+      "velocity_error": 1.0122618675231934,
+      "wall_time_s": 213.46445727348328
+    },
+    {
+      "iteration": 76,
+      "steps": 7471104,
+      "episode_return": 184.93594482421875,
+      "episode_length": 44.05,
+      "velocity_error": 0.9940077662467957,
+      "wall_time_s": 216.260094165802
+    },
+    {
+      "iteration": 77,
+      "steps": 7569408,
+      "episode_return": 193.55000244140626,
+      "episode_length": 48.18,
+      "velocity_error": 1.0220892429351807,
+      "wall_time_s": 219.12150049209595
+    },
+    {
+      "iteration": 78,
+      "steps": 7667712,
+      "episode_return": 193.6397801589966,
+      "episode_length": 48.38,
+      "velocity_error": 1.0009758472442627,
+      "wall_time_s": 221.94305801391602
+    },
+    {
+      "iteration": 79,
+      "steps": 7766016,
+      "episode_return": 181.25001670837403,
+      "episode_length": 46.86,
+      "velocity_error": 1.0251309871673584,
+      "wall_time_s": 224.72888278961182
+    },
+    {
+      "iteration": 80,
+      "steps": 7864320,
+      "episode_return": 213.94752817153932,
+      "episode_length": 51.73,
+      "velocity_error": 1.0125393867492676,
+      "wall_time_s": 227.60732221603394
+    },
+    {
+      "iteration": 81,
+      "steps": 7962624,
+      "episode_return": 210.39911956787108,
+      "episode_length": 52.69,
+      "velocity_error": 1.0058231353759766,
+      "wall_time_s": 230.46782541275024
+    },
+    {
+      "iteration": 82,
+      "steps": 8060928,
+      "episode_return": 180.29937076568604,
+      "episode_length": 46.48,
+      "velocity_error": 1.0089277029037476,
+      "wall_time_s": 233.31350874900818
+    },
+    {
+      "iteration": 83,
+      "steps": 8159232,
+      "episode_return": 198.09650871276855,
+      "episode_length": 49.71,
+      "velocity_error": 1.0099128484725952,
+      "wall_time_s": 236.17007875442505
+    },
+    {
+      "iteration": 84,
+      "steps": 8257536,
+      "episode_return": 213.85683181762695,
+      "episode_length": 50.16,
+      "velocity_error": 1.0227148532867432,
+      "wall_time_s": 238.98525381088257
+    },
+    {
+      "iteration": 85,
+      "steps": 8355840,
+      "episode_return": 228.11473976135255,
+      "episode_length": 56.95,
+      "velocity_error": 1.0125796794891357,
+      "wall_time_s": 241.92552876472473
+    },
+    {
+      "iteration": 86,
+      "steps": 8454144,
+      "episode_return": 207.1935179901123,
+      "episode_length": 50.31,
+      "velocity_error": 1.0196552276611328,
+      "wall_time_s": 244.76069569587708
+    },
+    {
+      "iteration": 87,
+      "steps": 8552448,
+      "episode_return": 225.9973776435852,
+      "episode_length": 53.85,
+      "velocity_error": 1.0174119472503662,
+      "wall_time_s": 247.6594181060791
+    },
+    {
+      "iteration": 88,
+      "steps": 8650752,
+      "episode_return": 193.71933826446534,
+      "episode_length": 48.5,
+      "velocity_error": 1.021468162536621,
+      "wall_time_s": 250.50356698036194
+    },
+    {
+      "iteration": 89,
+      "steps": 8749056,
+      "episode_return": 233.02940628051758,
+      "episode_length": 57.4,
+      "velocity_error": 1.0009093284606934,
+      "wall_time_s": 253.42978811264038
+    },
+    {
+      "iteration": 90,
+      "steps": 8847360,
+      "episode_return": 219.39925102233886,
+      "episode_length": 54.42,
+      "velocity_error": 1.0040926933288574,
+      "wall_time_s": 256.2543375492096
+    },
+    {
+      "iteration": 91,
+      "steps": 8945664,
+      "episode_return": 211.36455383300782,
+      "episode_length": 53.59,
+      "velocity_error": 1.0265922546386719,
+      "wall_time_s": 259.14291858673096
+    },
+    {
+      "iteration": 92,
+      "steps": 9043968,
+      "episode_return": 235.2469637298584,
+      "episode_length": 57.39,
+      "velocity_error": 1.0319404602050781,
+      "wall_time_s": 262.0200448036194
+    },
+    {
+      "iteration": 93,
+      "steps": 9142272,
+      "episode_return": 234.5786628341675,
+      "episode_length": 56.61,
+      "velocity_error": 1.0071704387664795,
+      "wall_time_s": 264.8541853427887
+    },
+    {
+      "iteration": 94,
+      "steps": 9240576,
+      "episode_return": 218.1320265197754,
+      "episode_length": 56.48,
+      "velocity_error": 1.0158058404922485,
+      "wall_time_s": 267.7129592895508
+    },
+    {
+      "iteration": 95,
+      "steps": 9338880,
+      "episode_return": 224.6692321777344,
+      "episode_length": 56.21,
+      "velocity_error": 1.0101373195648193,
+      "wall_time_s": 270.5820996761322
+    },
+    {
+      "iteration": 96,
+      "steps": 9437184,
+      "episode_return": 217.34636611938475,
+      "episode_length": 55.41,
+      "velocity_error": 1.0158591270446777,
+      "wall_time_s": 273.41609168052673
+    },
+    {
+      "iteration": 97,
+      "steps": 9535488,
+      "episode_return": 229.88628074645996,
+      "episode_length": 58.1,
+      "velocity_error": 1.009185791015625,
+      "wall_time_s": 276.28610706329346
+    },
+    {
+      "iteration": 98,
+      "steps": 9633792,
+      "episode_return": 260.93883285522463,
+      "episode_length": 65.86,
+      "velocity_error": 1.024709939956665,
+      "wall_time_s": 279.055828332901
+    },
+    {
+      "iteration": 99,
+      "steps": 9732096,
+      "episode_return": 237.6948811340332,
+      "episode_length": 60.65,
+      "velocity_error": 1.0275781154632568,
+      "wall_time_s": 281.89395403862
+    },
+    {
+      "iteration": 100,
+      "steps": 9830400,
+      "episode_return": 257.633447265625,
+      "episode_length": 64.54,
+      "velocity_error": 1.0162718296051025,
+      "wall_time_s": 284.685022354126
+    },
+    {
+      "iteration": 101,
+      "steps": 9928704,
+      "episode_return": 255.64588594436646,
+      "episode_length": 63.8,
+      "velocity_error": 1.0241925716400146,
+      "wall_time_s": 287.52090430259705
+    },
+    {
+      "iteration": 102,
+      "steps": 10027008,
+      "episode_return": 278.4403918838501,
+      "episode_length": 69.87,
+      "velocity_error": 1.0246820449829102,
+      "wall_time_s": 290.4228529930115
+    },
+    {
+      "iteration": 103,
+      "steps": 10125312,
+      "episode_return": 286.8632623291016,
+      "episode_length": 71.51,
+      "velocity_error": 1.0255532264709473,
+      "wall_time_s": 293.23165011405945
+    },
+    {
+      "iteration": 104,
+      "steps": 10223616,
+      "episode_return": 256.0353453826904,
+      "episode_length": 64.36,
+      "velocity_error": 1.0166555643081665,
+      "wall_time_s": 296.0930709838867
+    },
+    {
+      "iteration": 105,
+      "steps": 10321920,
+      "episode_return": 284.31342826843263,
+      "episode_length": 69.95,
+      "velocity_error": 1.0233886241912842,
+      "wall_time_s": 298.8916606903076
+    },
+    {
+      "iteration": 106,
+      "steps": 10420224,
+      "episode_return": 320.5141271972656,
+      "episode_length": 72.09,
+      "velocity_error": 1.0158801078796387,
+      "wall_time_s": 301.7503697872162
+    },
+    {
+      "iteration": 107,
+      "steps": 10518528,
+      "episode_return": 277.52895362854,
+      "episode_length": 67.73,
+      "velocity_error": 1.023656964302063,
+      "wall_time_s": 304.5640158653259
+    },
+    {
+      "iteration": 108,
+      "steps": 10616832,
+      "episode_return": 209.98826877593993,
+      "episode_length": 60.21,
+      "velocity_error": 1.0218440294265747,
+      "wall_time_s": 307.4245767593384
+    },
+    {
+      "iteration": 109,
+      "steps": 10715136,
+      "episode_return": 276.69685333251954,
+      "episode_length": 67.94,
+      "velocity_error": 1.0524258613586426,
+      "wall_time_s": 310.3058307170868
+    },
+    {
+      "iteration": 110,
+      "steps": 10813440,
+      "episode_return": 310.32290977478027,
+      "episode_length": 74.5,
+      "velocity_error": 1.038599967956543,
+      "wall_time_s": 313.07697916030884
+    },
+    {
+      "iteration": 111,
+      "steps": 10911744,
+      "episode_return": 320.42959957122804,
+      "episode_length": 76.17,
+      "velocity_error": 1.0302172899246216,
+      "wall_time_s": 315.9142282009125
+    },
+    {
+      "iteration": 112,
+      "steps": 11010048,
+      "episode_return": 290.328770904541,
+      "episode_length": 73.64,
+      "velocity_error": 1.0392433404922485,
+      "wall_time_s": 318.75209951400757
+    },
+    {
+      "iteration": 113,
+      "steps": 11108352,
+      "episode_return": 302.47973838806155,
+      "episode_length": 78.65,
+      "velocity_error": 1.0144267082214355,
+      "wall_time_s": 321.5866105556488
+    },
+    {
+      "iteration": 114,
+      "steps": 11206656,
+      "episode_return": 273.11370990753176,
+      "episode_length": 69.29,
+      "velocity_error": 1.033204436302185,
+      "wall_time_s": 324.40165972709656
+    },
+    {
+      "iteration": 115,
+      "steps": 11304960,
+      "episode_return": 282.3638483428955,
+      "episode_length": 73.0,
+      "velocity_error": 1.036657691001892,
+      "wall_time_s": 327.15582060813904
+    },
+    {
+      "iteration": 116,
+      "steps": 11403264,
+      "episode_return": 307.02535636901854,
+      "episode_length": 73.99,
+      "velocity_error": 1.033421516418457,
+      "wall_time_s": 330.04668974876404
+    },
+    {
+      "iteration": 117,
+      "steps": 11501568,
+      "episode_return": 312.56429920196535,
+      "episode_length": 76.61,
+      "velocity_error": 1.0317580699920654,
+      "wall_time_s": 332.88232374191284
+    },
+    {
+      "iteration": 118,
+      "steps": 11599872,
+      "episode_return": 332.86081787109373,
+      "episode_length": 86.25,
+      "velocity_error": 1.0437140464782715,
+      "wall_time_s": 335.688933134079
+    },
+    {
+      "iteration": 119,
+      "steps": 11698176,
+      "episode_return": 311.59975440979,
+      "episode_length": 78.79,
+      "velocity_error": 1.0502283573150635,
+      "wall_time_s": 338.52513909339905
+    },
+    {
+      "iteration": 120,
+      "steps": 11796480,
+      "episode_return": 370.0172904586792,
+      "episode_length": 88.46,
+      "velocity_error": 1.042372226715088,
+      "wall_time_s": 341.3914062976837
+    },
+    {
+      "iteration": 121,
+      "steps": 11894784,
+      "episode_return": 364.39617126464844,
+      "episode_length": 84.97,
+      "velocity_error": 1.038191318511963,
+      "wall_time_s": 344.25639176368713
+    },
+    {
+      "iteration": 122,
+      "steps": 11993088,
+      "episode_return": 361.69495262145995,
+      "episode_length": 85.93,
+      "velocity_error": 1.0687239170074463,
+      "wall_time_s": 347.1087095737457
+    },
+    {
+      "iteration": 123,
+      "steps": 12091392,
+      "episode_return": 317.01372108459475,
+      "episode_length": 80.83,
+      "velocity_error": 1.0447016954421997,
+      "wall_time_s": 349.9695026874542
+    },
+    {
+      "iteration": 124,
+      "steps": 12189696,
+      "episode_return": 355.3434934997559,
+      "episode_length": 87.47,
+      "velocity_error": 1.0586313009262085,
+      "wall_time_s": 352.7938666343689
+    },
+    {
+      "iteration": 125,
+      "steps": 12288000,
+      "episode_return": 355.04203430175784,
+      "episode_length": 94.82,
+      "velocity_error": 1.0498442649841309,
+      "wall_time_s": 355.6575186252594
+    },
+    {
+      "iteration": 126,
+      "steps": 12386304,
+      "episode_return": 409.6454319763184,
+      "episode_length": 97.63,
+      "velocity_error": 1.0414104461669922,
+      "wall_time_s": 358.4892385005951
+    },
+    {
+      "iteration": 127,
+      "steps": 12484608,
+      "episode_return": 391.1815354156494,
+      "episode_length": 98.68,
+      "velocity_error": 1.0362956523895264,
+      "wall_time_s": 361.3948128223419
+    },
+    {
+      "iteration": 128,
+      "steps": 12582912,
+      "episode_return": 352.67545280456545,
+      "episode_length": 88.4,
+      "velocity_error": 1.064530372619629,
+      "wall_time_s": 364.1994569301605
+    },
+    {
+      "iteration": 129,
+      "steps": 12681216,
+      "episode_return": 381.0061947250366,
+      "episode_length": 98.66,
+      "velocity_error": 1.054718255996704,
+      "wall_time_s": 367.08809423446655
+    },
+    {
+      "iteration": 130,
+      "steps": 12779520,
+      "episode_return": 347.11817260742185,
+      "episode_length": 86.92,
+      "velocity_error": 1.0522198677062988,
+      "wall_time_s": 369.90286779403687
+    },
+    {
+      "iteration": 131,
+      "steps": 12877824,
+      "episode_return": 333.23638969421387,
+      "episode_length": 88.1,
+      "velocity_error": 1.0649157762527466,
+      "wall_time_s": 372.7254490852356
+    },
+    {
+      "iteration": 132,
+      "steps": 12976128,
+      "episode_return": 390.88079219818115,
+      "episode_length": 96.74,
+      "velocity_error": 1.0677614212036133,
+      "wall_time_s": 375.5403072834015
+    },
+    {
+      "iteration": 133,
+      "steps": 13074432,
+      "episode_return": 441.8431034851074,
+      "episode_length": 108.4,
+      "velocity_error": 1.0549274682998657,
+      "wall_time_s": 378.3625068664551
+    },
+    {
+      "iteration": 134,
+      "steps": 13172736,
+      "episode_return": 424.298885345459,
+      "episode_length": 105.1,
+      "velocity_error": 1.0713467597961426,
+      "wall_time_s": 381.24729347229004
+    },
+    {
+      "iteration": 135,
+      "steps": 13271040,
+      "episode_return": 420.27449310302734,
+      "episode_length": 106.36,
+      "velocity_error": 1.0624966621398926,
+      "wall_time_s": 384.1324350833893
+    },
+    {
+      "iteration": 136,
+      "steps": 13369344,
+      "episode_return": 438.8026668548584,
+      "episode_length": 106.89,
+      "velocity_error": 1.0749967098236084,
+      "wall_time_s": 386.8579649925232
+    },
+    {
+      "iteration": 137,
+      "steps": 13467648,
+      "episode_return": 451.92350761413576,
+      "episode_length": 111.01,
+      "velocity_error": 1.0625845193862915,
+      "wall_time_s": 389.7036118507385
+    },
+    {
+      "iteration": 138,
+      "steps": 13565952,
+      "episode_return": 426.46771118164065,
+      "episode_length": 110.24,
+      "velocity_error": 1.083406686782837,
+      "wall_time_s": 392.60549330711365
+    },
+    {
+      "iteration": 139,
+      "steps": 13664256,
+      "episode_return": 469.75245002746584,
+      "episode_length": 115.22,
+      "velocity_error": 1.090695858001709,
+      "wall_time_s": 395.4279041290283
+    },
+    {
+      "iteration": 140,
+      "steps": 13762560,
+      "episode_return": 404.34299400329587,
+      "episode_length": 106.22,
+      "velocity_error": 1.0811268091201782,
+      "wall_time_s": 398.2402138710022
+    },
+    {
+      "iteration": 141,
+      "steps": 13860864,
+      "episode_return": 451.9624446868896,
+      "episode_length": 111.69,
+      "velocity_error": 1.088947057723999,
+      "wall_time_s": 401.0216829776764
+    },
+    {
+      "iteration": 142,
+      "steps": 13959168,
+      "episode_return": 443.0008156585693,
+      "episode_length": 111.59,
+      "velocity_error": 1.0788562297821045,
+      "wall_time_s": 403.8515188694
+    },
+    {
+      "iteration": 143,
+      "steps": 14057472,
+      "episode_return": 432.4382231140137,
+      "episode_length": 114.1,
+      "velocity_error": 1.0663950443267822,
+      "wall_time_s": 406.7102370262146
+    },
+    {
+      "iteration": 144,
+      "steps": 14155776,
+      "episode_return": 468.276181640625,
+      "episode_length": 110.41,
+      "velocity_error": 1.0806984901428223,
+      "wall_time_s": 409.51211977005005
+    },
+    {
+      "iteration": 145,
+      "steps": 14254080,
+      "episode_return": 482.4979709625244,
+      "episode_length": 131.0,
+      "velocity_error": 1.1036407947540283,
+      "wall_time_s": 412.38080883026123
+    },
+    {
+      "iteration": 146,
+      "steps": 14352384,
+      "episode_return": 418.439165802002,
+      "episode_length": 116.93,
+      "velocity_error": 1.0863877534866333,
+      "wall_time_s": 415.15774393081665
+    },
+    {
+      "iteration": 147,
+      "steps": 14450688,
+      "episode_return": 490.533794631958,
+      "episode_length": 122.46,
+      "velocity_error": 1.075656771659851,
+      "wall_time_s": 418.04129242897034
+    },
+    {
+      "iteration": 148,
+      "steps": 14548992,
+      "episode_return": 522.9362808036805,
+      "episode_length": 134.43,
+      "velocity_error": 1.0927993059158325,
+      "wall_time_s": 420.8717465400696
+    },
+    {
+      "iteration": 149,
+      "steps": 14647296,
+      "episode_return": 521.4153913879395,
+      "episode_length": 127.9,
+      "velocity_error": 1.0923750400543213,
+      "wall_time_s": 423.750572681427
+    },
+    {
+      "iteration": 150,
+      "steps": 14745600,
+      "episode_return": 467.83313667297364,
+      "episode_length": 119.52,
+      "velocity_error": 1.0939805507659912,
+      "wall_time_s": 426.5308802127838
+    },
+    {
+      "iteration": 151,
+      "steps": 14843904,
+      "episode_return": 521.1462152099609,
+      "episode_length": 139.64,
+      "velocity_error": 1.0952495336532593,
+      "wall_time_s": 429.3575370311737
+    },
+    {
+      "iteration": 152,
+      "steps": 14942208,
+      "episode_return": 514.4215341949463,
+      "episode_length": 137.25,
+      "velocity_error": 1.0913939476013184,
+      "wall_time_s": 432.2168447971344
+    },
+    {
+      "iteration": 153,
+      "steps": 15040512,
+      "episode_return": 399.710258102417,
+      "episode_length": 111.04,
+      "velocity_error": 1.0976166725158691,
+      "wall_time_s": 434.98842215538025
+    },
+    {
+      "iteration": 154,
+      "steps": 15138816,
+      "episode_return": 530.4045973968506,
+      "episode_length": 127.65,
+      "velocity_error": 1.0805457830429077,
+      "wall_time_s": 437.83532071113586
+    },
+    {
+      "iteration": 155,
+      "steps": 15237120,
+      "episode_return": 479.83014617919923,
+      "episode_length": 123.0,
+      "velocity_error": 1.0688753128051758,
+      "wall_time_s": 440.7313349246979
+    },
+    {
+      "iteration": 156,
+      "steps": 15335424,
+      "episode_return": 579.2872590255737,
+      "episode_length": 143.08,
+      "velocity_error": 1.0773239135742188,
+      "wall_time_s": 443.586092710495
+    },
+    {
+      "iteration": 157,
+      "steps": 15433728,
+      "episode_return": 651.0939937591553,
+      "episode_length": 153.05,
+      "velocity_error": 1.1024928092956543,
+      "wall_time_s": 446.46466398239136
+    },
+    {
+      "iteration": 158,
+      "steps": 15532032,
+      "episode_return": 541.9886345672608,
+      "episode_length": 143.8,
+      "velocity_error": 1.0786643028259277,
+      "wall_time_s": 449.2890601158142
+    },
+    {
+      "iteration": 159,
+      "steps": 15630336,
+      "episode_return": 521.3249419403077,
+      "episode_length": 139.0,
+      "velocity_error": 1.0718095302581787,
+      "wall_time_s": 452.13700461387634
+    },
+    {
+      "iteration": 160,
+      "steps": 15728640,
+      "episode_return": 554.3732671356202,
+      "episode_length": 147.15,
+      "velocity_error": 1.0933985710144043,
+      "wall_time_s": 454.94056224823
+    },
+    {
+      "iteration": 161,
+      "steps": 15826944,
+      "episode_return": 579.8502544021607,
+      "episode_length": 150.74,
+      "velocity_error": 1.0972516536712646,
+      "wall_time_s": 457.80870628356934
+    },
+    {
+      "iteration": 162,
+      "steps": 15925248,
+      "episode_return": 566.143119430542,
+      "episode_length": 136.79,
+      "velocity_error": 1.0737199783325195,
+      "wall_time_s": 460.56752347946167
+    },
+    {
+      "iteration": 163,
+      "steps": 16023552,
+      "episode_return": 641.8689714813232,
+      "episode_length": 155.37,
+      "velocity_error": 1.1171103715896606,
+      "wall_time_s": 463.44211602211
+    },
+    {
+      "iteration": 164,
+      "steps": 16121856,
+      "episode_return": 533.4597477722168,
+      "episode_length": 137.17,
+      "velocity_error": 1.1168934106826782,
+      "wall_time_s": 466.2502484321594
+    },
+    {
+      "iteration": 165,
+      "steps": 16220160,
+      "episode_return": 585.5777571105957,
+      "episode_length": 161.21,
+      "velocity_error": 1.1263940334320068,
+      "wall_time_s": 469.0893397331238
+    },
+    {
+      "iteration": 166,
+      "steps": 16318464,
+      "episode_return": 633.1134944152832,
+      "episode_length": 162.25,
+      "velocity_error": 1.1114015579223633,
+      "wall_time_s": 471.92254424095154
+    },
+    {
+      "iteration": 167,
+      "steps": 16416768,
+      "episode_return": 646.1024839782715,
+      "episode_length": 174.2,
+      "velocity_error": 1.0968563556671143,
+      "wall_time_s": 474.7159593105316
+    },
+    {
+      "iteration": 168,
+      "steps": 16515072,
+      "episode_return": 632.359578704834,
+      "episode_length": 165.93,
+      "velocity_error": 1.1038273572921753,
+      "wall_time_s": 477.55100893974304
+    },
+    {
+      "iteration": 169,
+      "steps": 16613376,
+      "episode_return": 647.0682748413086,
+      "episode_length": 177.25,
+      "velocity_error": 1.1166595220565796,
+      "wall_time_s": 480.432501077652
+    },
+    {
+      "iteration": 170,
+      "steps": 16711680,
+      "episode_return": 673.2133642578125,
+      "episode_length": 174.02,
+      "velocity_error": 1.1138603687286377,
+      "wall_time_s": 483.2301516532898
+    },
+    {
+      "iteration": 171,
+      "steps": 16809984,
+      "episode_return": 728.6828588867188,
+      "episode_length": 192.14,
+      "velocity_error": 1.1231359243392944,
+      "wall_time_s": 486.09874081611633
+    },
+    {
+      "iteration": 172,
+      "steps": 16908288,
+      "episode_return": 561.6628229522705,
+      "episode_length": 160.44,
+      "velocity_error": 1.1317229270935059,
+      "wall_time_s": 488.9235920906067
+    },
+    {
+      "iteration": 173,
+      "steps": 17006592,
+      "episode_return": 620.7063318634033,
+      "episode_length": 170.03,
+      "velocity_error": 1.1156096458435059,
+      "wall_time_s": 491.78547859191895
+    },
+    {
+      "iteration": 174,
+      "steps": 17104896,
+      "episode_return": 715.0604347229004,
+      "episode_length": 180.5,
+      "velocity_error": 1.11680269241333,
+      "wall_time_s": 494.6037828922272
+    },
+    {
+      "iteration": 175,
+      "steps": 17203200,
+      "episode_return": 680.7394224929809,
+      "episode_length": 175.92,
+      "velocity_error": 1.1120436191558838,
+      "wall_time_s": 497.4642641544342
+    },
+    {
+      "iteration": 176,
+      "steps": 17301504,
+      "episode_return": 652.0569593811035,
+      "episode_length": 172.82,
+      "velocity_error": 1.104021668434143,
+      "wall_time_s": 500.2547969818115
+    },
+    {
+      "iteration": 177,
+      "steps": 17399808,
+      "episode_return": 687.3708757019043,
+      "episode_length": 179.11,
+      "velocity_error": 1.1170611381530762,
+      "wall_time_s": 503.0917184352875
+    },
+    {
+      "iteration": 178,
+      "steps": 17498112,
+      "episode_return": 830.9425086212158,
+      "episode_length": 202.65,
+      "velocity_error": 1.1286191940307617,
+      "wall_time_s": 505.91804480552673
+    },
+    {
+      "iteration": 179,
+      "steps": 17596416,
+      "episode_return": 804.8126828002929,
+      "episode_length": 192.15,
+      "velocity_error": 1.112408995628357,
+      "wall_time_s": 508.7749125957489
+    },
+    {
+      "iteration": 180,
+      "steps": 17694720,
+      "episode_return": 696.0640655517578,
+      "episode_length": 189.11,
+      "velocity_error": 1.1264269351959229,
+      "wall_time_s": 511.5940065383911
+    },
+    {
+      "iteration": 181,
+      "steps": 17793024,
+      "episode_return": 766.7543655776977,
+      "episode_length": 199.55,
+      "velocity_error": 1.1340175867080688,
+      "wall_time_s": 514.4419414997101
+    },
+    {
+      "iteration": 182,
+      "steps": 17891328,
+      "episode_return": 876.1372164916992,
+      "episode_length": 234.83,
+      "velocity_error": 1.1310356855392456,
+      "wall_time_s": 517.2438464164734
+    },
+    {
+      "iteration": 183,
+      "steps": 17989632,
+      "episode_return": 768.554429321289,
+      "episode_length": 183.86,
+      "velocity_error": 1.1145515441894531,
+      "wall_time_s": 520.1369948387146
+    },
+    {
+      "iteration": 184,
+      "steps": 18087936,
+      "episode_return": 778.6069918823242,
+      "episode_length": 190.92,
+      "velocity_error": 1.1176941394805908,
+      "wall_time_s": 522.956710100174
+    },
+    {
+      "iteration": 185,
+      "steps": 18186240,
+      "episode_return": 805.1579345703125,
+      "episode_length": 210.43,
+      "velocity_error": 1.1275973320007324,
+      "wall_time_s": 525.8406410217285
+    },
+    {
+      "iteration": 186,
+      "steps": 18284544,
+      "episode_return": 823.1415229034424,
+      "episode_length": 206.03,
+      "velocity_error": 1.1129481792449951,
+      "wall_time_s": 528.6206085681915
+    },
+    {
+      "iteration": 187,
+      "steps": 18382848,
+      "episode_return": 656.9947113800049,
+      "episode_length": 183.34,
+      "velocity_error": 1.121234655380249,
+      "wall_time_s": 531.453684091568
+    },
+    {
+      "iteration": 188,
+      "steps": 18481152,
+      "episode_return": 756.758724822998,
+      "episode_length": 195.76,
+      "velocity_error": 1.1305716037750244,
+      "wall_time_s": 534.307286977768
+    },
+    {
+      "iteration": 189,
+      "steps": 18579456,
+      "episode_return": 859.658469619751,
+      "episode_length": 229.76,
+      "velocity_error": 1.125888705253601,
+      "wall_time_s": 537.129136800766
+    },
+    {
+      "iteration": 190,
+      "steps": 18677760,
+      "episode_return": 864.6122515869141,
+      "episode_length": 233.23,
+      "velocity_error": 1.1158379316329956,
+      "wall_time_s": 539.9674026966095
+    },
+    {
+      "iteration": 191,
+      "steps": 18776064,
+      "episode_return": 680.108649597168,
+      "episode_length": 181.03,
+      "velocity_error": 1.111617088317871,
+      "wall_time_s": 542.7707841396332
+    },
+    {
+      "iteration": 192,
+      "steps": 18874368,
+      "episode_return": 720.0255073547363,
+      "episode_length": 190.29,
+      "velocity_error": 1.1186227798461914,
+      "wall_time_s": 545.5731825828552
+    },
+    {
+      "iteration": 193,
+      "steps": 18972672,
+      "episode_return": 874.1994773864747,
+      "episode_length": 224.98,
+      "velocity_error": 1.1220159530639648,
+      "wall_time_s": 548.4416103363037
+    },
+    {
+      "iteration": 194,
+      "steps": 19070976,
+      "episode_return": 778.0114547729493,
+      "episode_length": 210.95,
+      "velocity_error": 1.1228541135787964,
+      "wall_time_s": 551.2203946113586
+    },
+    {
+      "iteration": 195,
+      "steps": 19169280,
+      "episode_return": 907.9954383850097,
+      "episode_length": 243.01,
+      "velocity_error": 1.1130924224853516,
+      "wall_time_s": 554.0650842189789
+    },
+    {
+      "iteration": 196,
+      "steps": 19267584,
+      "episode_return": 933.0372758483886,
+      "episode_length": 240.02,
+      "velocity_error": 1.1309610605239868,
+      "wall_time_s": 556.9083738327026
+    },
+    {
+      "iteration": 197,
+      "steps": 19365888,
+      "episode_return": 907.6290817260742,
+      "episode_length": 235.24,
+      "velocity_error": 1.1393160820007324,
+      "wall_time_s": 559.7716889381409
+    },
+    {
+      "iteration": 198,
+      "steps": 19464192,
+      "episode_return": 795.1409255218506,
+      "episode_length": 219.55,
+      "velocity_error": 1.1274869441986084,
+      "wall_time_s": 562.5978863239288
+    },
+    {
+      "iteration": 199,
+      "steps": 19562496,
+      "episode_return": 1106.6231561279296,
+      "episode_length": 276.55,
+      "velocity_error": 1.1259982585906982,
+      "wall_time_s": 565.4764375686646
+    },
+    {
+      "iteration": 200,
+      "steps": 19660800,
+      "episode_return": 903.2757485961914,
+      "episode_length": 238.01,
+      "velocity_error": 1.1183832883834839,
+      "wall_time_s": 568.2716476917267
+    },
+    {
+      "iteration": 201,
+      "steps": 19759104,
+      "episode_return": 962.3740230560303,
+      "episode_length": 251.76,
+      "velocity_error": 1.1323946714401245,
+      "wall_time_s": 571.1310691833496
+    },
+    {
+      "iteration": 202,
+      "steps": 19857408,
+      "episode_return": 974.5595079803467,
+      "episode_length": 261.68,
+      "velocity_error": 1.1304694414138794,
+      "wall_time_s": 573.9296553134918
+    },
+    {
+      "iteration": 203,
+      "steps": 19955712,
+      "episode_return": 1090.053939590454,
+      "episode_length": 278.76,
+      "velocity_error": 1.1200679540634155,
+      "wall_time_s": 576.7751910686493
+    },
+    {
+      "iteration": 204,
+      "steps": 20054016,
+      "episode_return": 1054.7539099121093,
+      "episode_length": 277.35,
+      "velocity_error": 1.138688087463379,
+      "wall_time_s": 579.6187369823456
+    },
+    {
+      "iteration": 205,
+      "steps": 20152320,
+      "episode_return": 967.9394882202148,
+      "episode_length": 255.43,
+      "velocity_error": 1.1210639476776123,
+      "wall_time_s": 582.4128367900848
+    },
+    {
+      "iteration": 206,
+      "steps": 20250624,
+      "episode_return": 867.2692749023438,
+      "episode_length": 235.18,
+      "velocity_error": 1.1357238292694092,
+      "wall_time_s": 585.2749562263489
+    },
+    {
+      "iteration": 207,
+      "steps": 20348928,
+      "episode_return": 837.0296611785889,
+      "episode_length": 236.85,
+      "velocity_error": 1.128614902496338,
+      "wall_time_s": 588.1599414348602
+    },
+    {
+      "iteration": 208,
+      "steps": 20447232,
+      "episode_return": 1013.1500344848632,
+      "episode_length": 257.94,
+      "velocity_error": 1.1119147539138794,
+      "wall_time_s": 590.9719080924988
+    },
+    {
+      "iteration": 209,
+      "steps": 20545536,
+      "episode_return": 1049.1009010314942,
+      "episode_length": 279.46,
+      "velocity_error": 1.1276564598083496,
+      "wall_time_s": 593.9029521942139
+    },
+    {
+      "iteration": 210,
+      "steps": 20643840,
+      "episode_return": 983.5260848999023,
+      "episode_length": 265.37,
+      "velocity_error": 1.1290533542633057,
+      "wall_time_s": 596.7025496959686
+    },
+    {
+      "iteration": 211,
+      "steps": 20742144,
+      "episode_return": 960.507957611084,
+      "episode_length": 256.66,
+      "velocity_error": 1.1215977668762207,
+      "wall_time_s": 599.5292432308197
+    },
+    {
+      "iteration": 212,
+      "steps": 20840448,
+      "episode_return": 1080.2956703186035,
+      "episode_length": 292.16,
+      "velocity_error": 1.1222095489501953,
+      "wall_time_s": 602.375458240509
+    },
+    {
+      "iteration": 213,
+      "steps": 20938752,
+      "episode_return": 995.0330931091308,
+      "episode_length": 278.04,
+      "velocity_error": 1.1171172857284546,
+      "wall_time_s": 605.2193937301636
+    },
+    {
+      "iteration": 214,
+      "steps": 21037056,
+      "episode_return": 1160.3472525024415,
+      "episode_length": 289.17,
+      "velocity_error": 1.1108086109161377,
+      "wall_time_s": 608.0920357704163
+    },
+    {
+      "iteration": 215,
+      "steps": 21135360,
+      "episode_return": 1182.0893965911864,
+      "episode_length": 300.64,
+      "velocity_error": 1.1312116384506226,
+      "wall_time_s": 610.9316711425781
+    },
+    {
+      "iteration": 216,
+      "steps": 21233664,
+      "episode_return": 1236.4975378417969,
+      "episode_length": 330.0,
+      "velocity_error": 1.1338666677474976,
+      "wall_time_s": 613.7801187038422
+    },
+    {
+      "iteration": 217,
+      "steps": 21331968,
+      "episode_return": 1177.8503663635254,
+      "episode_length": 299.31,
+      "velocity_error": 1.1135389804840088,
+      "wall_time_s": 616.6748547554016
+    },
+    {
+      "iteration": 218,
+      "steps": 21430272,
+      "episode_return": 1151.9193474578858,
+      "episode_length": 310.11,
+      "velocity_error": 1.1114270687103271,
+      "wall_time_s": 619.485466003418
+    },
+    {
+      "iteration": 219,
+      "steps": 21528576,
+      "episode_return": 1260.9393324279786,
+      "episode_length": 326.37,
+      "velocity_error": 1.1341824531555176,
+      "wall_time_s": 622.3205564022064
+    },
+    {
+      "iteration": 220,
+      "steps": 21626880,
+      "episode_return": 1212.0011520385742,
+      "episode_length": 319.29,
+      "velocity_error": 1.1286509037017822,
+      "wall_time_s": 625.2043645381927
+    },
+    {
+      "iteration": 221,
+      "steps": 21725184,
+      "episode_return": 1138.998204650879,
+      "episode_length": 302.21,
+      "velocity_error": 1.1291570663452148,
+      "wall_time_s": 627.9966223239899
+    },
+    {
+      "iteration": 222,
+      "steps": 21823488,
+      "episode_return": 1162.3956381225587,
+      "episode_length": 318.56,
+      "velocity_error": 1.1316642761230469,
+      "wall_time_s": 630.8238615989685
+    },
+    {
+      "iteration": 223,
+      "steps": 21921792,
+      "episode_return": 1235.1301998138429,
+      "episode_length": 315.16,
+      "velocity_error": 1.1282871961593628,
+      "wall_time_s": 633.6682920455933
+    },
+    {
+      "iteration": 224,
+      "steps": 22020096,
+      "episode_return": 1062.661583404541,
+      "episode_length": 283.81,
+      "velocity_error": 1.1330987215042114,
+      "wall_time_s": 636.5595450401306
+    },
+    {
+      "iteration": 225,
+      "steps": 22118400,
+      "episode_return": 1156.6930424499512,
+      "episode_length": 315.2,
+      "velocity_error": 1.128159999847412,
+      "wall_time_s": 639.379585981369
+    },
+    {
+      "iteration": 226,
+      "steps": 22216704,
+      "episode_return": 1308.2982522583009,
+      "episode_length": 328.11,
+      "velocity_error": 1.1195112466812134,
+      "wall_time_s": 642.238288640976
+    },
+    {
+      "iteration": 227,
+      "steps": 22315008,
+      "episode_return": 1169.4313760375976,
+      "episode_length": 311.35,
+      "velocity_error": 1.1305975914001465,
+      "wall_time_s": 645.0860841274261
+    },
+    {
+      "iteration": 228,
+      "steps": 22413312,
+      "episode_return": 1159.227563934326,
+      "episode_length": 304.25,
+      "velocity_error": 1.132540225982666,
+      "wall_time_s": 647.9498960971832
+    },
+    {
+      "iteration": 229,
+      "steps": 22511616,
+      "episode_return": 1240.8273043823242,
+      "episode_length": 330.37,
+      "velocity_error": 1.1245753765106201,
+      "wall_time_s": 650.8675186634064
+    },
+    {
+      "iteration": 230,
+      "steps": 22609920,
+      "episode_return": 1368.5669975280762,
+      "episode_length": 359.45,
+      "velocity_error": 1.1383638381958008,
+      "wall_time_s": 653.7119228839874
+    },
+    {
+      "iteration": 231,
+      "steps": 22708224,
+      "episode_return": 1140.3288133239746,
+      "episode_length": 299.39,
+      "velocity_error": 1.1274842023849487,
+      "wall_time_s": 656.640909910202
+    },
+    {
+      "iteration": 232,
+      "steps": 22806528,
+      "episode_return": 1309.4673889160156,
+      "episode_length": 346.21,
+      "velocity_error": 1.1230404376983643,
+      "wall_time_s": 659.4462656974792
+    },
+    {
+      "iteration": 233,
+      "steps": 22904832,
+      "episode_return": 1275.6113488769531,
+      "episode_length": 324.76,
+      "velocity_error": 1.1396257877349854,
+      "wall_time_s": 662.3064997196198
+    },
+    {
+      "iteration": 234,
+      "steps": 23003136,
+      "episode_return": 1293.2100144958497,
+      "episode_length": 359.81,
+      "velocity_error": 1.139283537864685,
+      "wall_time_s": 665.1523790359497
+    },
+    {
+      "iteration": 235,
+      "steps": 23101440,
+      "episode_return": 1279.9834882354737,
+      "episode_length": 314.35,
+      "velocity_error": 1.127934455871582,
+      "wall_time_s": 668.0111763477325
+    },
+    {
+      "iteration": 236,
+      "steps": 23199744,
+      "episode_return": 1280.4225241088868,
+      "episode_length": 347.15,
+      "velocity_error": 1.1187283992767334,
+      "wall_time_s": 670.8507344722748
+    },
+    {
+      "iteration": 237,
+      "steps": 23298048,
+      "episode_return": 1291.3438325500488,
+      "episode_length": 352.75,
+      "velocity_error": 1.112815022468567,
+      "wall_time_s": 673.638557434082
+    },
+    {
+      "iteration": 238,
+      "steps": 23396352,
+      "episode_return": 1308.6686672973633,
+      "episode_length": 357.94,
+      "velocity_error": 1.1230518817901611,
+      "wall_time_s": 676.4779055118561
+    },
+    {
+      "iteration": 239,
+      "steps": 23494656,
+      "episode_return": 1458.664094543457,
+      "episode_length": 380.2,
+      "velocity_error": 1.1380678415298462,
+      "wall_time_s": 679.2786240577698
+    },
+    {
+      "iteration": 240,
+      "steps": 23592960,
+      "episode_return": 1618.609663848877,
+      "episode_length": 423.4,
+      "velocity_error": 1.1081361770629883,
+      "wall_time_s": 682.1170687675476
+    },
+    {
+      "iteration": 241,
+      "steps": 23691264,
+      "episode_return": 1403.3014614868164,
+      "episode_length": 365.66,
+      "velocity_error": 1.1202877759933472,
+      "wall_time_s": 684.9362711906433
+    },
+    {
+      "iteration": 242,
+      "steps": 23789568,
+      "episode_return": 1134.4574711608886,
+      "episode_length": 307.92,
+      "velocity_error": 1.1239848136901855,
+      "wall_time_s": 687.769362449646
+    },
+    {
+      "iteration": 243,
+      "steps": 23887872,
+      "episode_return": 1371.350590362549,
+      "episode_length": 372.38,
+      "velocity_error": 1.1204367876052856,
+      "wall_time_s": 690.6668772697449
+    },
+    {
+      "iteration": 244,
+      "steps": 23986176,
+      "episode_return": 1712.9998037719727,
+      "episode_length": 440.59,
+      "velocity_error": 1.1274775266647339,
+      "wall_time_s": 693.4616179466248
+    },
+    {
+      "iteration": 245,
+      "steps": 24084480,
+      "episode_return": 1561.7375984191895,
+      "episode_length": 400.07,
+      "velocity_error": 1.111765742301941,
+      "wall_time_s": 696.3314146995544
+    },
+    {
+      "iteration": 246,
+      "steps": 24182784,
+      "episode_return": 1640.136940536499,
+      "episode_length": 436.49,
+      "velocity_error": 1.1081936359405518,
+      "wall_time_s": 699.1491439342499
+    },
+    {
+      "iteration": 247,
+      "steps": 24281088,
+      "episode_return": 1612.9502954101563,
+      "episode_length": 417.32,
+      "velocity_error": 1.1218887567520142,
+      "wall_time_s": 701.9867444038391
+    },
+    {
+      "iteration": 248,
+      "steps": 24379392,
+      "episode_return": 1568.8102029418944,
+      "episode_length": 426.86,
+      "velocity_error": 1.1171504259109497,
+      "wall_time_s": 704.8440849781036
+    },
+    {
+      "iteration": 249,
+      "steps": 24477696,
+      "episode_return": 1508.5938273620604,
+      "episode_length": 393.7,
+      "velocity_error": 1.1053712368011475,
+      "wall_time_s": 707.6733667850494
+    },
+    {
+      "iteration": 250,
+      "steps": 24576000,
+      "episode_return": 1326.9752751922608,
+      "episode_length": 377.8,
+      "velocity_error": 1.0947717428207397,
+      "wall_time_s": 710.5493931770325
+    },
+    {
+      "iteration": 251,
+      "steps": 24674304,
+      "episode_return": 1599.1342597198486,
+      "episode_length": 418.89,
+      "velocity_error": 1.0933451652526855,
+      "wall_time_s": 713.451162815094
+    },
+    {
+      "iteration": 252,
+      "steps": 24772608,
+      "episode_return": 1515.7883100891113,
+      "episode_length": 399.38,
+      "velocity_error": 1.1016954183578491,
+      "wall_time_s": 716.2367651462555
+    },
+    {
+      "iteration": 253,
+      "steps": 24870912,
+      "episode_return": 1745.263178100586,
+      "episode_length": 453.56,
+      "velocity_error": 1.1073799133300781,
+      "wall_time_s": 719.1204323768616
+    },
+    {
+      "iteration": 254,
+      "steps": 24969216,
+      "episode_return": 1546.4487824249268,
+      "episode_length": 404.05,
+      "velocity_error": 1.116744875907898,
+      "wall_time_s": 721.8736402988434
+    },
+    {
+      "iteration": 255,
+      "steps": 25067520,
+      "episode_return": 1632.1242349243164,
+      "episode_length": 436.93,
+      "velocity_error": 1.0927972793579102,
+      "wall_time_s": 724.7676737308502
+    },
+    {
+      "iteration": 256,
+      "steps": 25165824,
+      "episode_return": 1552.7557962036133,
+      "episode_length": 419.48,
+      "velocity_error": 1.1162149906158447,
+      "wall_time_s": 727.5907168388367
+    },
+    {
+      "iteration": 257,
+      "steps": 25264128,
+      "episode_return": 1626.5667946624756,
+      "episode_length": 430.43,
+      "velocity_error": 1.0868202447891235,
+      "wall_time_s": 730.3585832118988
+    },
+    {
+      "iteration": 258,
+      "steps": 25362432,
+      "episode_return": 1668.7771852111816,
+      "episode_length": 449.99,
+      "velocity_error": 1.1028908491134644,
+      "wall_time_s": 733.2506844997406
+    },
+    {
+      "iteration": 259,
+      "steps": 25460736,
+      "episode_return": 1718.2293375015258,
+      "episode_length": 474.12,
+      "velocity_error": 1.096148133277893,
+      "wall_time_s": 736.0561079978943
+    },
+    {
+      "iteration": 260,
+      "steps": 25559040,
+      "episode_return": 1919.280718536377,
+      "episode_length": 476.73,
+      "velocity_error": 1.091607928276062,
+      "wall_time_s": 738.8730070590973
+    },
+    {
+      "iteration": 261,
+      "steps": 25657344,
+      "episode_return": 1653.624620666504,
+      "episode_length": 449.04,
+      "velocity_error": 1.0979540348052979,
+      "wall_time_s": 741.7493631839752
+    },
+    {
+      "iteration": 262,
+      "steps": 25755648,
+      "episode_return": 2121.720980682373,
+      "episode_length": 559.61,
+      "velocity_error": 1.0978790521621704,
+      "wall_time_s": 744.6104304790497
+    },
+    {
+      "iteration": 263,
+      "steps": 25853952,
+      "episode_return": 1673.8851420593262,
+      "episode_length": 453.41,
+      "velocity_error": 1.0911555290222168,
+      "wall_time_s": 747.4240877628326
+    },
+    {
+      "iteration": 264,
+      "steps": 25952256,
+      "episode_return": 1591.5638371276855,
+      "episode_length": 438.11,
+      "velocity_error": 1.0952866077423096,
+      "wall_time_s": 750.2724602222443
+    },
+    {
+      "iteration": 265,
+      "steps": 26050560,
+      "episode_return": 1723.8858351898193,
+      "episode_length": 467.7,
+      "velocity_error": 1.091705560684204,
+      "wall_time_s": 753.141318321228
+    },
+    {
+      "iteration": 266,
+      "steps": 26148864,
+      "episode_return": 1819.22492477417,
+      "episode_length": 489.91,
+      "velocity_error": 1.0896497964859009,
+      "wall_time_s": 755.9305791854858
+    },
+    {
+      "iteration": 267,
+      "steps": 26247168,
+      "episode_return": 2008.052103881836,
+      "episode_length": 525.5,
+      "velocity_error": 1.0826126337051392,
+      "wall_time_s": 758.8277177810669
+    },
+    {
+      "iteration": 268,
+      "steps": 26345472,
+      "episode_return": 1719.816806564331,
+      "episode_length": 471.34,
+      "velocity_error": 1.1057939529418945,
+      "wall_time_s": 761.6722037792206
+    },
+    {
+      "iteration": 269,
+      "steps": 26443776,
+      "episode_return": 1845.7395344543456,
+      "episode_length": 497.89,
+      "velocity_error": 1.0992997884750366,
+      "wall_time_s": 764.48308801651
+    },
+    {
+      "iteration": 270,
+      "steps": 26542080,
+      "episode_return": 1810.5909083557128,
+      "episode_length": 480.84,
+      "velocity_error": 1.1122956275939941,
+      "wall_time_s": 767.4121935367584
+    },
+    {
+      "iteration": 271,
+      "steps": 26640384,
+      "episode_return": 1905.420242614746,
+      "episode_length": 530.27,
+      "velocity_error": 1.094041109085083,
+      "wall_time_s": 770.2240483760834
+    },
+    {
+      "iteration": 272,
+      "steps": 26738688,
+      "episode_return": 1932.1224752807618,
+      "episode_length": 558.62,
+      "velocity_error": 1.0871446132659912,
+      "wall_time_s": 773.1180460453033
+    },
+    {
+      "iteration": 273,
+      "steps": 26836992,
+      "episode_return": 1945.8582647705077,
+      "episode_length": 508.82,
+      "velocity_error": 1.0911047458648682,
+      "wall_time_s": 775.9106447696686
+    },
+    {
+      "iteration": 274,
+      "steps": 26935296,
+      "episode_return": 1898.768385925293,
+      "episode_length": 521.93,
+      "velocity_error": 1.090327501296997,
+      "wall_time_s": 778.75466132164
+    },
+    {
+      "iteration": 275,
+      "steps": 27033600,
+      "episode_return": 2123.2824282073975,
+      "episode_length": 564.59,
+      "velocity_error": 1.0903584957122803,
+      "wall_time_s": 781.5743060112
+    },
+    {
+      "iteration": 276,
+      "steps": 27131904,
+      "episode_return": 2067.1798497009277,
+      "episode_length": 549.06,
+      "velocity_error": 1.0865864753723145,
+      "wall_time_s": 784.4274160861969
+    },
+    {
+      "iteration": 277,
+      "steps": 27230208,
+      "episode_return": 2089.5153106689454,
+      "episode_length": 532.55,
+      "velocity_error": 1.0932471752166748,
+      "wall_time_s": 787.3036775588989
+    },
+    {
+      "iteration": 278,
+      "steps": 27328512,
+      "episode_return": 1899.8450910949707,
+      "episode_length": 506.96,
+      "velocity_error": 1.08811354637146,
+      "wall_time_s": 790.0645854473114
+    },
+    {
+      "iteration": 279,
+      "steps": 27426816,
+      "episode_return": 1959.5091290283203,
+      "episode_length": 526.92,
+      "velocity_error": 1.0843628644943237,
+      "wall_time_s": 792.930139541626
+    },
+    {
+      "iteration": 280,
+      "steps": 27525120,
+      "episode_return": 2182.8290270996094,
+      "episode_length": 589.48,
+      "velocity_error": 1.106310248374939,
+      "wall_time_s": 795.725732088089
+    },
+    {
+      "iteration": 281,
+      "steps": 27623424,
+      "episode_return": 2344.968397216797,
+      "episode_length": 590.35,
+      "velocity_error": 1.0981998443603516,
+      "wall_time_s": 798.6007661819458
+    },
+    {
+      "iteration": 282,
+      "steps": 27721728,
+      "episode_return": 1888.2644331359863,
+      "episode_length": 504.23,
+      "velocity_error": 1.0950289964675903,
+      "wall_time_s": 801.499175786972
+    },
+    {
+      "iteration": 283,
+      "steps": 27820032,
+      "episode_return": 2263.7872258758543,
+      "episode_length": 560.51,
+      "velocity_error": 1.0967035293579102,
+      "wall_time_s": 804.3319251537323
+    },
+    {
+      "iteration": 284,
+      "steps": 27918336,
+      "episode_return": 2081.6291188049317,
+      "episode_length": 573.19,
+      "velocity_error": 1.0876479148864746,
+      "wall_time_s": 807.1798167228699
+    },
+    {
+      "iteration": 285,
+      "steps": 28016640,
+      "episode_return": 2206.2004849243162,
+      "episode_length": 588.53,
+      "velocity_error": 1.0835037231445312,
+      "wall_time_s": 809.9896500110626
+    },
+    {
+      "iteration": 286,
+      "steps": 28114944,
+      "episode_return": 2356.583429641724,
+      "episode_length": 645.42,
+      "velocity_error": 1.087548017501831,
+      "wall_time_s": 812.8940682411194
+    },
+    {
+      "iteration": 287,
+      "steps": 28213248,
+      "episode_return": 2766.678780517578,
+      "episode_length": 710.86,
+      "velocity_error": 1.0757339000701904,
+      "wall_time_s": 815.6958472728729
+    },
+    {
+      "iteration": 288,
+      "steps": 28311552,
+      "episode_return": 2415.0976333618164,
+      "episode_length": 636.59,
+      "velocity_error": 1.0769321918487549,
+      "wall_time_s": 818.5983865261078
+    },
+    {
+      "iteration": 289,
+      "steps": 28409856,
+      "episode_return": 2382.017487182617,
+      "episode_length": 612.86,
+      "velocity_error": 1.0904886722564697,
+      "wall_time_s": 821.4324471950531
+    },
+    {
+      "iteration": 290,
+      "steps": 28508160,
+      "episode_return": 2129.8775595092775,
+      "episode_length": 567.95,
+      "velocity_error": 1.0922664403915405,
+      "wall_time_s": 824.2501525878906
+    },
+    {
+      "iteration": 291,
+      "steps": 28606464,
+      "episode_return": 2218.725811920166,
+      "episode_length": 557.05,
+      "velocity_error": 1.075992465019226,
+      "wall_time_s": 827.1642017364502
+    },
+    {
+      "iteration": 292,
+      "steps": 28704768,
+      "episode_return": 2354.9197802734375,
+      "episode_length": 629.09,
+      "velocity_error": 1.1087520122528076,
+      "wall_time_s": 829.931325674057
+    },
+    {
+      "iteration": 293,
+      "steps": 28803072,
+      "episode_return": 2175.991197357178,
+      "episode_length": 563.43,
+      "velocity_error": 1.0829118490219116,
+      "wall_time_s": 832.7685594558716
+    },
+    {
+      "iteration": 294,
+      "steps": 28901376,
+      "episode_return": 2314.591046676636,
+      "episode_length": 636.87,
+      "velocity_error": 1.083465814590454,
+      "wall_time_s": 835.5696804523468
+    },
+    {
+      "iteration": 295,
+      "steps": 28999680,
+      "episode_return": 2169.4875490570066,
+      "episode_length": 598.45,
+      "velocity_error": 1.0839126110076904,
+      "wall_time_s": 838.4394409656525
+    },
+    {
+      "iteration": 296,
+      "steps": 29097984,
+      "episode_return": 2259.44830116272,
+      "episode_length": 568.37,
+      "velocity_error": 1.086771845817566,
+      "wall_time_s": 841.2882585525513
+    },
+    {
+      "iteration": 297,
+      "steps": 29196288,
+      "episode_return": 2315.830636138916,
+      "episode_length": 625.8,
+      "velocity_error": 1.0847151279449463,
+      "wall_time_s": 844.1155865192413
+    },
+    {
+      "iteration": 298,
+      "steps": 29294592,
+      "episode_return": 2524.5691921997072,
+      "episode_length": 681.21,
+      "velocity_error": 1.0810625553131104,
+      "wall_time_s": 847.0014061927795
+    },
+    {
+      "iteration": 299,
+      "steps": 29392896,
+      "episode_return": 2305.787159423828,
+      "episode_length": 598.38,
+      "velocity_error": 1.0891188383102417,
+      "wall_time_s": 849.8333530426025
+    },
+    {
+      "iteration": 300,
+      "steps": 29491200,
+      "episode_return": 2077.266030731201,
+      "episode_length": 574.8,
+      "velocity_error": 1.0868985652923584,
+      "wall_time_s": 852.704873085022
+    },
+    {
+      "iteration": 301,
+      "steps": 29589504,
+      "episode_return": 2492.847752227783,
+      "episode_length": 652.62,
+      "velocity_error": 1.0843114852905273,
+      "wall_time_s": 855.6108810901642
+    },
+    {
+      "iteration": 302,
+      "steps": 29687808,
+      "episode_return": 2424.536035461426,
+      "episode_length": 655.56,
+      "velocity_error": 1.0773935317993164,
+      "wall_time_s": 858.4031381607056
+    },
+    {
+      "iteration": 303,
+      "steps": 29786112,
+      "episode_return": 2501.3081954956056,
+      "episode_length": 683.81,
+      "velocity_error": 1.10308837890625,
+      "wall_time_s": 861.2964918613434
+    },
+    {
+      "iteration": 304,
+      "steps": 29884416,
+      "episode_return": 2373.4518092346193,
+      "episode_length": 619.19,
+      "velocity_error": 1.0906530618667603,
+      "wall_time_s": 864.1641316413879
+    },
+    {
+      "iteration": 305,
+      "steps": 29982720,
+      "episode_return": 2477.940354003906,
+      "episode_length": 655.23,
+      "velocity_error": 1.1024904251098633,
+      "wall_time_s": 866.9688086509705
+    },
+    {
+      "iteration": 306,
+      "steps": 30081024,
+      "episode_return": 2561.0852809143066,
+      "episode_length": 685.59,
+      "velocity_error": 1.0967228412628174,
+      "wall_time_s": 869.8022568225861
+    },
+    {
+      "iteration": 307,
+      "steps": 30179328,
+      "episode_return": 2383.0054626464844,
+      "episode_length": 666.6,
+      "velocity_error": 1.0940773487091064,
+      "wall_time_s": 872.5517566204071
+    },
+    {
+      "iteration": 308,
+      "steps": 30277632,
+      "episode_return": 2838.8333642578127,
+      "episode_length": 699.49,
+      "velocity_error": 1.0932819843292236,
+      "wall_time_s": 875.4136481285095
+    },
+    {
+      "iteration": 309,
+      "steps": 30375936,
+      "episode_return": 2610.3676756286623,
+      "episode_length": 698.93,
+      "velocity_error": 1.0918457508087158,
+      "wall_time_s": 878.3471531867981
+    },
+    {
+      "iteration": 310,
+      "steps": 30474240,
+      "episode_return": 2202.333451538086,
+      "episode_length": 598.36,
+      "velocity_error": 1.0881675481796265,
+      "wall_time_s": 881.2050602436066
+    },
+    {
+      "iteration": 311,
+      "steps": 30572544,
+      "episode_return": 2535.7942652893066,
+      "episode_length": 651.03,
+      "velocity_error": 1.07668137550354,
+      "wall_time_s": 884.0755815505981
+    },
+    {
+      "iteration": 312,
+      "steps": 30670848,
+      "episode_return": 2725.5943392944337,
+      "episode_length": 691.25,
+      "velocity_error": 1.0803773403167725,
+      "wall_time_s": 886.9915647506714
+    },
+    {
+      "iteration": 313,
+      "steps": 30769152,
+      "episode_return": 2345.3870935058594,
+      "episode_length": 634.3,
+      "velocity_error": 1.0666205883026123,
+      "wall_time_s": 889.8592450618744
+    },
+    {
+      "iteration": 314,
+      "steps": 30867456,
+      "episode_return": 2562.402315673828,
+      "episode_length": 661.56,
+      "velocity_error": 1.067712664604187,
+      "wall_time_s": 892.6614756584167
+    },
+    {
+      "iteration": 315,
+      "steps": 30965760,
+      "episode_return": 2756.740287628174,
+      "episode_length": 708.26,
+      "velocity_error": 1.0526838302612305,
+      "wall_time_s": 895.5771548748016
+    },
+    {
+      "iteration": 316,
+      "steps": 31064064,
+      "episode_return": 2707.421134719849,
+      "episode_length": 706.05,
+      "velocity_error": 1.0626323223114014,
+      "wall_time_s": 898.416975736618
+    },
+    {
+      "iteration": 317,
+      "steps": 31162368,
+      "episode_return": 2533.173624572754,
+      "episode_length": 665.23,
+      "velocity_error": 1.05564546585083,
+      "wall_time_s": 901.2535498142242
+    },
+    {
+      "iteration": 318,
+      "steps": 31260672,
+      "episode_return": 2713.7703463745115,
+      "episode_length": 727.15,
+      "velocity_error": 1.0680763721466064,
+      "wall_time_s": 904.1603481769562
+    },
+    {
+      "iteration": 319,
+      "steps": 31358976,
+      "episode_return": 2779.8388531494143,
+      "episode_length": 702.63,
+      "velocity_error": 1.0675039291381836,
+      "wall_time_s": 906.9868626594543
+    },
+    {
+      "iteration": 320,
+      "steps": 31457280,
+      "episode_return": 2651.8533389282225,
+      "episode_length": 720.86,
+      "velocity_error": 1.0437252521514893,
+      "wall_time_s": 909.8678755760193
+    },
+    {
+      "iteration": 321,
+      "steps": 31555584,
+      "episode_return": 2714.220763092041,
+      "episode_length": 719.1,
+      "velocity_error": 1.0452979803085327,
+      "wall_time_s": 912.6754539012909
+    },
+    {
+      "iteration": 322,
+      "steps": 31653888,
+      "episode_return": 2703.089938659668,
+      "episode_length": 727.56,
+      "velocity_error": 1.0592920780181885,
+      "wall_time_s": 915.5120894908905
+    },
+    {
+      "iteration": 323,
+      "steps": 31752192,
+      "episode_return": 2610.7549798583987,
+      "episode_length": 698.75,
+      "velocity_error": 1.0384494066238403,
+      "wall_time_s": 918.3279011249542
+    },
+    {
+      "iteration": 324,
+      "steps": 31850496,
+      "episode_return": 2777.4791191101076,
+      "episode_length": 736.14,
+      "velocity_error": 1.0429105758666992,
+      "wall_time_s": 921.1529159545898
+    },
+    {
+      "iteration": 325,
+      "steps": 31948800,
+      "episode_return": 2543.678374786377,
+      "episode_length": 675.33,
+      "velocity_error": 1.0346312522888184,
+      "wall_time_s": 924.0696995258331
+    },
+    {
+      "iteration": 326,
+      "steps": 32047104,
+      "episode_return": 2615.98123046875,
+      "episode_length": 692.34,
+      "velocity_error": 1.0171434879302979,
+      "wall_time_s": 926.8640606403351
+    },
+    {
+      "iteration": 327,
+      "steps": 32145408,
+      "episode_return": 2671.822947235107,
+      "episode_length": 715.11,
+      "velocity_error": 1.0270671844482422,
+      "wall_time_s": 929.770307302475
+    },
+    {
+      "iteration": 328,
+      "steps": 32243712,
+      "episode_return": 2851.5874188232424,
+      "episode_length": 742.95,
+      "velocity_error": 1.026437520980835,
+      "wall_time_s": 932.6061768531799
+    },
+    {
+      "iteration": 329,
+      "steps": 32342016,
+      "episode_return": 2839.593851776123,
+      "episode_length": 740.83,
+      "velocity_error": 1.02369225025177,
+      "wall_time_s": 935.3719818592072
+    },
+    {
+      "iteration": 330,
+      "steps": 32440320,
+      "episode_return": 2798.850008544922,
+      "episode_length": 725.55,
+      "velocity_error": 1.0001542568206787,
+      "wall_time_s": 938.2097060680389
+    },
+    {
+      "iteration": 331,
+      "steps": 32538624,
+      "episode_return": 2703.823414916992,
+      "episode_length": 720.27,
+      "velocity_error": 1.0273545980453491,
+      "wall_time_s": 941.0609591007233
+    },
+    {
+      "iteration": 332,
+      "steps": 32636928,
+      "episode_return": 2831.2229777526854,
+      "episode_length": 769.19,
+      "velocity_error": 1.0203289985656738,
+      "wall_time_s": 943.8798804283142
+    },
+    {
+      "iteration": 333,
+      "steps": 32735232,
+      "episode_return": 2883.1232514953613,
+      "episode_length": 729.94,
+      "velocity_error": 1.0194895267486572,
+      "wall_time_s": 946.7352569103241
+    },
+    {
+      "iteration": 334,
+      "steps": 32833536,
+      "episode_return": 2700.341415596008,
+      "episode_length": 707.71,
+      "velocity_error": 1.015803575515747,
+      "wall_time_s": 949.6002359390259
+    },
+    {
+      "iteration": 335,
+      "steps": 32931840,
+      "episode_return": 2867.3243462371825,
+      "episode_length": 742.27,
+      "velocity_error": 1.0292168855667114,
+      "wall_time_s": 952.525936126709
+    },
+    {
+      "iteration": 336,
+      "steps": 33030144,
+      "episode_return": 3018.2042645263673,
+      "episode_length": 761.43,
+      "velocity_error": 1.0291719436645508,
+      "wall_time_s": 955.3473968505859
+    },
+    {
+      "iteration": 337,
+      "steps": 33128448,
+      "episode_return": 2742.039498901367,
+      "episode_length": 710.67,
+      "velocity_error": 1.034808874130249,
+      "wall_time_s": 958.1640255451202
+    },
+    {
+      "iteration": 338,
+      "steps": 33226752,
+      "episode_return": 2598.4372546386717,
+      "episode_length": 713.66,
+      "velocity_error": 1.019658088684082,
+      "wall_time_s": 960.9314723014832
+    },
+    {
+      "iteration": 339,
+      "steps": 33325056,
+      "episode_return": 2917.6757569885253,
+      "episode_length": 751.07,
+      "velocity_error": 1.018165946006775,
+      "wall_time_s": 963.7864031791687
+    },
+    {
+      "iteration": 340,
+      "steps": 33423360,
+      "episode_return": 2688.5129566955566,
+      "episode_length": 715.91,
+      "velocity_error": 1.0058183670043945,
+      "wall_time_s": 966.6538412570953
+    },
+    {
+      "iteration": 341,
+      "steps": 33521664,
+      "episode_return": 2722.6582345581055,
+      "episode_length": 739.27,
+      "velocity_error": 1.0087645053863525,
+      "wall_time_s": 969.5631687641144
+    },
+    {
+      "iteration": 342,
+      "steps": 33619968,
+      "episode_return": 2840.9692578125,
+      "episode_length": 738.72,
+      "velocity_error": 1.0047608613967896,
+      "wall_time_s": 972.3774621486664
+    },
+    {
+      "iteration": 343,
+      "steps": 33718272,
+      "episode_return": 2895.350014038086,
+      "episode_length": 751.65,
+      "velocity_error": 1.002122163772583,
+      "wall_time_s": 975.2226252555847
+    },
+    {
+      "iteration": 344,
+      "steps": 33816576,
+      "episode_return": 2921.6177708435057,
+      "episode_length": 778.47,
+      "velocity_error": 0.995217502117157,
+      "wall_time_s": 978.0844960212708
+    },
+    {
+      "iteration": 345,
+      "steps": 33914880,
+      "episode_return": 2614.322657623291,
+      "episode_length": 667.04,
+      "velocity_error": 0.99439936876297,
+      "wall_time_s": 980.8839201927185
+    },
+    {
+      "iteration": 346,
+      "steps": 34013184,
+      "episode_return": 2565.505346984863,
+      "episode_length": 685.91,
+      "velocity_error": 0.9946128726005554,
+      "wall_time_s": 983.7379326820374
+    },
+    {
+      "iteration": 347,
+      "steps": 34111488,
+      "episode_return": 2742.299640197754,
+      "episode_length": 750.55,
+      "velocity_error": 0.9966729283332825,
+      "wall_time_s": 986.5375897884369
+    },
+    {
+      "iteration": 348,
+      "steps": 34209792,
+      "episode_return": 3107.453667755127,
+      "episode_length": 763.17,
+      "velocity_error": 1.007330060005188,
+      "wall_time_s": 989.3803668022156
+    },
+    {
+      "iteration": 349,
+      "steps": 34308096,
+      "episode_return": 2944.1145629882812,
+      "episode_length": 768.86,
+      "velocity_error": 1.012742042541504,
+      "wall_time_s": 992.2762324810028
+    },
+    {
+      "iteration": 350,
+      "steps": 34406400,
+      "episode_return": 2842.157989807129,
+      "episode_length": 776.73,
+      "velocity_error": 1.0171648263931274,
+      "wall_time_s": 995.0545914173126
+    },
+    {
+      "iteration": 351,
+      "steps": 34504704,
+      "episode_return": 2897.8616897583006,
+      "episode_length": 746.07,
+      "velocity_error": 1.0187180042266846,
+      "wall_time_s": 997.9260878562927
+    },
+    {
+      "iteration": 352,
+      "steps": 34603008,
+      "episode_return": 2872.9386448669434,
+      "episode_length": 760.59,
+      "velocity_error": 1.018603801727295,
+      "wall_time_s": 1000.7756114006042
+    },
+    {
+      "iteration": 353,
+      "steps": 34701312,
+      "episode_return": 2869.8678634643557,
+      "episode_length": 726.52,
+      "velocity_error": 1.0050997734069824,
+      "wall_time_s": 1003.5229668617249
+    },
+    {
+      "iteration": 354,
+      "steps": 34799616,
+      "episode_return": 3122.2928507995607,
+      "episode_length": 799.7,
+      "velocity_error": 0.9966566562652588,
+      "wall_time_s": 1006.3973655700684
+    },
+    {
+      "iteration": 355,
+      "steps": 34897920,
+      "episode_return": 2954.338415527344,
+      "episode_length": 786.37,
+      "velocity_error": 1.017045021057129,
+      "wall_time_s": 1009.2511970996857
+    },
+    {
+      "iteration": 356,
+      "steps": 34996224,
+      "episode_return": 3028.5958337402344,
+      "episode_length": 786.94,
+      "velocity_error": 1.0118846893310547,
+      "wall_time_s": 1012.155415058136
+    },
+    {
+      "iteration": 357,
+      "steps": 35094528,
+      "episode_return": 3198.7565533447264,
+      "episode_length": 837.83,
+      "velocity_error": 1.0137834548950195,
+      "wall_time_s": 1014.9918255805969
+    },
+    {
+      "iteration": 358,
+      "steps": 35192832,
+      "episode_return": 2802.762097167969,
+      "episode_length": 743.3,
+      "velocity_error": 1.0180190801620483,
+      "wall_time_s": 1017.8645224571228
+    },
+    {
+      "iteration": 359,
+      "steps": 35291136,
+      "episode_return": 2756.253083496094,
+      "episode_length": 736.43,
+      "velocity_error": 1.0224666595458984,
+      "wall_time_s": 1020.6513442993164
+    },
+    {
+      "iteration": 360,
+      "steps": 35389440,
+      "episode_return": 3175.186076049805,
+      "episode_length": 834.47,
+      "velocity_error": 1.035956859588623,
+      "wall_time_s": 1023.492381811142
+    },
+    {
+      "iteration": 361,
+      "steps": 35487744,
+      "episode_return": 2917.7117501831053,
+      "episode_length": 770.74,
+      "velocity_error": 1.0343371629714966,
+      "wall_time_s": 1026.3492696285248
+    },
+    {
+      "iteration": 362,
+      "steps": 35586048,
+      "episode_return": 2860.6138731384276,
+      "episode_length": 756.3,
+      "velocity_error": 1.0211143493652344,
+      "wall_time_s": 1029.1930875778198
+    },
+    {
+      "iteration": 363,
+      "steps": 35684352,
+      "episode_return": 3132.499876708984,
+      "episode_length": 792.28,
+      "velocity_error": 1.0302152633666992,
+      "wall_time_s": 1032.060460805893
+    },
+    {
+      "iteration": 364,
+      "steps": 35782656,
+      "episode_return": 2833.633355560303,
+      "episode_length": 762.94,
+      "velocity_error": 1.0346477031707764,
+      "wall_time_s": 1034.8489634990692
+    },
+    {
+      "iteration": 365,
+      "steps": 35880960,
+      "episode_return": 3079.9910099792482,
+      "episode_length": 794.19,
+      "velocity_error": 1.0120335817337036,
+      "wall_time_s": 1037.6746294498444
+    },
+    {
+      "iteration": 366,
+      "steps": 35979264,
+      "episode_return": 3201.323806152344,
+      "episode_length": 823.71,
+      "velocity_error": 1.009830117225647,
+      "wall_time_s": 1040.5694057941437
+    },
+    {
+      "iteration": 367,
+      "steps": 36077568,
+      "episode_return": 3038.885975189209,
+      "episode_length": 834.04,
+      "velocity_error": 1.0207490921020508,
+      "wall_time_s": 1043.453575372696
+    },
+    {
+      "iteration": 368,
+      "steps": 36175872,
+      "episode_return": 3059.588707275391,
+      "episode_length": 794.74,
+      "velocity_error": 1.0252058506011963,
+      "wall_time_s": 1046.3039772510529
+    },
+    {
+      "iteration": 369,
+      "steps": 36274176,
+      "episode_return": 3313.00240234375,
+      "episode_length": 808.99,
+      "velocity_error": 1.0268126726150513,
+      "wall_time_s": 1049.1484634876251
+    },
+    {
+      "iteration": 370,
+      "steps": 36372480,
+      "episode_return": 3147.0827978515626,
+      "episode_length": 828.63,
+      "velocity_error": 1.021632432937622,
+      "wall_time_s": 1051.937821149826
+    },
+    {
+      "iteration": 371,
+      "steps": 36470784,
+      "episode_return": 2982.925056304932,
+      "episode_length": 771.02,
+      "velocity_error": 1.0223274230957031,
+      "wall_time_s": 1054.8049030303955
+    },
+    {
+      "iteration": 372,
+      "steps": 36569088,
+      "episode_return": 3066.926558074951,
+      "episode_length": 806.42,
+      "velocity_error": 1.0194295644760132,
+      "wall_time_s": 1057.5871469974518
+    },
+    {
+      "iteration": 373,
+      "steps": 36667392,
+      "episode_return": 2932.5504597473146,
+      "episode_length": 767.6,
+      "velocity_error": 1.0098201036453247,
+      "wall_time_s": 1060.4513726234436
+    },
+    {
+      "iteration": 374,
+      "steps": 36765696,
+      "episode_return": 3145.3011407470703,
+      "episode_length": 803.74,
+      "velocity_error": 1.0019724369049072,
+      "wall_time_s": 1063.3264474868774
+    },
+    {
+      "iteration": 375,
+      "steps": 36864000,
+      "episode_return": 3015.3264709472655,
+      "episode_length": 759.83,
+      "velocity_error": 1.0059106349945068,
+      "wall_time_s": 1066.2120459079742
+    },
+    {
+      "iteration": 376,
+      "steps": 36962304,
+      "episode_return": 3099.3829974365235,
+      "episode_length": 811.85,
+      "velocity_error": 1.0121475458145142,
+      "wall_time_s": 1069.0472044944763
+    },
+    {
+      "iteration": 377,
+      "steps": 37060608,
+      "episode_return": 3271.5967948913576,
+      "episode_length": 838.39,
+      "velocity_error": 1.0082157850265503,
+      "wall_time_s": 1071.8932476043701
+    },
+    {
+      "iteration": 378,
+      "steps": 37158912,
+      "episode_return": 3052.6225216674807,
+      "episode_length": 748.47,
+      "velocity_error": 1.0169599056243896,
+      "wall_time_s": 1074.80864071846
+    },
+    {
+      "iteration": 379,
+      "steps": 37257216,
+      "episode_return": 3058.740850830078,
+      "episode_length": 811.19,
+      "velocity_error": 1.018721103668213,
+      "wall_time_s": 1077.613754749298
+    },
+    {
+      "iteration": 380,
+      "steps": 37355520,
+      "episode_return": 3266.0079736328125,
+      "episode_length": 844.44,
+      "velocity_error": 1.0217220783233643,
+      "wall_time_s": 1080.4667155742645
+    },
+    {
+      "iteration": 381,
+      "steps": 37453824,
+      "episode_return": 3253.300665283203,
+      "episode_length": 821.02,
+      "velocity_error": 1.013122320175171,
+      "wall_time_s": 1083.2924256324768
+    },
+    {
+      "iteration": 382,
+      "steps": 37552128,
+      "episode_return": 3059.4685572052003,
+      "episode_length": 768.29,
+      "velocity_error": 1.0105998516082764,
+      "wall_time_s": 1086.0446383953094
+    },
+    {
+      "iteration": 383,
+      "steps": 37650432,
+      "episode_return": 2912.1416934204103,
+      "episode_length": 784.02,
+      "velocity_error": 1.0179164409637451,
+      "wall_time_s": 1088.9323015213013
+    },
+    {
+      "iteration": 384,
+      "steps": 37748736,
+      "episode_return": 3038.6742794799807,
+      "episode_length": 802.92,
+      "velocity_error": 1.0097733736038208,
+      "wall_time_s": 1091.6811480522156
+    },
+    {
+      "iteration": 385,
+      "steps": 37847040,
+      "episode_return": 3583.061850738525,
+      "episode_length": 874.31,
+      "velocity_error": 1.004227638244629,
+      "wall_time_s": 1094.5383784770966
+    },
+    {
+      "iteration": 386,
+      "steps": 37945344,
+      "episode_return": 3101.764417877197,
+      "episode_length": 828.25,
+      "velocity_error": 1.01285719871521,
+      "wall_time_s": 1097.370677947998
+    },
+    {
+      "iteration": 387,
+      "steps": 38043648,
+      "episode_return": 3082.6640408325197,
+      "episode_length": 797.37,
+      "velocity_error": 1.007188081741333,
+      "wall_time_s": 1100.217047214508
+    },
+    {
+      "iteration": 388,
+      "steps": 38141952,
+      "episode_return": 3159.3320486450193,
+      "episode_length": 821.18,
+      "velocity_error": 1.0134263038635254,
+      "wall_time_s": 1103.0650384426117
+    },
+    {
+      "iteration": 389,
+      "steps": 38240256,
+      "episode_return": 3272.9370314788816,
+      "episode_length": 853.7,
+      "velocity_error": 1.0058279037475586,
+      "wall_time_s": 1105.9015970230103
+    },
+    {
+      "iteration": 390,
+      "steps": 38338560,
+      "episode_return": 2910.981873779297,
+      "episode_length": 798.62,
+      "velocity_error": 1.009723424911499,
+      "wall_time_s": 1108.7603313922882
+    },
+    {
+      "iteration": 391,
+      "steps": 38436864,
+      "episode_return": 3329.800299987793,
+      "episode_length": 854.37,
+      "velocity_error": 0.9990414381027222,
+      "wall_time_s": 1111.5434346199036
+    },
+    {
+      "iteration": 392,
+      "steps": 38535168,
+      "episode_return": 3200.1918267822266,
+      "episode_length": 834.28,
+      "velocity_error": 1.01283860206604,
+      "wall_time_s": 1114.3853342533112
+    },
+    {
+      "iteration": 393,
+      "steps": 38633472,
+      "episode_return": 3008.810195465088,
+      "episode_length": 800.61,
+      "velocity_error": 0.9984179139137268,
+      "wall_time_s": 1117.2540419101715
+    },
+    {
+      "iteration": 394,
+      "steps": 38731776,
+      "episode_return": 3173.4872956848144,
+      "episode_length": 806.83,
+      "velocity_error": 1.0176973342895508,
+      "wall_time_s": 1120.0420186519623
+    },
+    {
+      "iteration": 395,
+      "steps": 38830080,
+      "episode_return": 3098.8742849731443,
+      "episode_length": 808.79,
+      "velocity_error": 1.0171902179718018,
+      "wall_time_s": 1122.9127807617188
+    },
+    {
+      "iteration": 396,
+      "steps": 38928384,
+      "episode_return": 3105.6135998535156,
+      "episode_length": 817.18,
+      "velocity_error": 0.9945570230484009,
+      "wall_time_s": 1125.7101805210114
+    },
+    {
+      "iteration": 397,
+      "steps": 39026688,
+      "episode_return": 3048.4436923217772,
+      "episode_length": 838.21,
+      "velocity_error": 0.9905239343643188,
+      "wall_time_s": 1128.5683999061584
+    },
+    {
+      "iteration": 398,
+      "steps": 39124992,
+      "episode_return": 3162.398840637207,
+      "episode_length": 788.98,
+      "velocity_error": 0.9866867065429688,
+      "wall_time_s": 1131.3943045139313
+    },
+    {
+      "iteration": 399,
+      "steps": 39223296,
+      "episode_return": 3211.9267700195314,
+      "episode_length": 858.08,
+      "velocity_error": 1.0071823596954346,
+      "wall_time_s": 1134.2721655368805
+    },
+    {
+      "iteration": 400,
+      "steps": 39321600,
+      "episode_return": 3425.969682922363,
+      "episode_length": 845.01,
+      "velocity_error": 1.0052074193954468,
+      "wall_time_s": 1137.0827946662903
+    },
+    {
+      "iteration": 401,
+      "steps": 39419904,
+      "episode_return": 3354.505071411133,
+      "episode_length": 879.74,
+      "velocity_error": 1.013664722442627,
+      "wall_time_s": 1139.9441785812378
+    },
+    {
+      "iteration": 402,
+      "steps": 39518208,
+      "episode_return": 2945.7010079956053,
+      "episode_length": 778.12,
+      "velocity_error": 1.0256038904190063,
+      "wall_time_s": 1142.7893426418304
+    },
+    {
+      "iteration": 403,
+      "steps": 39616512,
+      "episode_return": 3125.982832336426,
+      "episode_length": 856.36,
+      "velocity_error": 1.0169199705123901,
+      "wall_time_s": 1145.6161942481995
+    },
+    {
+      "iteration": 404,
+      "steps": 39714816,
+      "episode_return": 2977.3632575988768,
+      "episode_length": 789.62,
+      "velocity_error": 1.0167231559753418,
+      "wall_time_s": 1148.5132808685303
+    },
+    {
+      "iteration": 405,
+      "steps": 39813120,
+      "episode_return": 3419.0956301879883,
+      "episode_length": 861.75,
+      "velocity_error": 1.0193912982940674,
+      "wall_time_s": 1151.2651846408844
+    },
+    {
+      "iteration": 406,
+      "steps": 39911424,
+      "episode_return": 3282.7271166992186,
+      "episode_length": 826.14,
+      "velocity_error": 1.0221471786499023,
+      "wall_time_s": 1154.1235704421997
+    },
+    {
+      "iteration": 407,
+      "steps": 40009728,
+      "episode_return": 3338.8638450622557,
+      "episode_length": 849.82,
+      "velocity_error": 1.0201034545898438,
+      "wall_time_s": 1156.9854085445404
+    },
+    {
+      "iteration": 408,
+      "steps": 40108032,
+      "episode_return": 3476.760947570801,
+      "episode_length": 856.12,
+      "velocity_error": 1.0078850984573364,
+      "wall_time_s": 1159.807659626007
+    },
+    {
+      "iteration": 409,
+      "steps": 40206336,
+      "episode_return": 3171.6352508544924,
+      "episode_length": 830.53,
+      "velocity_error": 0.9986099004745483,
+      "wall_time_s": 1162.6863560676575
+    },
+    {
+      "iteration": 410,
+      "steps": 40304640,
+      "episode_return": 3388.745440979004,
+      "episode_length": 884.37,
+      "velocity_error": 1.0027098655700684,
+      "wall_time_s": 1165.4833035469055
+    },
+    {
+      "iteration": 411,
+      "steps": 40402944,
+      "episode_return": 3301.325338134766,
+      "episode_length": 842.01,
+      "velocity_error": 1.011005163192749,
+      "wall_time_s": 1168.3357148170471
+    },
+    {
+      "iteration": 412,
+      "steps": 40501248,
+      "episode_return": 3258.583670654297,
+      "episode_length": 831.68,
+      "velocity_error": 0.987032413482666,
+      "wall_time_s": 1171.162868976593
+    },
+    {
+      "iteration": 413,
+      "steps": 40599552,
+      "episode_return": 3206.6376655578615,
+      "episode_length": 838.73,
+      "velocity_error": 0.9926623106002808,
+      "wall_time_s": 1173.9338006973267
+    },
+    {
+      "iteration": 414,
+      "steps": 40697856,
+      "episode_return": 3186.550188446045,
+      "episode_length": 822.74,
+      "velocity_error": 0.9907586574554443,
+      "wall_time_s": 1176.7706053256989
+    },
+    {
+      "iteration": 415,
+      "steps": 40796160,
+      "episode_return": 3337.182788696289,
+      "episode_length": 859.89,
+      "velocity_error": 0.990244448184967,
+      "wall_time_s": 1179.6268503665924
+    },
+    {
+      "iteration": 416,
+      "steps": 40894464,
+      "episode_return": 3330.254108123779,
+      "episode_length": 857.72,
+      "velocity_error": 1.0036647319793701,
+      "wall_time_s": 1182.5017442703247
+    },
+    {
+      "iteration": 417,
+      "steps": 40992768,
+      "episode_return": 2963.207568359375,
+      "episode_length": 782.93,
+      "velocity_error": 1.0109096765518188,
+      "wall_time_s": 1185.4323525428772
+    },
+    {
+      "iteration": 418,
+      "steps": 41091072,
+      "episode_return": 3263.1552001953123,
+      "episode_length": 860.36,
+      "velocity_error": 1.00258207321167,
+      "wall_time_s": 1188.4021117687225
+    },
+    {
+      "iteration": 419,
+      "steps": 41189376,
+      "episode_return": 3119.7597619628905,
+      "episode_length": 842.55,
+      "velocity_error": 1.0046555995941162,
+      "wall_time_s": 1191.2870118618011
+    },
+    {
+      "iteration": 420,
+      "steps": 41287680,
+      "episode_return": 3364.4964950561525,
+      "episode_length": 892.22,
+      "velocity_error": 0.9993661046028137,
+      "wall_time_s": 1194.12592959404
+    },
+    {
+      "iteration": 421,
+      "steps": 41385984,
+      "episode_return": 3141.050422821045,
+      "episode_length": 831.25,
+      "velocity_error": 0.9982026219367981,
+      "wall_time_s": 1196.96901345253
+    },
+    {
+      "iteration": 422,
+      "steps": 41484288,
+      "episode_return": 3176.4803665161135,
+      "episode_length": 830.66,
+      "velocity_error": 0.9976061582565308,
+      "wall_time_s": 1199.761641740799
+    },
+    {
+      "iteration": 423,
+      "steps": 41582592,
+      "episode_return": 3315.976980895996,
+      "episode_length": 858.66,
+      "velocity_error": 0.9902917146682739,
+      "wall_time_s": 1202.6470115184784
+    },
+    {
+      "iteration": 424,
+      "steps": 41680896,
+      "episode_return": 3463.6149237060545,
+      "episode_length": 894.99,
+      "velocity_error": 1.0050818920135498,
+      "wall_time_s": 1205.4766781330109
+    },
+    {
+      "iteration": 425,
+      "steps": 41779200,
+      "episode_return": 3310.095265350342,
+      "episode_length": 855.74,
+      "velocity_error": 0.9885320067405701,
+      "wall_time_s": 1208.2816843986511
+    },
+    {
+      "iteration": 426,
+      "steps": 41877504,
+      "episode_return": 3404.5432611083984,
+      "episode_length": 866.79,
+      "velocity_error": 0.9949830770492554,
+      "wall_time_s": 1211.0680885314941
+    },
+    {
+      "iteration": 427,
+      "steps": 41975808,
+      "episode_return": 3337.6972831726075,
+      "episode_length": 893.44,
+      "velocity_error": 1.0030627250671387,
+      "wall_time_s": 1213.9095060825348
+    },
+    {
+      "iteration": 428,
+      "steps": 42074112,
+      "episode_return": 3271.317158203125,
+      "episode_length": 843.92,
+      "velocity_error": 1.0047634840011597,
+      "wall_time_s": 1216.784719467163
+    },
+    {
+      "iteration": 429,
+      "steps": 42172416,
+      "episode_return": 3226.8259661102293,
+      "episode_length": 867.57,
+      "velocity_error": 0.9830030798912048,
+      "wall_time_s": 1219.6713690757751
+    },
+    {
+      "iteration": 430,
+      "steps": 42270720,
+      "episode_return": 3181.530516204834,
+      "episode_length": 821.28,
+      "velocity_error": 0.989006757736206,
+      "wall_time_s": 1222.537335395813
+    },
+    {
+      "iteration": 431,
+      "steps": 42369024,
+      "episode_return": 3261.9314501953127,
+      "episode_length": 844.41,
+      "velocity_error": 0.9828510284423828,
+      "wall_time_s": 1225.3973529338837
+    },
+    {
+      "iteration": 432,
+      "steps": 42467328,
+      "episode_return": 3440.2286874389647,
+      "episode_length": 881.36,
+      "velocity_error": 0.9958407282829285,
+      "wall_time_s": 1228.22066116333
+    },
+    {
+      "iteration": 433,
+      "steps": 42565632,
+      "episode_return": 2981.5475912475586,
+      "episode_length": 775.3,
+      "velocity_error": 0.9837093353271484,
+      "wall_time_s": 1231.0393245220184
+    },
+    {
+      "iteration": 434,
+      "steps": 42663936,
+      "episode_return": 3369.313530578613,
+      "episode_length": 863.29,
+      "velocity_error": 0.9863466024398804,
+      "wall_time_s": 1233.8803842067719
+    },
+    {
+      "iteration": 435,
+      "steps": 42762240,
+      "episode_return": 3396.0458589172363,
+      "episode_length": 873.24,
+      "velocity_error": 0.9853566884994507,
+      "wall_time_s": 1236.7196288108826
+    },
+    {
+      "iteration": 436,
+      "steps": 42860544,
+      "episode_return": 3330.220314331055,
+      "episode_length": 849.32,
+      "velocity_error": 0.9908331632614136,
+      "wall_time_s": 1239.5246200561523
+    },
+    {
+      "iteration": 437,
+      "steps": 42958848,
+      "episode_return": 3322.5239306640624,
+      "episode_length": 855.05,
+      "velocity_error": 0.9723639488220215,
+      "wall_time_s": 1242.3081920146942
+    },
+    {
+      "iteration": 438,
+      "steps": 43057152,
+      "episode_return": 3317.629828491211,
+      "episode_length": 894.9,
+      "velocity_error": 0.9849798679351807,
+      "wall_time_s": 1245.1548676490784
+    },
+    {
+      "iteration": 439,
+      "steps": 43155456,
+      "episode_return": 3228.6481469726564,
+      "episode_length": 817.45,
+      "velocity_error": 0.9924673438072205,
+      "wall_time_s": 1247.9952788352966
+    },
+    {
+      "iteration": 440,
+      "steps": 43253760,
+      "episode_return": 3414.637643737793,
+      "episode_length": 855.55,
+      "velocity_error": 0.995215117931366,
+      "wall_time_s": 1250.8208060264587
+    },
+    {
+      "iteration": 441,
+      "steps": 43352064,
+      "episode_return": 3449.8489067077635,
+      "episode_length": 859.19,
+      "velocity_error": 0.9802056550979614,
+      "wall_time_s": 1253.5849459171295
+    },
+    {
+      "iteration": 442,
+      "steps": 43450368,
+      "episode_return": 3479.7371017456053,
+      "episode_length": 869.7,
+      "velocity_error": 0.9913879632949829,
+      "wall_time_s": 1256.472060918808
+    },
+    {
+      "iteration": 443,
+      "steps": 43548672,
+      "episode_return": 3270.230432128906,
+      "episode_length": 865.71,
+      "velocity_error": 0.9860566854476929,
+      "wall_time_s": 1259.3318915367126
+    },
+    {
+      "iteration": 444,
+      "steps": 43646976,
+      "episode_return": 3379.562947387695,
+      "episode_length": 857.6,
+      "velocity_error": 0.9714219570159912,
+      "wall_time_s": 1262.1403222084045
+    },
+    {
+      "iteration": 445,
+      "steps": 43745280,
+      "episode_return": 3462.423914718628,
+      "episode_length": 881.33,
+      "velocity_error": 0.9793857336044312,
+      "wall_time_s": 1265.0007057189941
+    },
+    {
+      "iteration": 446,
+      "steps": 43843584,
+      "episode_return": 3305.0990924072266,
+      "episode_length": 865.75,
+      "velocity_error": 0.9725154638290405,
+      "wall_time_s": 1267.8244123458862
+    },
+    {
+      "iteration": 447,
+      "steps": 43941888,
+      "episode_return": 3261.1584534454346,
+      "episode_length": 803.96,
+      "velocity_error": 0.9571062326431274,
+      "wall_time_s": 1270.7222590446472
+    },
+    {
+      "iteration": 448,
+      "steps": 44040192,
+      "episode_return": 3412.0343814849853,
+      "episode_length": 870.25,
+      "velocity_error": 0.9556679129600525,
+      "wall_time_s": 1273.529446363449
+    },
+    {
+      "iteration": 449,
+      "steps": 44138496,
+      "episode_return": 3071.4691702270507,
+      "episode_length": 802.9,
+      "velocity_error": 0.9527528882026672,
+      "wall_time_s": 1276.3874897956848
+    },
+    {
+      "iteration": 450,
+      "steps": 44236800,
+      "episode_return": 3311.3694494628908,
+      "episode_length": 831.9,
+      "velocity_error": 0.9586191773414612,
+      "wall_time_s": 1279.2606420516968
+    },
+    {
+      "iteration": 451,
+      "steps": 44335104,
+      "episode_return": 3439.4749499511718,
+      "episode_length": 903.31,
+      "velocity_error": 0.9499876499176025,
+      "wall_time_s": 1282.0111899375916
+    },
+    {
+      "iteration": 452,
+      "steps": 44433408,
+      "episode_return": 3526.9758441162107,
+      "episode_length": 878.26,
+      "velocity_error": 0.9484859704971313,
+      "wall_time_s": 1284.9092721939087
+    },
+    {
+      "iteration": 453,
+      "steps": 44531712,
+      "episode_return": 3402.3425967407225,
+      "episode_length": 890.43,
+      "velocity_error": 0.963165283203125,
+      "wall_time_s": 1287.7086057662964
+    },
+    {
+      "iteration": 454,
+      "steps": 44630016,
+      "episode_return": 3083.6910119628906,
+      "episode_length": 811.04,
+      "velocity_error": 0.9645432233810425,
+      "wall_time_s": 1290.582436323166
+    },
+    {
+      "iteration": 455,
+      "steps": 44728320,
+      "episode_return": 3533.2880838012697,
+      "episode_length": 867.77,
+      "velocity_error": 0.9588340520858765,
+      "wall_time_s": 1293.4376645088196
+    },
+    {
+      "iteration": 456,
+      "steps": 44826624,
+      "episode_return": 3286.3737799072264,
+      "episode_length": 862.84,
+      "velocity_error": 0.9613571166992188,
+      "wall_time_s": 1296.2640717029572
+    },
+    {
+      "iteration": 457,
+      "steps": 44924928,
+      "episode_return": 3422.6134802246092,
+      "episode_length": 876.1,
+      "velocity_error": 0.9575543403625488,
+      "wall_time_s": 1299.111144065857
+    },
+    {
+      "iteration": 458,
+      "steps": 45023232,
+      "episode_return": 3358.2971966552736,
+      "episode_length": 844.06,
+      "velocity_error": 0.9700832366943359,
+      "wall_time_s": 1301.904813528061
+    },
+    {
+      "iteration": 459,
+      "steps": 45121536,
+      "episode_return": 3587.4038385009767,
+      "episode_length": 895.8,
+      "velocity_error": 0.960391640663147,
+      "wall_time_s": 1304.7602832317352
+    },
+    {
+      "iteration": 460,
+      "steps": 45219840,
+      "episode_return": 3652.2817868041993,
+      "episode_length": 909.65,
+      "velocity_error": 0.9547920823097229,
+      "wall_time_s": 1307.642954826355
+    },
+    {
+      "iteration": 461,
+      "steps": 45318144,
+      "episode_return": 3306.2256497192384,
+      "episode_length": 872.57,
+      "velocity_error": 0.9562848210334778,
+      "wall_time_s": 1310.4505848884583
+    },
+    {
+      "iteration": 462,
+      "steps": 45416448,
+      "episode_return": 3055.1823370361326,
+      "episode_length": 828.49,
+      "velocity_error": 0.9576187133789062,
+      "wall_time_s": 1313.2973802089691
+    },
+    {
+      "iteration": 463,
+      "steps": 45514752,
+      "episode_return": 3101.6793063354494,
+      "episode_length": 836.18,
+      "velocity_error": 0.9558385610580444,
+      "wall_time_s": 1316.1546077728271
+    },
+    {
+      "iteration": 464,
+      "steps": 45613056,
+      "episode_return": 3197.941642150879,
+      "episode_length": 870.37,
+      "velocity_error": 0.939359188079834,
+      "wall_time_s": 1319.0228543281555
+    },
+    {
+      "iteration": 465,
+      "steps": 45711360,
+      "episode_return": 3711.3088623046874,
+      "episode_length": 931.02,
+      "velocity_error": 0.9439268112182617,
+      "wall_time_s": 1321.8727877140045
+    },
+    {
+      "iteration": 466,
+      "steps": 45809664,
+      "episode_return": 3376.3847998046876,
+      "episode_length": 862.22,
+      "velocity_error": 0.9470996260643005,
+      "wall_time_s": 1324.679381608963
+    },
+    {
+      "iteration": 467,
+      "steps": 45907968,
+      "episode_return": 3549.6543353271486,
+      "episode_length": 891.69,
+      "velocity_error": 0.9558554887771606,
+      "wall_time_s": 1327.4986715316772
+    },
+    {
+      "iteration": 468,
+      "steps": 46006272,
+      "episode_return": 3009.077604370117,
+      "episode_length": 779.56,
+      "velocity_error": 0.9552271366119385,
+      "wall_time_s": 1330.3336281776428
+    },
+    {
+      "iteration": 469,
+      "steps": 46104576,
+      "episode_return": 3469.2766625976565,
+      "episode_length": 883.84,
+      "velocity_error": 0.9529706835746765,
+      "wall_time_s": 1333.1711251735687
+    },
+    {
+      "iteration": 470,
+      "steps": 46202880,
+      "episode_return": 3372.1963708496096,
+      "episode_length": 881.33,
+      "velocity_error": 0.9467277526855469,
+      "wall_time_s": 1335.9782583713531
+    },
+    {
+      "iteration": 471,
+      "steps": 46301184,
+      "episode_return": 3285.938547973633,
+      "episode_length": 875.98,
+      "velocity_error": 0.9500917792320251,
+      "wall_time_s": 1338.874808549881
+    },
+    {
+      "iteration": 472,
+      "steps": 46399488,
+      "episode_return": 3548.574907836914,
+      "episode_length": 904.25,
+      "velocity_error": 0.9575208425521851,
+      "wall_time_s": 1341.7944724559784
+    },
+    {
+      "iteration": 473,
+      "steps": 46497792,
+      "episode_return": 3359.110145111084,
+      "episode_length": 867.2,
+      "velocity_error": 0.9559404850006104,
+      "wall_time_s": 1344.6534259319305
+    },
+    {
+      "iteration": 474,
+      "steps": 46596096,
+      "episode_return": 3363.331054992676,
+      "episode_length": 856.31,
+      "velocity_error": 0.9418702125549316,
+      "wall_time_s": 1347.513025045395
+    },
+    {
+      "iteration": 475,
+      "steps": 46694400,
+      "episode_return": 3384.748717956543,
+      "episode_length": 858.71,
+      "velocity_error": 0.9354597330093384,
+      "wall_time_s": 1350.3572316169739
+    },
+    {
+      "iteration": 476,
+      "steps": 46792704,
+      "episode_return": 3482.2752639770506,
+      "episode_length": 912.34,
+      "velocity_error": 0.9520247578620911,
+      "wall_time_s": 1353.2163362503052
+    },
+    {
+      "iteration": 477,
+      "steps": 46891008,
+      "episode_return": 3512.97772277832,
+      "episode_length": 896.13,
+      "velocity_error": 0.9504786729812622,
+      "wall_time_s": 1356.0418722629547
+    },
+    {
+      "iteration": 478,
+      "steps": 46989312,
+      "episode_return": 3405.73222076416,
+      "episode_length": 881.49,
+      "velocity_error": 0.955468475818634,
+      "wall_time_s": 1358.9327874183655
+    },
+    {
+      "iteration": 479,
+      "steps": 47087616,
+      "episode_return": 3229.3555795288084,
+      "episode_length": 876.09,
+      "velocity_error": 0.9498987793922424,
+      "wall_time_s": 1361.717656135559
+    },
+    {
+      "iteration": 480,
+      "steps": 47185920,
+      "episode_return": 3523.3565270996096,
+      "episode_length": 880.71,
+      "velocity_error": 0.9453721046447754,
+      "wall_time_s": 1364.5131540298462
+    },
+    {
+      "iteration": 481,
+      "steps": 47284224,
+      "episode_return": 3492.9311965942384,
+      "episode_length": 889.49,
+      "velocity_error": 0.9553837776184082,
+      "wall_time_s": 1367.366874217987
+    },
+    {
+      "iteration": 482,
+      "steps": 47382528,
+      "episode_return": 3638.0032986450196,
+      "episode_length": 928.9,
+      "velocity_error": 0.9569603204727173,
+      "wall_time_s": 1370.1696600914001
+    },
+    {
+      "iteration": 483,
+      "steps": 47480832,
+      "episode_return": 3212.1705624389647,
+      "episode_length": 807.77,
+      "velocity_error": 0.9552909135818481,
+      "wall_time_s": 1372.9819204807281
+    },
+    {
+      "iteration": 484,
+      "steps": 47579136,
+      "episode_return": 3415.728243408203,
+      "episode_length": 873.16,
+      "velocity_error": 0.9522594213485718,
+      "wall_time_s": 1375.8800616264343
+    },
+    {
+      "iteration": 485,
+      "steps": 47677440,
+      "episode_return": 3479.282163696289,
+      "episode_length": 877.24,
+      "velocity_error": 0.9551402926445007,
+      "wall_time_s": 1378.7466940879822
+    },
+    {
+      "iteration": 486,
+      "steps": 47775744,
+      "episode_return": 3089.4457736206055,
+      "episode_length": 828.77,
+      "velocity_error": 0.9636304378509521,
+      "wall_time_s": 1381.590329170227
+    },
+    {
+      "iteration": 487,
+      "steps": 47874048,
+      "episode_return": 3464.06620513916,
+      "episode_length": 870.99,
+      "velocity_error": 0.9634429812431335,
+      "wall_time_s": 1384.431842327118
+    },
+    {
+      "iteration": 488,
+      "steps": 47972352,
+      "episode_return": 3347.958087310791,
+      "episode_length": 866.89,
+      "velocity_error": 0.976733922958374,
+      "wall_time_s": 1387.3757498264313
+    },
+    {
+      "iteration": 489,
+      "steps": 48070656,
+      "episode_return": 3386.797244262695,
+      "episode_length": 858.17,
+      "velocity_error": 0.9802385568618774,
+      "wall_time_s": 1390.2842166423798
+    },
+    {
+      "iteration": 490,
+      "steps": 48168960,
+      "episode_return": 3334.4885845947265,
+      "episode_length": 864.57,
+      "velocity_error": 0.9669803380966187,
+      "wall_time_s": 1393.1761202812195
+    },
+    {
+      "iteration": 491,
+      "steps": 48267264,
+      "episode_return": 3319.0799658584597,
+      "episode_length": 866.6,
+      "velocity_error": 0.9777494668960571,
+      "wall_time_s": 1395.9494922161102
+    },
+    {
+      "iteration": 492,
+      "steps": 48365568,
+      "episode_return": 3280.39333404541,
+      "episode_length": 845.13,
+      "velocity_error": 0.9550088047981262,
+      "wall_time_s": 1398.8184633255005
+    },
+    {
+      "iteration": 493,
+      "steps": 48463872,
+      "episode_return": 3230.2094537353514,
+      "episode_length": 853.69,
+      "velocity_error": 0.9626044034957886,
+      "wall_time_s": 1401.6422996520996
+    },
+    {
+      "iteration": 494,
+      "steps": 48562176,
+      "episode_return": 3429.4465352249144,
+      "episode_length": 877.22,
+      "velocity_error": 0.9568185806274414,
+      "wall_time_s": 1404.514068365097
+    },
+    {
+      "iteration": 495,
+      "steps": 48660480,
+      "episode_return": 3224.3842526245116,
+      "episode_length": 835.33,
+      "velocity_error": 0.959546685218811,
+      "wall_time_s": 1407.3908262252808
+    },
+    {
+      "iteration": 496,
+      "steps": 48758784,
+      "episode_return": 3231.44960357666,
+      "episode_length": 852.61,
+      "velocity_error": 0.9531903266906738,
+      "wall_time_s": 1410.2313940525055
+    },
+    {
+      "iteration": 497,
+      "steps": 48857088,
+      "episode_return": 3257.596001586914,
+      "episode_length": 867.09,
+      "velocity_error": 0.9613896608352661,
+      "wall_time_s": 1413.0475924015045
+    },
+    {
+      "iteration": 498,
+      "steps": 48955392,
+      "episode_return": 3635.803758392334,
+      "episode_length": 895.55,
+      "velocity_error": 0.9583929777145386,
+      "wall_time_s": 1415.9193387031555
+    },
+    {
+      "iteration": 499,
+      "steps": 49053696,
+      "episode_return": 3310.6676974487305,
+      "episode_length": 851.09,
+      "velocity_error": 0.9824281930923462,
+      "wall_time_s": 1418.7355902194977
+    },
+    {
+      "iteration": 500,
+      "steps": 49152000,
+      "episode_return": 3412.0818447875977,
+      "episode_length": 880.36,
+      "velocity_error": 0.9733523726463318,
+      "wall_time_s": 1421.5750892162323
+    },
+    {
+      "iteration": 501,
+      "steps": 49250304,
+      "episode_return": 3414.5638061523437,
+      "episode_length": 905.53,
+      "velocity_error": 0.9736340045928955,
+      "wall_time_s": 1424.34805893898
+    },
+    {
+      "iteration": 502,
+      "steps": 49348608,
+      "episode_return": 3427.9660696411133,
+      "episode_length": 876.15,
+      "velocity_error": 0.9785264134407043,
+      "wall_time_s": 1427.238998889923
+    },
+    {
+      "iteration": 503,
+      "steps": 49446912,
+      "episode_return": 3435.7716665649414,
+      "episode_length": 879.51,
+      "velocity_error": 0.9600459933280945,
+      "wall_time_s": 1430.1258418560028
+    },
+    {
+      "iteration": 504,
+      "steps": 49545216,
+      "episode_return": 3350.3011781311034,
+      "episode_length": 850.4,
+      "velocity_error": 0.9614748954772949,
+      "wall_time_s": 1432.9351043701172
+    },
+    {
+      "iteration": 505,
+      "steps": 49643520,
+      "episode_return": 3345.4015148925782,
+      "episode_length": 863.74,
+      "velocity_error": 0.9607917666435242,
+      "wall_time_s": 1435.819667339325
+    },
+    {
+      "iteration": 506,
+      "steps": 49741824,
+      "episode_return": 3209.772632446289,
+      "episode_length": 838.15,
+      "velocity_error": 0.9532918930053711,
+      "wall_time_s": 1438.618014574051
+    },
+    {
+      "iteration": 507,
+      "steps": 49840128,
+      "episode_return": 3315.9295803833006,
+      "episode_length": 858.26,
+      "velocity_error": 0.9462612867355347,
+      "wall_time_s": 1441.5067975521088
+    },
+    {
+      "iteration": 508,
+      "steps": 49938432,
+      "episode_return": 3309.911333618164,
+      "episode_length": 861.39,
+      "velocity_error": 0.9420768022537231,
+      "wall_time_s": 1444.3180477619171
+    },
+    {
+      "iteration": 509,
+      "steps": 50036736,
+      "episode_return": 3380.1393341064454,
+      "episode_length": 861.29,
+      "velocity_error": 0.9266752004623413,
+      "wall_time_s": 1447.1119945049286
+    },
+    {
+      "iteration": 510,
+      "steps": 50135040,
+      "episode_return": 3118.453274230957,
+      "episode_length": 827.21,
+      "velocity_error": 0.945469856262207,
+      "wall_time_s": 1449.9876067638397
+    },
+    {
+      "iteration": 511,
+      "steps": 50233344,
+      "episode_return": 3346.166888427734,
+      "episode_length": 869.79,
+      "velocity_error": 0.9414395093917847,
+      "wall_time_s": 1452.8651506900787
+    },
+    {
+      "iteration": 512,
+      "steps": 50331648,
+      "episode_return": 3129.919266204834,
+      "episode_length": 828.73,
+      "velocity_error": 0.9337145686149597,
+      "wall_time_s": 1455.6843976974487
+    },
+    {
+      "iteration": 513,
+      "steps": 50429952,
+      "episode_return": 3291.7659182739258,
+      "episode_length": 837.46,
+      "velocity_error": 0.95040363073349,
+      "wall_time_s": 1458.5642499923706
+    },
+    {
+      "iteration": 514,
+      "steps": 50528256,
+      "episode_return": 3172.492588348389,
+      "episode_length": 828.43,
+      "velocity_error": 0.9528164863586426,
+      "wall_time_s": 1461.3610079288483
+    },
+    {
+      "iteration": 515,
+      "steps": 50626560,
+      "episode_return": 3315.0970498657225,
+      "episode_length": 849.18,
+      "velocity_error": 0.9634165167808533,
+      "wall_time_s": 1464.2137026786804
+    },
+    {
+      "iteration": 516,
+      "steps": 50724864,
+      "episode_return": 3331.134591064453,
+      "episode_length": 876.2,
+      "velocity_error": 0.9518807530403137,
+      "wall_time_s": 1467.0539605617523
+    },
+    {
+      "iteration": 517,
+      "steps": 50823168,
+      "episode_return": 3186.0166647338865,
+      "episode_length": 815.68,
+      "velocity_error": 0.965490996837616,
+      "wall_time_s": 1469.902607679367
+    },
+    {
+      "iteration": 518,
+      "steps": 50921472,
+      "episode_return": 3326.311752624512,
+      "episode_length": 846.09,
+      "velocity_error": 0.9595484733581543,
+      "wall_time_s": 1472.7258400917053
+    },
+    {
+      "iteration": 519,
+      "steps": 51019776,
+      "episode_return": 3291.7441986083986,
+      "episode_length": 838.28,
+      "velocity_error": 0.9550899267196655,
+      "wall_time_s": 1475.565920829773
+    },
+    {
+      "iteration": 520,
+      "steps": 51118080,
+      "episode_return": 3286.265435333252,
+      "episode_length": 854.0,
+      "velocity_error": 0.9633632898330688,
+      "wall_time_s": 1478.4644379615784
+    },
+    {
+      "iteration": 521,
+      "steps": 51216384,
+      "episode_return": 3043.896965789795,
+      "episode_length": 819.61,
+      "velocity_error": 0.9531821012496948,
+      "wall_time_s": 1481.28089761734
+    },
+    {
+      "iteration": 522,
+      "steps": 51314688,
+      "episode_return": 3485.6547106933594,
+      "episode_length": 845.05,
+      "velocity_error": 0.9610291719436646,
+      "wall_time_s": 1484.1889185905457
+    },
+    {
+      "iteration": 523,
+      "steps": 51412992,
+      "episode_return": 3159.4724349975586,
+      "episode_length": 831.89,
+      "velocity_error": 0.9530861377716064,
+      "wall_time_s": 1487.0392653942108
+    },
+    {
+      "iteration": 524,
+      "steps": 51511296,
+      "episode_return": 3224.7248889160155,
+      "episode_length": 849.11,
+      "velocity_error": 0.9540325999259949,
+      "wall_time_s": 1489.8988001346588
+    },
+    {
+      "iteration": 525,
+      "steps": 51609600,
+      "episode_return": 3353.9993350219725,
+      "episode_length": 917.07,
+      "velocity_error": 0.9494364261627197,
+      "wall_time_s": 1492.7101745605469
+    },
+    {
+      "iteration": 526,
+      "steps": 51707904,
+      "episode_return": 3145.515592956543,
+      "episode_length": 839.81,
+      "velocity_error": 0.9537745714187622,
+      "wall_time_s": 1495.5681402683258
+    },
+    {
+      "iteration": 527,
+      "steps": 51806208,
+      "episode_return": 3299.382904663086,
+      "episode_length": 880.32,
+      "velocity_error": 0.9532275795936584,
+      "wall_time_s": 1498.379656791687
+    },
+    {
+      "iteration": 528,
+      "steps": 51904512,
+      "episode_return": 3388.5719107055666,
+      "episode_length": 883.98,
+      "velocity_error": 0.9528903961181641,
+      "wall_time_s": 1501.2200138568878
+    },
+    {
+      "iteration": 529,
+      "steps": 52002816,
+      "episode_return": 3092.924502258301,
+      "episode_length": 816.56,
+      "velocity_error": 0.9521000385284424,
+      "wall_time_s": 1504.0736954212189
+    },
+    {
+      "iteration": 530,
+      "steps": 52101120,
+      "episode_return": 3369.8918114471435,
+      "episode_length": 873.9,
+      "velocity_error": 0.9613510370254517,
+      "wall_time_s": 1506.8983190059662
+    },
+    {
+      "iteration": 531,
+      "steps": 52199424,
+      "episode_return": 3228.776473388672,
+      "episode_length": 840.12,
+      "velocity_error": 0.9552819728851318,
+      "wall_time_s": 1509.7669823169708
+    },
+    {
+      "iteration": 532,
+      "steps": 52297728,
+      "episode_return": 3092.922707672119,
+      "episode_length": 800.72,
+      "velocity_error": 0.9561338424682617,
+      "wall_time_s": 1512.6211693286896
+    },
+    {
+      "iteration": 533,
+      "steps": 52396032,
+      "episode_return": 3414.1115142822264,
+      "episode_length": 862.2,
+      "velocity_error": 0.9503916501998901,
+      "wall_time_s": 1515.429260969162
+    },
+    {
+      "iteration": 534,
+      "steps": 52494336,
+      "episode_return": 3217.538813018799,
+      "episode_length": 861.76,
+      "velocity_error": 0.9594541788101196,
+      "wall_time_s": 1518.3250381946564
+    },
+    {
+      "iteration": 535,
+      "steps": 52592640,
+      "episode_return": 3279.3959628295897,
+      "episode_length": 833.62,
+      "velocity_error": 0.9539182186126709,
+      "wall_time_s": 1521.1478385925293
+    },
+    {
+      "iteration": 536,
+      "steps": 52690944,
+      "episode_return": 3254.0877935791013,
+      "episode_length": 862.34,
+      "velocity_error": 0.9541847109794617,
+      "wall_time_s": 1523.9647533893585
+    },
+    {
+      "iteration": 537,
+      "steps": 52789248,
+      "episode_return": 3556.5264910888673,
+      "episode_length": 880.27,
+      "velocity_error": 0.9598545432090759,
+      "wall_time_s": 1526.8341212272644
+    },
+    {
+      "iteration": 538,
+      "steps": 52887552,
+      "episode_return": 3100.774405212402,
+      "episode_length": 843.12,
+      "velocity_error": 0.9640133380889893,
+      "wall_time_s": 1529.6454441547394
+    },
+    {
+      "iteration": 539,
+      "steps": 52985856,
+      "episode_return": 3249.8355853271482,
+      "episode_length": 820.21,
+      "velocity_error": 0.9534591436386108,
+      "wall_time_s": 1532.5042765140533
+    },
+    {
+      "iteration": 540,
+      "steps": 53084160,
+      "episode_return": 3131.402027435303,
+      "episode_length": 807.43,
+      "velocity_error": 0.9502164125442505,
+      "wall_time_s": 1535.3389656543732
+    },
+    {
+      "iteration": 541,
+      "steps": 53182464,
+      "episode_return": 3290.469785461426,
+      "episode_length": 854.47,
+      "velocity_error": 0.9522275924682617,
+      "wall_time_s": 1538.1902348995209
+    },
+    {
+      "iteration": 542,
+      "steps": 53280768,
+      "episode_return": 3134.3630883789065,
+      "episode_length": 839.26,
+      "velocity_error": 0.9626202583312988,
+      "wall_time_s": 1541.0141277313232
+    },
+    {
+      "iteration": 543,
+      "steps": 53379072,
+      "episode_return": 3389.8258447265625,
+      "episode_length": 851.46,
+      "velocity_error": 0.9650299549102783,
+      "wall_time_s": 1543.8740203380585
+    },
+    {
+      "iteration": 544,
+      "steps": 53477376,
+      "episode_return": 3136.640160636902,
+      "episode_length": 783.3,
+      "velocity_error": 0.960823655128479,
+      "wall_time_s": 1546.7548606395721
+    },
+    {
+      "iteration": 545,
+      "steps": 53575680,
+      "episode_return": 3163.581900024414,
+      "episode_length": 856.52,
+      "velocity_error": 0.9588971138000488,
+      "wall_time_s": 1549.576028585434
+    },
+    {
+      "iteration": 546,
+      "steps": 53673984,
+      "episode_return": 3389.995513305664,
+      "episode_length": 846.54,
+      "velocity_error": 0.960944414138794,
+      "wall_time_s": 1552.459225177765
+    },
+    {
+      "iteration": 547,
+      "steps": 53772288,
+      "episode_return": 3372.61690032959,
+      "episode_length": 862.59,
+      "velocity_error": 0.9663137197494507,
+      "wall_time_s": 1555.2341833114624
+    },
+    {
+      "iteration": 548,
+      "steps": 53870592,
+      "episode_return": 3358.2069311523437,
+      "episode_length": 841.86,
+      "velocity_error": 0.9492748975753784,
+      "wall_time_s": 1558.1000356674194
+    },
+    {
+      "iteration": 549,
+      "steps": 53968896,
+      "episode_return": 3476.971955871582,
+      "episode_length": 892.75,
+      "velocity_error": 0.9585310220718384,
+      "wall_time_s": 1560.8895509243011
+    },
+    {
+      "iteration": 550,
+      "steps": 54067200,
+      "episode_return": 3232.1377111816405,
+      "episode_length": 847.1,
+      "velocity_error": 0.9615685939788818,
+      "wall_time_s": 1563.7616212368011
+    },
+    {
+      "iteration": 551,
+      "steps": 54165504,
+      "episode_return": 3291.5756890869143,
+      "episode_length": 853.85,
+      "velocity_error": 0.9526642560958862,
+      "wall_time_s": 1566.6175622940063
+    },
+    {
+      "iteration": 552,
+      "steps": 54263808,
+      "episode_return": 3351.518229598999,
+      "episode_length": 870.68,
+      "velocity_error": 0.9442058205604553,
+      "wall_time_s": 1569.488558769226
+    },
+    {
+      "iteration": 553,
+      "steps": 54362112,
+      "episode_return": 3310.4943142700195,
+      "episode_length": 837.9,
+      "velocity_error": 0.9425889253616333,
+      "wall_time_s": 1572.3308022022247
+    },
+    {
+      "iteration": 554,
+      "steps": 54460416,
+      "episode_return": 3241.2090939331056,
+      "episode_length": 833.68,
+      "velocity_error": 0.9586113691329956,
+      "wall_time_s": 1575.1423542499542
+    },
+    {
+      "iteration": 555,
+      "steps": 54558720,
+      "episode_return": 3179.6894110107423,
+      "episode_length": 838.78,
+      "velocity_error": 0.952263355255127,
+      "wall_time_s": 1577.9708206653595
+    },
+    {
+      "iteration": 556,
+      "steps": 54657024,
+      "episode_return": 3193.6169885253908,
+      "episode_length": 844.44,
+      "velocity_error": 0.9432921409606934,
+      "wall_time_s": 1580.8370764255524
+    },
+    {
+      "iteration": 557,
+      "steps": 54755328,
+      "episode_return": 3146.547087097168,
+      "episode_length": 830.82,
+      "velocity_error": 0.9444311857223511,
+      "wall_time_s": 1583.6843366622925
+    },
+    {
+      "iteration": 558,
+      "steps": 54853632,
+      "episode_return": 3521.195323486328,
+      "episode_length": 881.9,
+      "velocity_error": 0.9339831471443176,
+      "wall_time_s": 1586.532730102539
+    },
+    {
+      "iteration": 559,
+      "steps": 54951936,
+      "episode_return": 3380.6362017822266,
+      "episode_length": 858.38,
+      "velocity_error": 0.9504516124725342,
+      "wall_time_s": 1589.417769908905
+    },
+    {
+      "iteration": 560,
+      "steps": 55050240,
+      "episode_return": 3350.5746766662596,
+      "episode_length": 840.78,
+      "velocity_error": 0.9446182250976562,
+      "wall_time_s": 1592.2687191963196
+    },
+    {
+      "iteration": 561,
+      "steps": 55148544,
+      "episode_return": 3030.2287930297853,
+      "episode_length": 817.98,
+      "velocity_error": 0.94102942943573,
+      "wall_time_s": 1595.1638419628143
+    },
+    {
+      "iteration": 562,
+      "steps": 55246848,
+      "episode_return": 3330.5623544311525,
+      "episode_length": 870.38,
+      "velocity_error": 0.9535265564918518,
+      "wall_time_s": 1597.9591948986053
+    },
+    {
+      "iteration": 563,
+      "steps": 55345152,
+      "episode_return": 3391.2396823120116,
+      "episode_length": 856.21,
+      "velocity_error": 0.9535139203071594,
+      "wall_time_s": 1600.8477082252502
+    },
+    {
+      "iteration": 564,
+      "steps": 55443456,
+      "episode_return": 3256.49080657959,
+      "episode_length": 844.07,
+      "velocity_error": 0.952840268611908,
+      "wall_time_s": 1603.6740922927856
+    },
+    {
+      "iteration": 565,
+      "steps": 55541760,
+      "episode_return": 3263.4258102416993,
+      "episode_length": 839.32,
+      "velocity_error": 0.9435428977012634,
+      "wall_time_s": 1606.457260131836
+    },
+    {
+      "iteration": 566,
+      "steps": 55640064,
+      "episode_return": 3364.9278717041016,
+      "episode_length": 869.78,
+      "velocity_error": 0.9555096626281738,
+      "wall_time_s": 1609.2563781738281
+    },
+    {
+      "iteration": 567,
+      "steps": 55738368,
+      "episode_return": 3408.6850402832033,
+      "episode_length": 869.93,
+      "velocity_error": 0.948878288269043,
+      "wall_time_s": 1612.1124181747437
+    },
+    {
+      "iteration": 568,
+      "steps": 55836672,
+      "episode_return": 3204.6536450195313,
+      "episode_length": 832.87,
+      "velocity_error": 0.9518164396286011,
+      "wall_time_s": 1614.9737441539764
+    },
+    {
+      "iteration": 569,
+      "steps": 55934976,
+      "episode_return": 3072.992489929199,
+      "episode_length": 831.48,
+      "velocity_error": 0.9511516094207764,
+      "wall_time_s": 1617.834540605545
+    },
+    {
+      "iteration": 570,
+      "steps": 56033280,
+      "episode_return": 3046.9312676239015,
+      "episode_length": 821.7,
+      "velocity_error": 0.9540433287620544,
+      "wall_time_s": 1620.6498517990112
+    },
+    {
+      "iteration": 571,
+      "steps": 56131584,
+      "episode_return": 3038.3011877441404,
+      "episode_length": 814.72,
+      "velocity_error": 0.9582251310348511,
+      "wall_time_s": 1623.4950051307678
+    },
+    {
+      "iteration": 572,
+      "steps": 56229888,
+      "episode_return": 3165.494966125488,
+      "episode_length": 835.07,
+      "velocity_error": 0.9487419128417969,
+      "wall_time_s": 1626.3307528495789
+    },
+    {
+      "iteration": 573,
+      "steps": 56328192,
+      "episode_return": 3559.0391824340822,
+      "episode_length": 900.75,
+      "velocity_error": 0.9653536677360535,
+      "wall_time_s": 1629.1793808937073
+    },
+    {
+      "iteration": 574,
+      "steps": 56426496,
+      "episode_return": 3390.0217570495606,
+      "episode_length": 860.44,
+      "velocity_error": 0.9637191295623779,
+      "wall_time_s": 1631.9754629135132
+    },
+    {
+      "iteration": 575,
+      "steps": 56524800,
+      "episode_return": 3296.5480447387695,
+      "episode_length": 861.01,
+      "velocity_error": 0.9676641225814819,
+      "wall_time_s": 1634.841912984848
+    },
+    {
+      "iteration": 576,
+      "steps": 56623104,
+      "episode_return": 3153.2204968261717,
+      "episode_length": 825.93,
+      "velocity_error": 0.9615945816040039,
+      "wall_time_s": 1637.6877539157867
+    },
+    {
+      "iteration": 577,
+      "steps": 56721408,
+      "episode_return": 3283.9838342285157,
+      "episode_length": 871.49,
+      "velocity_error": 0.9575036764144897,
+      "wall_time_s": 1640.574386358261
+    },
+    {
+      "iteration": 578,
+      "steps": 56819712,
+      "episode_return": 3272.693957519531,
+      "episode_length": 832.46,
+      "velocity_error": 0.9618113040924072,
+      "wall_time_s": 1643.4499731063843
+    },
+    {
+      "iteration": 579,
+      "steps": 56918016,
+      "episode_return": 3423.176178894043,
+      "episode_length": 904.79,
+      "velocity_error": 0.969428539276123,
+      "wall_time_s": 1646.3083090782166
+    },
+    {
+      "iteration": 580,
+      "steps": 57016320,
+      "episode_return": 3355.763501586914,
+      "episode_length": 881.24,
+      "velocity_error": 0.9674627780914307,
+      "wall_time_s": 1649.1895706653595
+    },
+    {
+      "iteration": 581,
+      "steps": 57114624,
+      "episode_return": 3318.387590637207,
+      "episode_length": 853.08,
+      "velocity_error": 0.9763302803039551,
+      "wall_time_s": 1651.9664735794067
+    },
+    {
+      "iteration": 582,
+      "steps": 57212928,
+      "episode_return": 3330.728946380615,
+      "episode_length": 847.53,
+      "velocity_error": 0.9707410335540771,
+      "wall_time_s": 1654.8524758815765
+    },
+    {
+      "iteration": 583,
+      "steps": 57311232,
+      "episode_return": 3015.8994024658205,
+      "episode_length": 803.67,
+      "velocity_error": 0.9638984799385071,
+      "wall_time_s": 1657.7033927440643
+    },
+    {
+      "iteration": 584,
+      "steps": 57409536,
+      "episode_return": 3432.2021307373047,
+      "episode_length": 855.65,
+      "velocity_error": 0.9654513597488403,
+      "wall_time_s": 1660.5673427581787
+    },
+    {
+      "iteration": 585,
+      "steps": 57507840,
+      "episode_return": 3086.693147315979,
+      "episode_length": 789.18,
+      "velocity_error": 0.9592918157577515,
+      "wall_time_s": 1663.4096677303314
+    },
+    {
+      "iteration": 586,
+      "steps": 57606144,
+      "episode_return": 3440.1349435424804,
+      "episode_length": 848.59,
+      "velocity_error": 0.9512027502059937,
+      "wall_time_s": 1666.2084608078003
+    },
+    {
+      "iteration": 587,
+      "steps": 57704448,
+      "episode_return": 3309.04417388916,
+      "episode_length": 863.76,
+      "velocity_error": 0.9578028917312622,
+      "wall_time_s": 1669.0586576461792
+    },
+    {
+      "iteration": 588,
+      "steps": 57802752,
+      "episode_return": 3259.576962585449,
+      "episode_length": 861.29,
+      "velocity_error": 0.9625973701477051,
+      "wall_time_s": 1671.926851272583
+    },
+    {
+      "iteration": 589,
+      "steps": 57901056,
+      "episode_return": 3275.480932006836,
+      "episode_length": 869.32,
+      "velocity_error": 0.9677335023880005,
+      "wall_time_s": 1674.7841670513153
+    },
+    {
+      "iteration": 590,
+      "steps": 57999360,
+      "episode_return": 3409.6211547851562,
+      "episode_length": 861.8,
+      "velocity_error": 0.9629770517349243,
+      "wall_time_s": 1677.6097249984741
+    },
+    {
+      "iteration": 591,
+      "steps": 58097664,
+      "episode_return": 3558.9740104675293,
+      "episode_length": 887.81,
+      "velocity_error": 0.963652491569519,
+      "wall_time_s": 1680.3655607700348
+    },
+    {
+      "iteration": 592,
+      "steps": 58195968,
+      "episode_return": 3307.220584411621,
+      "episode_length": 853.04,
+      "velocity_error": 0.9762015342712402,
+      "wall_time_s": 1683.1771187782288
+    },
+    {
+      "iteration": 593,
+      "steps": 58294272,
+      "episode_return": 3513.4511334228514,
+      "episode_length": 901.14,
+      "velocity_error": 0.9815073013305664,
+      "wall_time_s": 1685.9457709789276
+    },
+    {
+      "iteration": 594,
+      "steps": 58392576,
+      "episode_return": 3363.9135474395753,
+      "episode_length": 855.21,
+      "velocity_error": 0.9658417105674744,
+      "wall_time_s": 1688.8139922618866
+    },
+    {
+      "iteration": 595,
+      "steps": 58490880,
+      "episode_return": 3520.5932672119143,
+      "episode_length": 840.35,
+      "velocity_error": 0.9644131660461426,
+      "wall_time_s": 1691.6192650794983
+    },
+    {
+      "iteration": 596,
+      "steps": 58589184,
+      "episode_return": 3273.5835858154296,
+      "episode_length": 817.24,
+      "velocity_error": 0.9806922674179077,
+      "wall_time_s": 1694.4439957141876
+    },
+    {
+      "iteration": 597,
+      "steps": 58687488,
+      "episode_return": 3120.7747930908204,
+      "episode_length": 794.57,
+      "velocity_error": 0.9760260581970215,
+      "wall_time_s": 1697.3230121135712
+    },
+    {
+      "iteration": 598,
+      "steps": 58785792,
+      "episode_return": 3371.51779296875,
+      "episode_length": 865.12,
+      "velocity_error": 0.972659170627594,
+      "wall_time_s": 1700.148276090622
+    },
+    {
+      "iteration": 599,
+      "steps": 58884096,
+      "episode_return": 3119.6002467346193,
+      "episode_length": 819.61,
+      "velocity_error": 0.9647374153137207,
+      "wall_time_s": 1703.0162818431854
+    },
+    {
+      "iteration": 600,
+      "steps": 58982400,
+      "episode_return": 3316.0062167358396,
+      "episode_length": 864.0,
+      "velocity_error": 0.9661117792129517,
+      "wall_time_s": 1705.8617932796478
+    },
+    {
+      "iteration": 601,
+      "steps": 59080704,
+      "episode_return": 2971.971282424927,
+      "episode_length": 783.59,
+      "velocity_error": 0.9821522235870361,
+      "wall_time_s": 1708.6884651184082
+    },
+    {
+      "iteration": 602,
+      "steps": 59179008,
+      "episode_return": 3239.93688369751,
+      "episode_length": 831.14,
+      "velocity_error": 0.9922219514846802,
+      "wall_time_s": 1711.5272498130798
+    },
+    {
+      "iteration": 603,
+      "steps": 59277312,
+      "episode_return": 3345.8586486816407,
+      "episode_length": 850.73,
+      "velocity_error": 0.9900670647621155,
+      "wall_time_s": 1714.3323333263397
+    },
+    {
+      "iteration": 604,
+      "steps": 59375616,
+      "episode_return": 3301.3489111328126,
+      "episode_length": 860.91,
+      "velocity_error": 0.9836375713348389,
+      "wall_time_s": 1717.1685259342194
+    },
+    {
+      "iteration": 605,
+      "steps": 59473920,
+      "episode_return": 3333.6693495178224,
+      "episode_length": 853.79,
+      "velocity_error": 0.9666646122932434,
+      "wall_time_s": 1719.9267783164978
+    },
+    {
+      "iteration": 606,
+      "steps": 59572224,
+      "episode_return": 3308.166389465332,
+      "episode_length": 847.33,
+      "velocity_error": 0.9662702083587646,
+      "wall_time_s": 1722.8441262245178
+    },
+    {
+      "iteration": 607,
+      "steps": 59670528,
+      "episode_return": 3059.478073883057,
+      "episode_length": 805.61,
+      "velocity_error": 0.9856728911399841,
+      "wall_time_s": 1725.6915500164032
+    },
+    {
+      "iteration": 608,
+      "steps": 59768832,
+      "episode_return": 3144.02510848999,
+      "episode_length": 801.92,
+      "velocity_error": 0.9864850044250488,
+      "wall_time_s": 1728.5112359523773
+    },
+    {
+      "iteration": 609,
+      "steps": 59867136,
+      "episode_return": 3076.264326477051,
+      "episode_length": 818.84,
+      "velocity_error": 0.982213020324707,
+      "wall_time_s": 1731.398630619049
+    },
+    {
+      "iteration": 610,
+      "steps": 59965440,
+      "episode_return": 3228.963703918457,
+      "episode_length": 800.1,
+      "velocity_error": 0.9667439460754395,
+      "wall_time_s": 1734.2701525688171
+    },
+    {
+      "iteration": 611,
+      "steps": 60063744,
+      "episode_return": 3052.525692024231,
+      "episode_length": 808.94,
+      "velocity_error": 0.9682584404945374,
+      "wall_time_s": 1737.1111619472504
+    },
+    {
+      "iteration": 612,
+      "steps": 60162048,
+      "episode_return": 2946.9887109375,
+      "episode_length": 782.47,
+      "velocity_error": 0.9572049379348755,
+      "wall_time_s": 1739.953269481659
+    },
+    {
+      "iteration": 613,
+      "steps": 60260352,
+      "episode_return": 2951.2482215881346,
+      "episode_length": 761.52,
+      "velocity_error": 0.9756665229797363,
+      "wall_time_s": 1742.7585985660553
+    },
+    {
+      "iteration": 614,
+      "steps": 60358656,
+      "episode_return": 3170.8536517333982,
+      "episode_length": 798.32,
+      "velocity_error": 0.959293007850647,
+      "wall_time_s": 1745.6624314785004
+    },
+    {
+      "iteration": 615,
+      "steps": 60456960,
+      "episode_return": 3078.2980319976805,
+      "episode_length": 821.82,
+      "velocity_error": 0.9641809463500977,
+      "wall_time_s": 1748.5401837825775
+    },
+    {
+      "iteration": 616,
+      "steps": 60555264,
+      "episode_return": 3007.768695373535,
+      "episode_length": 806.25,
+      "velocity_error": 0.9779193997383118,
+      "wall_time_s": 1751.3857910633087
+    },
+    {
+      "iteration": 617,
+      "steps": 60653568,
+      "episode_return": 3311.0600231933595,
+      "episode_length": 836.28,
+      "velocity_error": 0.9782415628433228,
+      "wall_time_s": 1754.1650364398956
+    },
+    {
+      "iteration": 618,
+      "steps": 60751872,
+      "episode_return": 3136.060114440918,
+      "episode_length": 803.78,
+      "velocity_error": 0.9685015678405762,
+      "wall_time_s": 1757.0094261169434
+    },
+    {
+      "iteration": 619,
+      "steps": 60850176,
+      "episode_return": 2923.9239361572268,
+      "episode_length": 764.59,
+      "velocity_error": 0.9770795106887817,
+      "wall_time_s": 1759.8496029376984
+    },
+    {
+      "iteration": 620,
+      "steps": 60948480,
+      "episode_return": 3200.4948260498045,
+      "episode_length": 842.94,
+      "velocity_error": 0.9800946116447449,
+      "wall_time_s": 1762.6635975837708
+    },
+    {
+      "iteration": 621,
+      "steps": 61046784,
+      "episode_return": 3262.6739260864256,
+      "episode_length": 830.91,
+      "velocity_error": 0.9808421730995178,
+      "wall_time_s": 1765.5024843215942
+    },
+    {
+      "iteration": 622,
+      "steps": 61145088,
+      "episode_return": 3129.455971069336,
+      "episode_length": 786.03,
+      "velocity_error": 0.9877933263778687,
+      "wall_time_s": 1768.264731645584
+    },
+    {
+      "iteration": 623,
+      "steps": 61243392,
+      "episode_return": 2883.7732151794435,
+      "episode_length": 774.82,
+      "velocity_error": 1.0078017711639404,
+      "wall_time_s": 1771.1452281475067
+    },
+    {
+      "iteration": 624,
+      "steps": 61341696,
+      "episode_return": 3051.810391845703,
+      "episode_length": 784.1,
+      "velocity_error": 0.9774749279022217,
+      "wall_time_s": 1773.9747421741486
+    },
+    {
+      "iteration": 625,
+      "steps": 61440000,
+      "episode_return": 3140.7209094238283,
+      "episode_length": 802.11,
+      "velocity_error": 0.9976619482040405,
+      "wall_time_s": 1776.7885644435883
+    },
+    {
+      "iteration": 626,
+      "steps": 61538304,
+      "episode_return": 3092.3466959381103,
+      "episode_length": 788.85,
+      "velocity_error": 0.9922375679016113,
+      "wall_time_s": 1779.600764989853
+    },
+    {
+      "iteration": 627,
+      "steps": 61636608,
+      "episode_return": 3287.615056304932,
+      "episode_length": 813.89,
+      "velocity_error": 0.9864591360092163,
+      "wall_time_s": 1782.4374389648438
+    },
+    {
+      "iteration": 628,
+      "steps": 61734912,
+      "episode_return": 3172.53368850708,
+      "episode_length": 794.56,
+      "velocity_error": 0.9832484722137451,
+      "wall_time_s": 1785.2986121177673
+    },
+    {
+      "iteration": 629,
+      "steps": 61833216,
+      "episode_return": 2991.0899909973145,
+      "episode_length": 788.61,
+      "velocity_error": 0.9888025522232056,
+      "wall_time_s": 1788.1411423683167
+    },
+    {
+      "iteration": 630,
+      "steps": 61931520,
+      "episode_return": 3119.9111347961425,
+      "episode_length": 790.81,
+      "velocity_error": 0.9860697984695435,
+      "wall_time_s": 1791.0226712226868
+    },
+    {
+      "iteration": 631,
+      "steps": 62029824,
+      "episode_return": 3273.4546536254884,
+      "episode_length": 838.39,
+      "velocity_error": 1.0018985271453857,
+      "wall_time_s": 1793.8959560394287
+    },
+    {
+      "iteration": 632,
+      "steps": 62128128,
+      "episode_return": 2886.385854034424,
+      "episode_length": 773.57,
+      "velocity_error": 1.0042943954467773,
+      "wall_time_s": 1796.767887353897
+    },
+    {
+      "iteration": 633,
+      "steps": 62226432,
+      "episode_return": 3156.5723152160645,
+      "episode_length": 818.17,
+      "velocity_error": 1.0038310289382935,
+      "wall_time_s": 1799.570431470871
+    },
+    {
+      "iteration": 634,
+      "steps": 62324736,
+      "episode_return": 3194.314364929199,
+      "episode_length": 823.46,
+      "velocity_error": 0.9849215149879456,
+      "wall_time_s": 1802.4035699367523
+    },
+    {
+      "iteration": 635,
+      "steps": 62423040,
+      "episode_return": 3142.6247048950195,
+      "episode_length": 789.36,
+      "velocity_error": 0.9996737837791443,
+      "wall_time_s": 1805.2473773956299
+    },
+    {
+      "iteration": 636,
+      "steps": 62521344,
+      "episode_return": 3154.8967642211915,
+      "episode_length": 838.1,
+      "velocity_error": 0.9913791418075562,
+      "wall_time_s": 1808.059080839157
+    },
+    {
+      "iteration": 637,
+      "steps": 62619648,
+      "episode_return": 3115.5752534484864,
+      "episode_length": 795.44,
+      "velocity_error": 0.9883215427398682,
+      "wall_time_s": 1810.864850282669
+    },
+    {
+      "iteration": 638,
+      "steps": 62717952,
+      "episode_return": 2884.8503753662108,
+      "episode_length": 776.62,
+      "velocity_error": 0.988321840763092,
+      "wall_time_s": 1813.681097984314
+    },
+    {
+      "iteration": 639,
+      "steps": 62816256,
+      "episode_return": 2978.051875,
+      "episode_length": 769.53,
+      "velocity_error": 0.9983487129211426,
+      "wall_time_s": 1816.4760193824768
+    },
+    {
+      "iteration": 640,
+      "steps": 62914560,
+      "episode_return": 3206.6644345092773,
+      "episode_length": 841.21,
+      "velocity_error": 1.0065903663635254,
+      "wall_time_s": 1819.3487193584442
+    },
+    {
+      "iteration": 641,
+      "steps": 63012864,
+      "episode_return": 3040.420061340332,
+      "episode_length": 775.57,
+      "velocity_error": 0.9954485893249512,
+      "wall_time_s": 1822.2163915634155
+    },
+    {
+      "iteration": 642,
+      "steps": 63111168,
+      "episode_return": 2908.787242240906,
+      "episode_length": 765.59,
+      "velocity_error": 1.0028517246246338,
+      "wall_time_s": 1825.0762016773224
+    },
+    {
+      "iteration": 643,
+      "steps": 63209472,
+      "episode_return": 3118.8867837524413,
+      "episode_length": 787.14,
+      "velocity_error": 1.0089459419250488,
+      "wall_time_s": 1827.90376329422
+    },
+    {
+      "iteration": 644,
+      "steps": 63307776,
+      "episode_return": 3146.534591522217,
+      "episode_length": 802.13,
+      "velocity_error": 1.021366000175476,
+      "wall_time_s": 1830.7015800476074
+    },
+    {
+      "iteration": 645,
+      "steps": 63406080,
+      "episode_return": 3022.117057495117,
+      "episode_length": 790.43,
+      "velocity_error": 1.009070873260498,
+      "wall_time_s": 1833.589899778366
+    },
+    {
+      "iteration": 646,
+      "steps": 63504384,
+      "episode_return": 3231.0122143554686,
+      "episode_length": 826.69,
+      "velocity_error": 1.0012567043304443,
+      "wall_time_s": 1836.4394595623016
+    },
+    {
+      "iteration": 647,
+      "steps": 63602688,
+      "episode_return": 2902.1235488891602,
+      "episode_length": 767.7,
+      "velocity_error": 1.0022276639938354,
+      "wall_time_s": 1839.3205592632294
+    },
+    {
+      "iteration": 648,
+      "steps": 63700992,
+      "episode_return": 3214.796207885742,
+      "episode_length": 842.84,
+      "velocity_error": 1.0066101551055908,
+      "wall_time_s": 1842.1745409965515
+    },
+    {
+      "iteration": 649,
+      "steps": 63799296,
+      "episode_return": 2894.766399230957,
+      "episode_length": 763.06,
+      "velocity_error": 1.0092512369155884,
+      "wall_time_s": 1845.0530021190643
+    },
+    {
+      "iteration": 650,
+      "steps": 63897600,
+      "episode_return": 3243.2544177627565,
+      "episode_length": 829.84,
+      "velocity_error": 1.0073273181915283,
+      "wall_time_s": 1847.9257395267487
+    },
+    {
+      "iteration": 651,
+      "steps": 63995904,
+      "episode_return": 3256.5969055175783,
+      "episode_length": 837.12,
+      "velocity_error": 1.0101326704025269,
+      "wall_time_s": 1850.7466177940369
+    },
+    {
+      "iteration": 652,
+      "steps": 64094208,
+      "episode_return": 3139.26054107666,
+      "episode_length": 808.43,
+      "velocity_error": 0.9995129108428955,
+      "wall_time_s": 1853.542108297348
+    },
+    {
+      "iteration": 653,
+      "steps": 64192512,
+      "episode_return": 3397.3924642944335,
+      "episode_length": 874.86,
+      "velocity_error": 0.9909175038337708,
+      "wall_time_s": 1856.3575010299683
+    },
+    {
+      "iteration": 654,
+      "steps": 64290816,
+      "episode_return": 2986.7040268707274,
+      "episode_length": 768.54,
+      "velocity_error": 1.0042853355407715,
+      "wall_time_s": 1859.2000398635864
+    },
+    {
+      "iteration": 655,
+      "steps": 64389120,
+      "episode_return": 3329.007337036133,
+      "episode_length": 864.97,
+      "velocity_error": 0.9936283230781555,
+      "wall_time_s": 1862.0528256893158
+    },
+    {
+      "iteration": 656,
+      "steps": 64487424,
+      "episode_return": 3052.356146850586,
+      "episode_length": 761.42,
+      "velocity_error": 1.0052541494369507,
+      "wall_time_s": 1864.9035365581512
+    },
+    {
+      "iteration": 657,
+      "steps": 64585728,
+      "episode_return": 3091.554607543945,
+      "episode_length": 825.74,
+      "velocity_error": 1.0017565488815308,
+      "wall_time_s": 1867.7265691757202
+    },
+    {
+      "iteration": 658,
+      "steps": 64684032,
+      "episode_return": 2967.7970858764647,
+      "episode_length": 781.93,
+      "velocity_error": 1.00703763961792,
+      "wall_time_s": 1870.4723613262177
+    },
+    {
+      "iteration": 659,
+      "steps": 64782336,
+      "episode_return": 2993.501808013916,
+      "episode_length": 775.81,
+      "velocity_error": 1.0114986896514893,
+      "wall_time_s": 1873.3132753372192
+    },
+    {
+      "iteration": 660,
+      "steps": 64880640,
+      "episode_return": 3080.9406029510496,
+      "episode_length": 803.64,
+      "velocity_error": 0.999674916267395,
+      "wall_time_s": 1876.1440365314484
+    },
+    {
+      "iteration": 661,
+      "steps": 64978944,
+      "episode_return": 3032.683070678711,
+      "episode_length": 777.87,
+      "velocity_error": 0.9850213527679443,
+      "wall_time_s": 1879.00971865654
+    },
+    {
+      "iteration": 662,
+      "steps": 65077248,
+      "episode_return": 2923.107152938843,
+      "episode_length": 779.26,
+      "velocity_error": 0.9924178123474121,
+      "wall_time_s": 1881.834555864334
+    },
+    {
+      "iteration": 663,
+      "steps": 65175552,
+      "episode_return": 3155.4077130126952,
+      "episode_length": 805.46,
+      "velocity_error": 0.9800574779510498,
+      "wall_time_s": 1884.6719710826874
+    },
+    {
+      "iteration": 664,
+      "steps": 65273856,
+      "episode_return": 3074.926420593262,
+      "episode_length": 794.69,
+      "velocity_error": 0.9974732398986816,
+      "wall_time_s": 1887.5548610687256
+    },
+    {
+      "iteration": 665,
+      "steps": 65372160,
+      "episode_return": 2888.7434101867675,
+      "episode_length": 776.56,
+      "velocity_error": 0.9841827154159546,
+      "wall_time_s": 1890.3749768733978
+    },
+    {
+      "iteration": 666,
+      "steps": 65470464,
+      "episode_return": 3116.996407775879,
+      "episode_length": 808.68,
+      "velocity_error": 0.980951189994812,
+      "wall_time_s": 1893.2389333248138
+    },
+    {
+      "iteration": 667,
+      "steps": 65568768,
+      "episode_return": 3146.0147204589844,
+      "episode_length": 815.16,
+      "velocity_error": 0.9869240522384644,
+      "wall_time_s": 1896.1100316047668
+    },
+    {
+      "iteration": 668,
+      "steps": 65667072,
+      "episode_return": 3253.226139526367,
+      "episode_length": 826.48,
+      "velocity_error": 0.9953271746635437,
+      "wall_time_s": 1898.9784789085388
+    },
+    {
+      "iteration": 669,
+      "steps": 65765376,
+      "episode_return": 3239.7351443481443,
+      "episode_length": 840.79,
+      "velocity_error": 0.9910081028938293,
+      "wall_time_s": 1901.782291650772
+    },
+    {
+      "iteration": 670,
+      "steps": 65863680,
+      "episode_return": 3207.964136352539,
+      "episode_length": 819.46,
+      "velocity_error": 0.9960169792175293,
+      "wall_time_s": 1904.5874373912811
+    },
+    {
+      "iteration": 671,
+      "steps": 65961984,
+      "episode_return": 3299.6263583374025,
+      "episode_length": 837.89,
+      "velocity_error": 0.9923287630081177,
+      "wall_time_s": 1907.4072315692902
+    },
+    {
+      "iteration": 672,
+      "steps": 66060288,
+      "episode_return": 3111.144985046387,
+      "episode_length": 802.86,
+      "velocity_error": 0.9907674789428711,
+      "wall_time_s": 1910.1775295734406
+    },
+    {
+      "iteration": 673,
+      "steps": 66158592,
+      "episode_return": 2947.5983685302735,
+      "episode_length": 781.88,
+      "velocity_error": 0.9989694356918335,
+      "wall_time_s": 1913.0389845371246
+    },
+    {
+      "iteration": 674,
+      "steps": 66256896,
+      "episode_return": 3132.0079559326173,
+      "episode_length": 788.96,
+      "velocity_error": 0.9975473880767822,
+      "wall_time_s": 1915.8498313426971
+    },
+    {
+      "iteration": 675,
+      "steps": 66355200,
+      "episode_return": 3074.8584338378905,
+      "episode_length": 815.58,
+      "velocity_error": 1.0121891498565674,
+      "wall_time_s": 1918.7188365459442
+    },
+    {
+      "iteration": 676,
+      "steps": 66453504,
+      "episode_return": 3045.703166809082,
+      "episode_length": 807.34,
+      "velocity_error": 0.996403694152832,
+      "wall_time_s": 1921.5665745735168
+    },
+    {
+      "iteration": 677,
+      "steps": 66551808,
+      "episode_return": 3036.6914279174803,
+      "episode_length": 798.66,
+      "velocity_error": 1.0094408988952637,
+      "wall_time_s": 1924.4231085777283
+    },
+    {
+      "iteration": 678,
+      "steps": 66650112,
+      "episode_return": 3054.6760021972655,
+      "episode_length": 806.55,
+      "velocity_error": 0.9952194690704346,
+      "wall_time_s": 1927.2613530158997
+    },
+    {
+      "iteration": 679,
+      "steps": 66748416,
+      "episode_return": 3043.2327464294435,
+      "episode_length": 777.8,
+      "velocity_error": 1.0022079944610596,
+      "wall_time_s": 1930.0998084545135
+    },
+    {
+      "iteration": 680,
+      "steps": 66846720,
+      "episode_return": 3364.9746670532227,
+      "episode_length": 863.1,
+      "velocity_error": 1.0065330266952515,
+      "wall_time_s": 1932.9025840759277
+    },
+    {
+      "iteration": 681,
+      "steps": 66945024,
+      "episode_return": 3040.654246520996,
+      "episode_length": 798.76,
+      "velocity_error": 1.0057955980300903,
+      "wall_time_s": 1935.7253074645996
+    },
+    {
+      "iteration": 682,
+      "steps": 67043328,
+      "episode_return": 3108.227556152344,
+      "episode_length": 815.72,
+      "velocity_error": 0.998642086982727,
+      "wall_time_s": 1938.5700199604034
+    },
+    {
+      "iteration": 683,
+      "steps": 67141632,
+      "episode_return": 2911.6476635742188,
+      "episode_length": 807.48,
+      "velocity_error": 1.0002386569976807,
+      "wall_time_s": 1941.4140274524689
+    },
+    {
+      "iteration": 684,
+      "steps": 67239936,
+      "episode_return": 3058.536361694336,
+      "episode_length": 816.42,
+      "velocity_error": 1.001706838607788,
+      "wall_time_s": 1944.2626101970673
+    },
+    {
+      "iteration": 685,
+      "steps": 67338240,
+      "episode_return": 2932.951566772461,
+      "episode_length": 797.5,
+      "velocity_error": 0.9924789071083069,
+      "wall_time_s": 1947.0613963603973
+    },
+    {
+      "iteration": 686,
+      "steps": 67436544,
+      "episode_return": 3144.413332519531,
+      "episode_length": 806.93,
+      "velocity_error": 1.0108380317687988,
+      "wall_time_s": 1949.9068233966827
+    },
+    {
+      "iteration": 687,
+      "steps": 67534848,
+      "episode_return": 2997.4102209472658,
+      "episode_length": 779.44,
+      "velocity_error": 0.9937343597412109,
+      "wall_time_s": 1952.774763584137
+    },
+    {
+      "iteration": 688,
+      "steps": 67633152,
+      "episode_return": 3085.393602218628,
+      "episode_length": 791.65,
+      "velocity_error": 1.0040216445922852,
+      "wall_time_s": 1955.6643424034119
+    },
+    {
+      "iteration": 689,
+      "steps": 67731456,
+      "episode_return": 3003.8506344604493,
+      "episode_length": 798.4,
+      "velocity_error": 1.0042829513549805,
+      "wall_time_s": 1958.4841928482056
+    },
+    {
+      "iteration": 690,
+      "steps": 67829760,
+      "episode_return": 3043.0628776550293,
+      "episode_length": 805.7,
+      "velocity_error": 0.9942741990089417,
+      "wall_time_s": 1961.3714249134064
+    },
+    {
+      "iteration": 691,
+      "steps": 67928064,
+      "episode_return": 2888.2266693115234,
+      "episode_length": 761.89,
+      "velocity_error": 1.0141304731369019,
+      "wall_time_s": 1964.2272446155548
+    },
+    {
+      "iteration": 692,
+      "steps": 68026368,
+      "episode_return": 2924.3730285644533,
+      "episode_length": 784.2,
+      "velocity_error": 1.0221507549285889,
+      "wall_time_s": 1967.0744104385376
+    },
+    {
+      "iteration": 693,
+      "steps": 68124672,
+      "episode_return": 3188.9819900512693,
+      "episode_length": 835.7,
+      "velocity_error": 1.0094707012176514,
+      "wall_time_s": 1969.8802108764648
+    },
+    {
+      "iteration": 694,
+      "steps": 68222976,
+      "episode_return": 3096.586147155762,
+      "episode_length": 788.29,
+      "velocity_error": 1.0068069696426392,
+      "wall_time_s": 1972.7271251678467
+    },
+    {
+      "iteration": 695,
+      "steps": 68321280,
+      "episode_return": 3006.3284713745115,
+      "episode_length": 781.7,
+      "velocity_error": 0.9953842759132385,
+      "wall_time_s": 1975.541067123413
+    },
+    {
+      "iteration": 696,
+      "steps": 68419584,
+      "episode_return": 3429.941376953125,
+      "episode_length": 867.16,
+      "velocity_error": 0.999265193939209,
+      "wall_time_s": 1978.3896343708038
+    },
+    {
+      "iteration": 697,
+      "steps": 68517888,
+      "episode_return": 3126.699450073242,
+      "episode_length": 808.14,
+      "velocity_error": 1.0075762271881104,
+      "wall_time_s": 1981.230048418045
+    },
+    {
+      "iteration": 698,
+      "steps": 68616192,
+      "episode_return": 3021.592359466553,
+      "episode_length": 797.86,
+      "velocity_error": 1.0177748203277588,
+      "wall_time_s": 1984.067135810852
+    },
+    {
+      "iteration": 699,
+      "steps": 68714496,
+      "episode_return": 3054.338160705566,
+      "episode_length": 801.41,
+      "velocity_error": 1.0245821475982666,
+      "wall_time_s": 1986.8832869529724
+    },
+    {
+      "iteration": 700,
+      "steps": 68812800,
+      "episode_return": 3175.9154663085938,
+      "episode_length": 819.49,
+      "velocity_error": 1.0238821506500244,
+      "wall_time_s": 1989.7337245941162
+    }
+  ],
+  "final": {
+    "iteration": 700,
+    "steps": 68812800,
+    "episode_return": 3175.9154663085938,
+    "episode_length": 819.49,
+    "velocity_error": 1.0238821506500244,
+    "wall_time_s": 1989.7337245941162
+  }
+}

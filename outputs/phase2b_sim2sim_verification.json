@@ -1,0 +1,188 @@
+{
+  "mjx_dr": {
+    "tote_0kg": {
+      "tote_mass_kg": 0.0,
+      "push": false,
+      "survival_s": 6.0,
+      "fell_at_s": null,
+      "distance_x_m": 0.502,
+      "distance_xy_m": 0.546,
+      "lateral_y_m": -0.215,
+      "mean_forward_speed_mps": 0.084,
+      "velocity_error_mps": 0.516,
+      "mean_pitch_deg": -1.05,
+      "final_yaw_deg": 3.2,
+      "max_abs_yaw_deg": 5.6,
+      "foot_clearance_m": {
+        "left": 0.055,
+        "right": 0.06
+      },
+      "max_tote_tilt_deg": 0.0,
+      "max_hand_handle_error_mm": 11.3
+    },
+    "tote_2.5kg": {
+      "tote_mass_kg": 2.5,
+      "push": false,
+      "survival_s": 6.0,
+      "fell_at_s": null,
+      "distance_x_m": 1.499,
+      "distance_xy_m": 1.514,
+      "lateral_y_m": -0.217,
+      "mean_forward_speed_mps": 0.248,
+      "velocity_error_mps": 0.352,
+      "mean_pitch_deg": -0.42,
+      "final_yaw_deg": -18.6,
+      "max_abs_yaw_deg": 18.6,
+      "foot_clearance_m": {
+        "left": 0.067,
+        "right": 0.07
+      },
+      "max_tote_tilt_deg": 0.0,
+      "max_hand_handle_error_mm": 13.56
+    },
+    "tote_2.5kg_push": {
+      "tote_mass_kg": 2.5,
+      "push": true,
+      "survival_s": 6.0,
+      "fell_at_s": null,
+      "distance_x_m": 1.449,
+      "distance_xy_m": 1.456,
+      "lateral_y_m": -0.141,
+      "mean_forward_speed_mps": 0.24,
+      "velocity_error_mps": 0.36,
+      "mean_pitch_deg": -0.42,
+      "final_yaw_deg": -14.8,
+      "max_abs_yaw_deg": 14.8,
+      "foot_clearance_m": {
+        "left": 0.067,
+        "right": 0.07
+      },
+      "max_tote_tilt_deg": 0.0,
+      "max_hand_handle_error_mm": 12.01
+    }
+  },
+  "mjx_no_dr": {
+    "tote_0kg": {
+      "tote_mass_kg": 0.0,
+      "push": false,
+      "survival_s": 6.0,
+      "fell_at_s": null,
+      "distance_x_m": 0.451,
+      "distance_xy_m": 0.453,
+      "lateral_y_m": 0.047,
+      "mean_forward_speed_mps": 0.076,
+      "velocity_error_mps": 0.524,
+      "mean_pitch_deg": -12.42,
+      "final_yaw_deg": 42.2,
+      "max_abs_yaw_deg": 45.1,
+      "foot_clearance_m": {
+        "left": 0.058,
+        "right": 0.056
+      },
+      "max_tote_tilt_deg": 0.0,
+      "max_hand_handle_error_mm": 24.75
+    },
+    "tote_2.5kg": {
+      "tote_mass_kg": 2.5,
+      "push": false,
+      "survival_s": 6.0,
+      "fell_at_s": null,
+      "distance_x_m": 1.305,
+      "distance_xy_m": 1.376,
+      "lateral_y_m": 0.435,
+      "mean_forward_speed_mps": 0.235,
+      "velocity_error_mps": 0.365,
+      "mean_pitch_deg": -12.24,
+      "final_yaw_deg": 53.3,
+      "max_abs_yaw_deg": 54.5,
+      "foot_clearance_m": {
+        "left": 0.08,
+        "right": 0.07
+      },
+      "max_tote_tilt_deg": 0.0,
+      "max_hand_handle_error_mm": 22.25
+    },
+    "tote_2.5kg_push": {
+      "tote_mass_kg": 2.5,
+      "push": true,
+      "survival_s": 6.0,
+      "fell_at_s": null,
+      "distance_x_m": 1.284,
+      "distance_xy_m": 1.35,
+      "lateral_y_m": 0.416,
+      "mean_forward_speed_mps": 0.229,
+      "velocity_error_mps": 0.371,
+      "mean_pitch_deg": -12.38,
+      "final_yaw_deg": 59.8,
+      "max_abs_yaw_deg": 61.1,
+      "foot_clearance_m": {
+        "left": 0.08,
+        "right": 0.075
+      },
+      "max_tote_tilt_deg": 0.0,
+      "max_hand_handle_error_mm": 22.25
+    }
+  },
+  "isaac_sim2sim": {
+    "tote_0kg": {
+      "tote_mass_kg": 0.0,
+      "push": false,
+      "survival_s": 6.0,
+      "fell_at_s": null,
+      "distance_x_m": 2.066,
+      "distance_xy_m": 2.18,
+      "lateral_y_m": 0.694,
+      "mean_forward_speed_mps": 0.279,
+      "velocity_error_mps": 0.402,
+      "mean_pitch_deg": -7.42,
+      "final_yaw_deg": 92.3,
+      "max_abs_yaw_deg": 106.3,
+      "foot_clearance_m": {
+        "left": 0.083,
+        "right": 0.086
+      },
+      "max_tote_tilt_deg": 0.0,
+      "max_hand_handle_error_mm": 42.42
+    },
+    "tote_2.5kg": {
+      "tote_mass_kg": 2.5,
+      "push": false,
+      "survival_s": 6.0,
+      "fell_at_s": null,
+      "distance_x_m": 3.685,
+      "distance_xy_m": 3.752,
+      "lateral_y_m": -0.703,
+      "mean_forward_speed_mps": 0.635,
+      "velocity_error_mps": 0.122,
+      "mean_pitch_deg": -5.97,
+      "final_yaw_deg": -16.8,
+      "max_abs_yaw_deg": 30.0,
+      "foot_clearance_m": {
+        "left": 0.078,
+        "right": 0.089
+      },
+      "max_tote_tilt_deg": 0.0,
+      "max_hand_handle_error_mm": 47.87
+    },
+    "tote_2.5kg_push": {
+      "tote_mass_kg": 2.5,
+      "push": true,
+      "survival_s": 6.0,
+      "fell_at_s": null,
+      "distance_x_m": 3.715,
+      "distance_xy_m": 3.735,
+      "lateral_y_m": -0.392,
+      "mean_forward_speed_mps": 0.62,
+      "velocity_error_mps": 0.118,
+      "mean_pitch_deg": -5.89,
+      "final_yaw_deg": -1.1,
+      "max_abs_yaw_deg": 26.0,
+      "foot_clearance_m": {
+        "left": 0.079,
+        "right": 0.098
+      },
+      "max_tote_tilt_deg": 0.0,
+      "max_hand_handle_error_mm": 42.82
+    }
+  }
+}

@@ -4,3 +4,10 @@ __pycache__/
 MUJOCO_LOG.TXT
 outputs/ros_logs/
 checkpoints/
+
+# Unused Isaac Lab conversion and intermediate training logs stay out of git.
+assets/unitree_g1/usd/g1_mjx/
+assets/unitree_g1/usd/isaac_g1/g1.usd
+assets/unitree_g1/usd/isaac_g1/configuration/g1_29dof_with_hand_rev_1_0_robot.usd
+assets/unitree_g1/usd/isaac_g1/configuration/g1_29dof_with_hand_rev_1_0_robot.usda
+assets/unitree_g1/usd/isaac_g1/configuration/g1_29dof_with_hand_rev_1_0_sensor.usd
