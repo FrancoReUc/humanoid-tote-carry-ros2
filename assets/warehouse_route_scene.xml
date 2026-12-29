@@ -1,0 +1,187 @@
+<mujoco model="g1_warehouse_agv_scene">
+  <option integrator="implicitfast" timestep="0.002" />
+
+  <visual>
+    <headlight diffuse="0.45 0.45 0.45" ambient="0.3 0.3 0.3" specular="0.2 0.2 0.2" />
+    <rgba haze="0.75 0.78 0.82 1" />
+    <global azimuth="140" elevation="-20" offwidth="1920" offheight="1080" />
+    <quality shadowsize="4096" offsamples="8" />
+    <map znear="0.01" shadowclip="4" />
+  </visual>
+
+  <asset>
+    <model name="g1" file="unitree_g1/g1.xml" />
+
+    <texture type="skybox" builtin="gradient" rgb1="0.78 0.81 0.85" rgb2="0.55 0.58 0.62" width="512" height="3072" />
+    <texture type="2d" name="concrete" builtin="flat" rgb1="0.52 0.53 0.55" width="512" height="512" />
+    <material name="concrete" texture="concrete" reflectance="0.08" />
+    <material name="rack_upright" rgba="0.12 0.28 0.55 1" specular="0.4" shininess="0.4" />
+    <material name="rack_beam" rgba="0.92 0.42 0.08 1" specular="0.4" shininess="0.4" />
+    <material name="rack_shelf" rgba="0.62 0.64 0.66 1" specular="0.3" shininess="0.3" />
+    <material name="cardboard" rgba="0.72 0.56 0.36 1" />
+    <material name="cardboard_dark" rgba="0.62 0.47 0.29 1" />
+    <material name="stock_tote" rgba="0.20 0.36 0.55 1" />
+    <material name="tote_blue" rgba="0.10 0.32 0.62 1" specular="0.5" shininess="0.5" />
+    <material name="tote_handle" rgba="0.08 0.08 0.09 1" specular="0.3" shininess="0.3" />
+    <material name="tote_label" rgba="0.92 0.92 0.90 1" />
+    <material name="line_yellow" rgba="0.95 0.78 0.10 1" />
+    <material name="lamp" rgba="1 1 0.95 1" emission="0.8" />
+    <material name="pallet_wood" rgba="0.66 0.50 0.29 1" />
+    <material name="pallet_block" rgba="0.50 0.36 0.20 1" />
+    <material name="crate_panel" rgba="0.80 0.66 0.42 1" />
+    <material name="crate_batten" rgba="0.45 0.31 0.16 1" />
+    <material name="agv_body" rgba="0.95 0.62 0.05 1" specular="0.5" shininess="0.5" />
+    <material name="agv_dark" rgba="0.12 0.12 0.13 1" />
+    <material name="agv_deck" rgba="0.55 0.57 0.60 1" specular="0.6" shininess="0.6" />
+    <material name="agv_beacon" rgba="1 0.15 0.05 1" emission="0.6" />
+  </asset>
+
+  <worldbody>
+    <light name="lamp_0" pos="0.5 0 4.2" dir="0 0 -1" directional="true" diffuse="0.55 0.55 0.55" specular="0.2 0.2 0.2" castshadow="true" />
+    <light name="lamp_1" pos="4.0 0 3.8" dir="0 0 -1" diffuse="0.4 0.4 0.4" castshadow="false" />
+    <light name="lamp_2" pos="-3.0 0 3.8" dir="0 0 -1" diffuse="0.4 0.4 0.4" castshadow="false" />
+
+    <geom name="floor" type="plane" size="45 25 0.05" material="concrete" />
+    <attach model="g1" body="pelvis" prefix="" />
+
+    <body name="tote" pos="0.38 0 0.83">
+      <freejoint name="tote_freejoint" />
+      <inertial pos="0 0 -0.01" mass="3.0" diaginertia="0.045 0.055 0.075" />
+      <geom name="tote_bottom" type="box" size="0.19 0.17 0.008" pos="0 0 -0.122" material="tote_blue" />
+      <geom name="tote_wall_front" type="box" size="0.008 0.17 0.13" pos="0.182 0 0" material="tote_blue" />
+      <geom name="tote_wall_back" type="box" size="0.008 0.17 0.13" pos="-0.182 0 0" material="tote_blue" />
+      <geom name="tote_wall_left" type="box" size="0.19 0.008 0.13" pos="0 0.162 0" material="tote_blue" />
+      <geom name="tote_wall_right" type="box" size="0.19 0.008 0.13" pos="0 -0.162 0" material="tote_blue" />
+      <geom name="tote_rim_front" type="box" size="0.014 0.176 0.010" pos="0.182 0 0.125" material="tote_blue" contype="0" conaffinity="0" />
+      <geom name="tote_rim_back" type="box" size="0.014 0.176 0.010" pos="-0.182 0 0.125" material="tote_blue" contype="0" conaffinity="0" />
+      <geom name="tote_rim_left" type="box" size="0.19 0.014 0.010" pos="0 0.162 0.125" material="tote_blue" contype="0" conaffinity="0" />
+      <geom name="tote_rim_right" type="box" size="0.19 0.014 0.010" pos="0 -0.162 0.125" material="tote_blue" contype="0" conaffinity="0" />
+      <geom name="tote_label" type="box" size="0.001 0.06 0.035" pos="0.191 0 0.0" material="tote_label" contype="0" conaffinity="0" />
+
+      <geom name="left_handle_bar" type="box" size="0.075 0.011 0.011" pos="0 0.215 0.075" material="tote_handle" />
+      <geom name="left_handle_post_front" type="box" size="0.011 0.024 0.011" pos="0.075 0.186 0.075" material="tote_handle" />
+      <geom name="left_handle_post_back" type="box" size="0.011 0.024 0.011" pos="-0.075 0.186 0.075" material="tote_handle" />
+      <geom name="right_handle_bar" type="box" size="0.075 0.011 0.011" pos="0 -0.215 0.075" material="tote_handle" />
+      <geom name="right_handle_post_front" type="box" size="0.011 0.024 0.011" pos="0.075 -0.186 0.075" material="tote_handle" />
+      <geom name="right_handle_post_back" type="box" size="0.011 0.024 0.011" pos="-0.075 -0.186 0.075" material="tote_handle" />
+      <site name="left_handle" pos="0 0.215 0.075" size="0.008" rgba="1 0.2 0.2 0.0" group="4" />
+      <site name="right_handle" pos="0 -0.215 0.075" size="0.008" rgba="1 0.2 0.2 0.0" group="4" />
+    </body>
+
+    <body name="pallet" pos="13.350 3.000 0" quat="0.707107 0 0 -0.707107">
+      <geom name="pallet_bottom_0" type="box" size="0.60 0.05 0.011" pos="0 -0.35 0.011" material="pallet_wood" />
+      <geom name="pallet_bottom_1" type="box" size="0.60 0.05 0.011" pos="0 0.0 0.011" material="pallet_wood" />
+      <geom name="pallet_bottom_2" type="box" size="0.60 0.05 0.011" pos="0 0.35 0.011" material="pallet_wood" />
+      <geom name="pallet_block_00" type="box" size="0.07 0.05 0.050" pos="-0.53 -0.35 0.072" material="pallet_block" />
+      <geom name="pallet_block_01" type="box" size="0.07 0.05 0.050" pos="-0.53 0.0 0.072" material="pallet_block" />
+      <geom name="pallet_block_02" type="box" size="0.07 0.05 0.050" pos="-0.53 0.35 0.072" material="pallet_block" />
+      <geom name="pallet_block_10" type="box" size="0.07 0.05 0.050" pos="0.0 -0.35 0.072" material="pallet_block" />
+      <geom name="pallet_block_11" type="box" size="0.07 0.05 0.050" pos="0.0 0.0 0.072" material="pallet_block" />
+      <geom name="pallet_block_12" type="box" size="0.07 0.05 0.050" pos="0.0 0.35 0.072" material="pallet_block" />
+      <geom name="pallet_block_20" type="box" size="0.07 0.05 0.050" pos="0.53 -0.35 0.072" material="pallet_block" />
+      <geom name="pallet_block_21" type="box" size="0.07 0.05 0.050" pos="0.53 0.0 0.072" material="pallet_block" />
+      <geom name="pallet_block_22" type="box" size="0.07 0.05 0.050" pos="0.53 0.35 0.072" material="pallet_block" />
+      <geom name="pallet_deck_0" type="box" size="0.60 0.065 0.011" pos="0 -0.335 0.133" material="pallet_wood" />
+      <geom name="pallet_deck_1" type="box" size="0.60 0.065 0.011" pos="0 -0.1675 0.133" material="pallet_wood" />
+      <geom name="pallet_deck_2" type="box" size="0.60 0.065 0.011" pos="0 0.0 0.133" material="pallet_wood" />
+      <geom name="pallet_deck_3" type="box" size="0.60 0.065 0.011" pos="0 0.1675 0.133" material="pallet_wood" />
+      <geom name="pallet_deck_4" type="box" size="0.60 0.065 0.011" pos="0 0.335 0.133" material="pallet_wood" />
+      <geom name="crate_body" type="box" size="0.49 0.33 0.370" pos="0 0 0.514" material="crate_panel" />
+      <geom name="crate_lid" type="box" size="0.50 0.34 0.012" pos="0 0 0.896" material="crate_panel" />
+      <geom name="crate_post_0" type="box" size="0.03 0.03 0.370" pos="0.475 0.315 0.514" material="crate_batten" />
+      <geom name="crate_post_1" type="box" size="0.03 0.03 0.370" pos="0.475 -0.315 0.514" material="crate_batten" />
+      <geom name="crate_post_2" type="box" size="0.03 0.03 0.370" pos="-0.475 0.315 0.514" material="crate_batten" />
+      <geom name="crate_post_3" type="box" size="0.03 0.03 0.370" pos="-0.475 -0.315 0.514" material="crate_batten" />
+      <geom name="crate_band_low_front" type="box" size="0.012 0.345 0.035" pos="-0.495 0 0.19" material="crate_batten" />
+      <geom name="crate_band_low_back" type="box" size="0.012 0.345 0.035" pos="0.495 0 0.19" material="crate_batten" />
+      <geom name="crate_band_low_left" type="box" size="0.505 0.012 0.035" pos="0 0.335 0.19" material="crate_batten" />
+      <geom name="crate_band_low_right" type="box" size="0.505 0.012 0.035" pos="0 -0.335 0.19" material="crate_batten" />
+      <geom name="crate_band_high_front" type="box" size="0.012 0.345 0.035" pos="-0.495 0 0.84" material="crate_batten" />
+      <geom name="crate_band_high_back" type="box" size="0.012 0.345 0.035" pos="0.495 0 0.84" material="crate_batten" />
+      <geom name="crate_band_high_left" type="box" size="0.505 0.012 0.035" pos="0 0.335 0.84" material="crate_batten" />
+      <geom name="crate_band_high_right" type="box" size="0.505 0.012 0.035" pos="0 -0.335 0.84" material="crate_batten" />
+    </body>
+
+    
+    <geom name="rack_wall_left_0" type="box" material="crate_batten" size="1.790 0.040 0.45" pos="0.750 1.500 0.45" /><geom name="rack_wall_left_1" type="box" material="crate_batten" size="0.040 3.040 0.45" pos="2.500 4.500 0.45" /><geom name="rack_wall_left_2" type="box" material="crate_batten" size="5.840 0.040 0.45" pos="8.300 7.500 0.45" /><geom name="rack_wall_left_3" type="box" material="crate_batten" size="0.040 3.040 0.45" pos="14.100 4.500 0.45" /><geom name="rack_wall_left_4" type="box" material="crate_batten" size="3.340 0.040 0.45" pos="17.400 1.500 0.45" /><geom name="rack_wall_left_5" type="box" material="crate_batten" size="0.040 3.940 0.45" pos="20.700 5.400 0.45" /><geom name="rack_wall_left_6" type="box" material="crate_batten" size="6.290 0.040 0.45" pos="26.950 9.300 0.45" /><geom name="rack_wall_right_0" type="box" material="crate_batten" size="3.290 0.040 0.45" pos="2.250 -1.500 0.45" /><geom name="rack_wall_right_1" type="box" material="crate_batten" size="0.040 3.040 0.45" pos="5.500 1.500 0.45" /><geom name="rack_wall_right_2" type="box" material="crate_batten" size="2.840 0.040 0.45" pos="8.300 4.500 0.45" /><geom name="rack_wall_right_3" type="box" material="crate_batten" size="0.040 3.040 0.45" pos="11.100 1.500 0.45" /><geom name="rack_wall_right_4" type="box" material="crate_batten" size="6.340 0.040 0.45" pos="17.400 -1.500 0.45" /><geom name="rack_wall_right_5" type="box" material="crate_batten" size="0.040 3.940 0.45" pos="23.700 2.400 0.45" /><geom name="rack_wall_right_6" type="box" material="crate_batten" size="4.790 0.040 0.45" pos="28.450 6.300 0.45" /><body name="box_0" quat="0.707107 0 0 0.707107" pos="3.250 2.300 0"><geom name="crate_box_0" type="box" material="crate_panel" size="0.2 0.3 0.45" pos="0 0 0.45" /></body><body name="box_1" quat="0.707107 0 0 0.707107" pos="4.750 3.900 0"><geom name="crate_box_1" type="box" material="crate_panel" size="0.2 0.3 0.45" pos="0 0 0.45" /></body><body name="box_2" quat="1.000000 0 0 0.000000" pos="20.200 1.050 0"><geom name="crate_box_2" type="box" material="crate_panel" size="0.2 0.2 0.45" pos="0 0 0.45" /></body><body name="box_3" quat="0.707107 0 0 0.707107" pos="22.950 2.400 0"><geom name="crate_box_3" type="box" material="crate_panel" size="0.2 0.3 0.45" pos="0 0 0.45" /></body><body name="box_4" quat="0.707107 0 0 0.707107" pos="21.450 4.900 0"><geom name="crate_box_4" type="box" material="crate_panel" size="0.2 0.3 0.45" pos="0 0 0.45" /></body><body name="agv" pos="4.000 6.450 0" quat="1.000000 0 0 0.000000">
+      <joint name="agv_slide" type="slide" axis="1 0 0" ref="0" />
+      <inertial pos="0 0 0.15" mass="80" diaginertia="2.0 6.5 7.5" />
+      <geom name="agv_chassis" type="box" size="0.45 0.25 0.070" pos="0 0 0.150" material="agv_body" />
+      <geom name="agv_bumper_front" type="box" size="0.012 0.26 0.030" pos="-0.460 0 0.110" material="agv_dark" />
+      <geom name="agv_bumper_back" type="box" size="0.012 0.26 0.030" pos="0.460 0 0.110" material="agv_dark" />
+      <geom name="agv_deck" type="box" size="0.43 0.24 0.012" pos="0 0 0.232" material="agv_deck" />
+      <geom name="agv_stripe_left" type="box" size="0.45 0.004 0.018" pos="0 0.252 0.170" material="agv_dark" />
+      <geom name="agv_stripe_right" type="box" size="0.45 0.004 0.018" pos="0 -0.252 0.170" material="agv_dark" />
+      <geom name="agv_wheel_fl" type="cylinder" size="0.070" fromto="-0.3 0.250 0.072 -0.3 0.280 0.072" material="agv_dark" />
+      <geom name="agv_wheel_fr" type="cylinder" size="0.070" fromto="-0.3 -0.280 0.072 -0.3 -0.250 0.072" material="agv_dark" />
+      <geom name="agv_wheel_bl" type="cylinder" size="0.070" fromto="0.3 0.250 0.072 0.3 0.280 0.072" material="agv_dark" />
+      <geom name="agv_wheel_br" type="cylinder" size="0.070" fromto="0.3 -0.280 0.072 0.3 -0.250 0.072" material="agv_dark" />
+      <geom name="agv_lidar" type="cylinder" size="0.07 0.025" pos="-0.32 0 0.269" material="agv_dark" />
+      <geom name="agv_beacon" type="cylinder" size="0.025 0.050" pos="0.34 0 0.294" material="agv_beacon" />
+    </body>
+  <body name="agv_1" pos="4.000 5.550 0" quat="1.000000 0 0 0.000000">
+      <joint name="agv_1_slide" type="slide" axis="1 0 0" ref="0" />
+      <inertial pos="0 0 0.15" mass="80" diaginertia="2.0 6.5 7.5" />
+      <geom name="agv_1_chassis" type="box" size="0.45 0.25 0.070" pos="0 0 0.150" material="agv_body" />
+      <geom name="agv_1_bumper_front" type="box" size="0.012 0.26 0.030" pos="-0.460 0 0.110" material="agv_dark" />
+      <geom name="agv_1_bumper_back" type="box" size="0.012 0.26 0.030" pos="0.460 0 0.110" material="agv_dark" />
+      <geom name="agv_1_deck" type="box" size="0.43 0.24 0.012" pos="0 0 0.232" material="agv_deck" />
+      <geom name="agv_1_stripe_left" type="box" size="0.45 0.004 0.018" pos="0 0.252 0.170" material="agv_dark" />
+      <geom name="agv_1_stripe_right" type="box" size="0.45 0.004 0.018" pos="0 -0.252 0.170" material="agv_dark" />
+      <geom name="agv_1_wheel_fl" type="cylinder" size="0.070" fromto="-0.3 0.250 0.072 -0.3 0.280 0.072" material="agv_dark" />
+      <geom name="agv_1_wheel_fr" type="cylinder" size="0.070" fromto="-0.3 -0.280 0.072 -0.3 -0.250 0.072" material="agv_dark" />
+      <geom name="agv_1_wheel_bl" type="cylinder" size="0.070" fromto="0.3 0.250 0.072 0.3 0.280 0.072" material="agv_dark" />
+      <geom name="agv_1_wheel_br" type="cylinder" size="0.070" fromto="0.3 -0.280 0.072 0.3 -0.250 0.072" material="agv_dark" />
+      <geom name="agv_1_lidar" type="cylinder" size="0.07 0.025" pos="-0.32 0 0.269" material="agv_dark" />
+      <geom name="agv_1_beacon" type="cylinder" size="0.025 0.050" pos="0.34 0 0.294" material="agv_beacon" />
+    </body>
+  <body name="agv_2" pos="12.600 -0.450 0" quat="1.000000 0 0 0.000000">
+      <joint name="agv_2_slide" type="slide" axis="1 0 0" ref="0" />
+      <inertial pos="0 0 0.15" mass="80" diaginertia="2.0 6.5 7.5" />
+      <geom name="agv_2_chassis" type="box" size="0.45 0.25 0.070" pos="0 0 0.150" material="agv_body" />
+      <geom name="agv_2_bumper_front" type="box" size="0.012 0.26 0.030" pos="-0.460 0 0.110" material="agv_dark" />
+      <geom name="agv_2_bumper_back" type="box" size="0.012 0.26 0.030" pos="0.460 0 0.110" material="agv_dark" />
+      <geom name="agv_2_deck" type="box" size="0.43 0.24 0.012" pos="0 0 0.232" material="agv_deck" />
+      <geom name="agv_2_stripe_left" type="box" size="0.45 0.004 0.018" pos="0 0.252 0.170" material="agv_dark" />
+      <geom name="agv_2_stripe_right" type="box" size="0.45 0.004 0.018" pos="0 -0.252 0.170" material="agv_dark" />
+      <geom name="agv_2_wheel_fl" type="cylinder" size="0.070" fromto="-0.3 0.250 0.072 -0.3 0.280 0.072" material="agv_dark" />
+      <geom name="agv_2_wheel_fr" type="cylinder" size="0.070" fromto="-0.3 -0.280 0.072 -0.3 -0.250 0.072" material="agv_dark" />
+      <geom name="agv_2_wheel_bl" type="cylinder" size="0.070" fromto="0.3 0.250 0.072 0.3 0.280 0.072" material="agv_dark" />
+      <geom name="agv_2_wheel_br" type="cylinder" size="0.070" fromto="0.3 -0.280 0.072 0.3 -0.250 0.072" material="agv_dark" />
+      <geom name="agv_2_lidar" type="cylinder" size="0.07 0.025" pos="-0.32 0 0.269" material="agv_dark" />
+      <geom name="agv_2_beacon" type="cylinder" size="0.025 0.050" pos="0.34 0 0.294" material="agv_beacon" />
+    </body>
+  <body name="agv_3" pos="22.200 8.250 0" quat="1.000000 0 0 0.000000">
+      <joint name="agv_3_slide" type="slide" axis="1 0 0" ref="0" />
+      <inertial pos="0 0 0.15" mass="80" diaginertia="2.0 6.5 7.5" />
+      <geom name="agv_3_chassis" type="box" size="0.45 0.25 0.070" pos="0 0 0.150" material="agv_body" />
+      <geom name="agv_3_bumper_front" type="box" size="0.012 0.26 0.030" pos="-0.460 0 0.110" material="agv_dark" />
+      <geom name="agv_3_bumper_back" type="box" size="0.012 0.26 0.030" pos="0.460 0 0.110" material="agv_dark" />
+      <geom name="agv_3_deck" type="box" size="0.43 0.24 0.012" pos="0 0 0.232" material="agv_deck" />
+      <geom name="agv_3_stripe_left" type="box" size="0.45 0.004 0.018" pos="0 0.252 0.170" material="agv_dark" />
+      <geom name="agv_3_stripe_right" type="box" size="0.45 0.004 0.018" pos="0 -0.252 0.170" material="agv_dark" />
+      <geom name="agv_3_wheel_fl" type="cylinder" size="0.070" fromto="-0.3 0.250 0.072 -0.3 0.280 0.072" material="agv_dark" />
+      <geom name="agv_3_wheel_fr" type="cylinder" size="0.070" fromto="-0.3 -0.280 0.072 -0.3 -0.250 0.072" material="agv_dark" />
+      <geom name="agv_3_wheel_bl" type="cylinder" size="0.070" fromto="0.3 0.250 0.072 0.3 0.280 0.072" material="agv_dark" />
+      <geom name="agv_3_wheel_br" type="cylinder" size="0.070" fromto="0.3 -0.280 0.072 0.3 -0.250 0.072" material="agv_dark" />
+      <geom name="agv_3_lidar" type="cylinder" size="0.07 0.025" pos="-0.32 0 0.269" material="agv_dark" />
+      <geom name="agv_3_beacon" type="cylinder" size="0.025 0.050" pos="0.34 0 0.294" material="agv_beacon" />
+    </body>
+  <body name="agv_4" pos="22.200 7.350 0" quat="1.000000 0 0 0.000000">
+      <joint name="agv_4_slide" type="slide" axis="1 0 0" ref="0" />
+      <inertial pos="0 0 0.15" mass="80" diaginertia="2.0 6.5 7.5" />
+      <geom name="agv_4_chassis" type="box" size="0.45 0.25 0.070" pos="0 0 0.150" material="agv_body" />
+      <geom name="agv_4_bumper_front" type="box" size="0.012 0.26 0.030" pos="-0.460 0 0.110" material="agv_dark" />
+      <geom name="agv_4_bumper_back" type="box" size="0.012 0.26 0.030" pos="0.460 0 0.110" material="agv_dark" />
+      <geom name="agv_4_deck" type="box" size="0.43 0.24 0.012" pos="0 0 0.232" material="agv_deck" />
+      <geom name="agv_4_stripe_left" type="box" size="0.45 0.004 0.018" pos="0 0.252 0.170" material="agv_dark" />
+      <geom name="agv_4_stripe_right" type="box" size="0.45 0.004 0.018" pos="0 -0.252 0.170" material="agv_dark" />
+      <geom name="agv_4_wheel_fl" type="cylinder" size="0.070" fromto="-0.3 0.250 0.072 -0.3 0.280 0.072" material="agv_dark" />
+      <geom name="agv_4_wheel_fr" type="cylinder" size="0.070" fromto="-0.3 -0.280 0.072 -0.3 -0.250 0.072" material="agv_dark" />
+      <geom name="agv_4_wheel_bl" type="cylinder" size="0.070" fromto="0.3 0.250 0.072 0.3 0.280 0.072" material="agv_dark" />
+      <geom name="agv_4_wheel_br" type="cylinder" size="0.070" fromto="0.3 -0.280 0.072 0.3 -0.250 0.072" material="agv_dark" />
+      <geom name="agv_4_lidar" type="cylinder" size="0.07 0.025" pos="-0.32 0 0.269" material="agv_dark" />
+      <geom name="agv_4_beacon" type="cylinder" size="0.025 0.050" pos="0.34 0 0.294" material="agv_beacon" />
+    </body>
+  </worldbody>
+</mujoco>

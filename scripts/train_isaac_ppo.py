@@ -27,6 +27,12 @@ if __name__ == "__main__":
     parser.add_argument("--action-acc-scale", type=float, default=None)
     parser.add_argument("--heading-scale", type=float, default=None)
     parser.add_argument("--yaw-rate-scale", type=float, default=None)
+    # Gait quality penalties are off by default; pass a negative value to enable.
+    parser.add_argument("--symmetry-scale", type=float, default=None)
+    parser.add_argument("--foot-flat-scale", type=float, default=None)
+    parser.add_argument("--foot-slip-scale", type=float, default=None)
+    parser.add_argument("--upright-pitch-scale", type=float, default=None)
+    parser.add_argument("--knee-bend-scale", type=float, default=None)
     AppLauncher.add_app_launcher_args(parser)
     args = parser.parse_args()
     args.headless = True
@@ -35,6 +41,8 @@ else:
     args = argparse.Namespace(
         iterations=600, num_envs=4096, seed=0, run_name="isaac_sim2sim",
         action_rate_scale=None, action_acc_scale=None, heading_scale=None, yaw_rate_scale=None,
+        symmetry_scale=None, foot_flat_scale=None, foot_slip_scale=None,
+        upright_pitch_scale=None, knee_bend_scale=None,
     )
 
 import numpy as np
@@ -74,6 +82,9 @@ MAX_TILT_COS = 0.5
 STANCE_RATIO = 0.56
 SWING_HEIGHT = 0.11
 FOOT_GROUND_Z = 0.0333
+KNEE_BEND_TARGET = 0.35
+# Per-leg mirror signs: hip pitch, hip roll, hip yaw, knee, ankle pitch, ankle roll.
+MIRROR_SIGN = (1.0, -1.0, -1.0, 1.0, 1.0, -1.0)
 
 REWARD_SCALES = {
     "tracking_lin_vel": 4.5,
@@ -99,6 +110,11 @@ REWARD_SCALES = {
     "heading": -3.0,
     "yaw_rate": -1.5,
     "stall": -1.5,
+    "leg_symmetry": 0.0,
+    "foot_flat": 0.0,
+    "foot_slip": 0.0,
+    "upright_pitch": 0.0,
+    "knee_bend": 0.0,
 }
 
 LEG_GAINS = {
@@ -197,6 +213,11 @@ class G1ToteCarryEnv(DirectRLEnv):
         self.phase = torch.zeros(n, device=dev)
         self.load = torch.zeros(n, device=dev)
         self.push_timer = torch.zeros(n, device=dev)
+        # Ring buffer of leg positions covering half a gait period.
+        self.half_period_steps = round(pi.GAIT_PERIOD / 2.0 / self.step_dt)
+        self.leg_history = torch.zeros(n, self.half_period_steps, len(spec.LEG_JOINTS), device=dev)
+        self.history_count = torch.zeros(n, dtype=torch.long, device=dev)
+        self.mirror_sign = torch.tensor(MIRROR_SIGN, device=dev)
         self.episode_sums = {k: torch.zeros(n, device=dev) for k in REWARD_SCALES}
 
     def _setup_scene(self):
@@ -291,6 +312,20 @@ class G1ToteCarryEnv(DirectRLEnv):
         self.fell = fell
         return fell, timeout
 
+    def _leg_symmetry_error(self, leg_pos):
+        env_ids = torch.arange(self.num_envs, device=self.device)
+        slot = self.history_count % self.half_period_steps
+        past = self.leg_history[env_ids, slot]  # written half a period ago
+        left, right = leg_pos[:, :6], leg_pos[:, 6:]
+        past_left, past_right = past[:, :6], past[:, 6:]
+        error = torch.cat(
+            [left - self.mirror_sign * past_right, right - self.mirror_sign * past_left], dim=-1
+        )
+        valid = self.history_count >= self.half_period_steps
+        self.leg_history[env_ids, slot] = leg_pos
+        self.history_count += 1
+        return (error ** 2).mean(dim=-1) * valid
+
     def _get_rewards(self):
         robot = self.robot
         resample = (self.episode_length_buf % 250 == 0) & (self.episode_length_buf > 0)
@@ -335,6 +370,12 @@ class G1ToteCarryEnv(DirectRLEnv):
         straight = cmd[:, 2].abs() < 0.1
         leg_pos = robot.data.joint_pos[:, self.leg_ids]
 
+        # World-frame horizontal components of each foot z axis (quat is w, x, y, z).
+        w, x, y, z = robot.data.body_quat_w[:, self.foot_body_ids].unbind(dim=-1)
+        foot_tilt = (2.0 * (x * z + w * y)) ** 2 + (2.0 * (y * z - w * x)) ** 2
+        foot_speed = (robot.data.body_lin_vel_w[:, self.foot_body_ids, :2] ** 2).sum(-1)
+        contact_count = contact.sum(dim=-1).clamp(min=1)
+
         terms = {
             "tracking_lin_vel": torch.exp(-((cmd[:, :2] - lin_b[:, :2]) ** 2).sum(-1) / 0.18),
             "forward_progress": torch.where(cmd[:, 0] > 0.1, lin_b[:, 0].clamp(-0.5, 1.0), torch.zeros_like(lin_b[:, 0])),
@@ -359,13 +400,22 @@ class G1ToteCarryEnv(DirectRLEnv):
             "heading": yaw.pow(2).clamp(max=1.0) * straight,
             "yaw_rate": ang_b[:, 2].pow(2).clamp(max=1.0) * straight,
             "stall": ((cmd[:, 0] > 0.1) & (lin_b[:, 0] < 0.25)).float(),
+            "leg_symmetry": self._leg_symmetry_error(leg_pos),
+            "foot_flat": (foot_tilt * contact).sum(-1) / contact_count,
+            "foot_slip": (foot_speed * contact).sum(-1) / contact_count,
+            # Penalize both forward and backward lean (either sign of projected gravity x).
+            "upright_pitch": gravity[:, 0] ** 2,
+            "knee_bend": ((leg_pos[:, [3, 9]] - KNEE_BEND_TARGET).clamp(min=0.0) ** 2).sum(-1),
         }
         reward = torch.zeros(self.num_envs, device=self.device)
         unfloored_penalty = torch.zeros(self.num_envs, device=self.device)
         for name, value in terms.items():
             scaled = value * REWARD_SCALES[name]
             self.episode_sums[name] += scaled
-            if name in ("action_rate", "action_acc", "heading", "yaw_rate"):
+            if name in (
+                "action_rate", "action_acc", "heading", "yaw_rate",
+                "leg_symmetry", "foot_flat", "foot_slip", "upright_pitch", "knee_bend",
+            ):
                 unfloored_penalty += scaled
             else:
                 reward += scaled
@@ -373,9 +423,10 @@ class G1ToteCarryEnv(DirectRLEnv):
         # Keep the floored part non-negative so ending an episode early is not profitable,
         # and apply the fall penalty on top of that.
         # Smoothness penalties must stay active even when the other terms are floored, and so
-        # must the heading penalties, so all of them are applied after the floor.
+        # must the heading and gait quality penalties, so all of them are applied after the floor.
         # The +6.0 survival offset covers the heading penalties (at most 4.5 at default scales),
-        # but very jerky actions or larger scales can still make a surviving step negative.
+        # but very jerky actions, larger scales or the gait quality penalties can still make a
+        # surviving step negative.
         reward = reward.clamp(min=0.0) + unfloored_penalty + 6.0
         reward = reward - 30.0 * self.fell.float()
         return reward
@@ -408,6 +459,8 @@ class G1ToteCarryEnv(DirectRLEnv):
         self.actions[env_ids] = 0.0
         self.prev_action[env_ids] = 0.0
         self.prev_prev_action[env_ids] = 0.0
+        self.leg_history[env_ids] = 0.0
+        self.history_count[env_ids] = 0
         for value in self.episode_sums.values():
             value[env_ids] = 0.0
 
@@ -475,8 +528,18 @@ def main():
     from isaaclab_rl.rsl_rl import RslRlVecEnvWrapper
     from rsl_rl.runners import OnPolicyRunner
 
-    for name in ("action_rate", "action_acc", "heading", "yaw_rate"):
-        value = getattr(args, f"{name}_scale")
+    overrides = {
+        "action_rate": args.action_rate_scale,
+        "action_acc": args.action_acc_scale,
+        "heading": args.heading_scale,
+        "yaw_rate": args.yaw_rate_scale,
+        "leg_symmetry": args.symmetry_scale,
+        "foot_flat": args.foot_flat_scale,
+        "foot_slip": args.foot_slip_scale,
+        "upright_pitch": args.upright_pitch_scale,
+        "knee_bend": args.knee_bend_scale,
+    }
+    for name, value in overrides.items():
         if value is not None:
             REWARD_SCALES[name] = value
     print(f"[isaac_sim2sim] reward scales: {REWARD_SCALES}", flush=True)

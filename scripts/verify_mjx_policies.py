@@ -70,6 +70,23 @@ class CarrySimulation:
         offset = np.array([c * spec.DEFAULT_TOTE_POS[0], s * spec.DEFAULT_TOTE_POS[0], spec.DEFAULT_TOTE_POS[2]])
         return np.array([d.qpos[0], d.qpos[1], 0.0]) + offset
 
+    TOTE_REACH = 0.3      # m, weight of the tote ahead of the torso
+
+    def load_tote(self, com_offset=(0.0, 0.0)):
+        """Weight of the carried tote on the torso, turning with the robot.
+
+        com_offset moves the centre of mass of the load (forward, left) from the carry point.
+        """
+        d = self.data
+        yaw = yaw_of(d.qpos[3:7])
+        c, s = np.cos(yaw), np.sin(yaw)
+        forward, left = self.TOTE_REACH + com_offset[0], com_offset[1]
+        rx, ry = c * forward - s * left, s * forward + c * left
+        weight = 9.81 * self.tote_mass
+        d.xfrc_applied[self.torso, 2] = -weight
+        d.xfrc_applied[self.torso, 3] = -weight * ry
+        d.xfrc_applied[self.torso, 4] = weight * rx
+
     def place_tote(self):
         """The tote is held by the hands, so it follows the commanded level carry pose."""
         d = self.data

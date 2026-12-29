@@ -16,3 +16,21 @@ outputs/isaac_logs/
 outputs/v7_work/
 outputs/isaac_v7.log
 outputs/isaac_v8.log
+
+# Local walking reference and data derived from it; not redistributed.
+outputs/reference_walk/
+
+# Third-party controller weights are downloaded locally and not committed.
+outputs/controller_compare/third_party/
+
+# Third-party SONIC weights and planner.
+outputs/sonic_work/third_party/
+
+# Run outputs stay local; the figures used in the README are copied to docs/.
+outputs/
+
+# Internal working notes, not part of the project.
+HANDOFF_STATE.md
+
+# Scene files written while a zigzag run is in progress.
+assets/_*.xml
