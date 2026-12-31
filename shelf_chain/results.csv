@@ -1,0 +1,289 @@
+controller,set,case,mass_kg,outcome,table_tries,offset_cm,worst_tilt_deg,touched_obstacle,time_s
+network_a,22,0,1,ok,1,7.9,43,False,78.5
+network_a,22,1,1,ok,1,7.6,43,False,92.5
+network_a,22,2,1,ok,2,6.8,47,False,117.4
+network_a,22,3,1,carry,,,58,False,35.5
+network_a,22,4,1,ok,1,3.0,26,False,88.6
+network_a,22,5,1,ok,1,4.6,29,False,81.2
+network_a,22,6,1,ok,1,22.7,35,False,82.0
+network_a,22,7,1,carry,,,58,False,67.1
+network_a,22,8,1,ok,1,6.7,44,False,92.7
+network_a,22,9,1,ok,1,9.9,35,False,82.0
+network_a,22,10,1,ok,1,6.8,38,False,88.4
+network_a,22,11,1,ok,1,8.3,37,False,84.2
+network_a,22,12,2.5,ok,2,15.7,43,False,130.7
+network_a,22,13,2.5,ok,5,4.6,33,False,136.3
+network_a,22,14,2.5,ok,3,8.2,38,False,109.7
+network_a,22,15,2.5,ok,1,4.6,46,False,112.6
+network_a,22,16,2.5,ok,1,1.1,42,False,76.8
+network_a,22,17,2.5,ok,1,7.0,42,False,80.2
+network_a,22,18,2.5,ok,2,12.1,35,False,97.0
+network_a,22,19,2.5,ok,1,11.5,48,False,86.5
+network_a,22,20,2.5,ok,1,4.7,36,False,81.9
+network_a,22,21,2.5,ok,3,15.8,29,False,141.4
+network_a,22,22,2.5,ok,1,5.2,40,False,103.3
+network_a,22,23,2.5,ok,4,5.4,33,False,130.6
+network_a,22,24,4,ok,2,1.9,29,False,104.3
+network_a,22,25,4,ok,2,9.8,32,False,106.4
+network_a,22,26,4,ok,5,10.2,36,False,127.2
+network_a,22,27,4,ok,1,6.4,41,False,101.4
+network_a,22,28,4,ok,4,5.8,36,False,144.0
+network_a,22,29,4,ok,1,7.1,27,False,95.4
+network_a,22,30,4,ok,2,6.6,30,False,113.8
+network_a,22,31,4,ok,2,0.9,33,False,111.9
+network_a,22,32,4,ok,1,2.4,24,False,82.3
+network_a,22,33,4,ok,1,4.2,30,False,94.8
+network_a,22,34,4,ok,1,2.8,43,False,81.0
+network_a,22,35,4,ok,2,11.1,37,False,96.7
+network_a,22,36,6,ok,2,3.1,38,False,101.0
+network_a,22,37,6,ok,2,6.5,34,False,105.4
+network_a,22,38,6,ok,2,7.4,35,False,151.0
+network_a,22,39,6,ok,1,10.0,40,False,125.1
+network_a,22,40,6,ok,2,7.3,42,False,98.7
+network_a,22,41,6,ok,2,5.9,41,False,109.9
+network_a,22,42,6,ok,2,3.0,42,False,102.2
+network_a,22,43,6,ok,1,9.2,46,False,107.2
+network_a,22,44,6,ok,1,8.0,49,False,96.1
+network_a,22,45,6,back out,,,59,False,29.4
+network_a,22,46,6,ok,1,4.6,35,False,100.5
+network_a,22,47,6,ok,2,2.5,52,False,120.7
+network_a,23,0,1,walk up,,,0,False,180.0
+network_a,23,1,1,ok,1,2.6,39,False,95.3
+network_a,23,2,1,ok,1,12.1,36,False,82.6
+network_a,23,3,1,ok,2,3.1,50,False,93.0
+network_a,23,4,1,ok,1,4.6,47,False,133.4
+network_a,23,5,1,ok,1,1.6,48,False,112.8
+network_a,23,6,1,ok,3,6.7,32,False,103.5
+network_a,23,7,1,ok,2,14.8,37,False,106.0
+network_a,23,8,1,ok,1,3.1,35,False,94.5
+network_a,23,9,1,ok,1,9.1,33,False,105.7
+network_a,23,10,1,ok,2,5.0,29,False,102.2
+network_a,23,11,1,ok,1,10.2,36,False,81.5
+network_a,23,12,2.5,ok,2,3.2,28,False,105.6
+network_a,23,13,2.5,ok,7,3.9,37,False,148.3
+network_a,23,14,2.5,pick,,,59,False,22.7
+network_a,23,15,2.5,ok,1,7.9,32,False,85.2
+network_a,23,16,2.5,ok,1,2.3,32,False,78.5
+network_a,23,17,2.5,ok,3,5.2,27,False,104.3
+network_a,23,18,2.5,to the table,,,34,False,147.3
+network_a,23,19,2.5,ok,1,18.3,33,False,105.2
+network_a,23,20,2.5,ok,1,10.9,24,False,93.6
+network_a,23,21,2.5,ok,6,7.3,27,False,145.4
+network_a,23,22,2.5,ok,1,3.1,31,False,89.9
+network_a,23,23,2.5,ok,1,3.0,35,False,92.2
+network_a,23,24,4,ok,1,9.8,35,False,101.7
+network_a,23,25,4,back out,,,58,False,30.0
+network_a,23,26,4,ok,2,2.2,26,False,119.3
+network_a,23,27,4,ok,2,9.7,36,False,117.9
+network_a,23,28,4,ok,1,3.2,29,False,80.6
+network_a,23,29,4,ok,5,4.5,37,False,142.2
+network_a,23,30,4,ok,1,8.3,33,True,108.4
+network_a,23,31,4,ok,7,11.3,54,False,158.6
+network_a,23,32,4,ok,1,4.6,33,False,93.0
+network_a,23,33,4,ok,1,5.9,29,False,95.0
+network_a,23,34,4,back out,,,57,False,16.7
+network_a,23,35,4,ok,4,3.3,34,False,121.5
+network_a,23,36,6,ok,2,3.2,34,False,97.2
+network_a,23,37,6,ok,3,10.9,35,False,102.7
+network_a,23,38,6,back out,,,43,False,47.6
+network_a,23,39,6,ok,3,11.4,26,False,102.7
+network_a,23,40,6,ok,1,3.5,35,False,94.1
+network_a,23,41,6,ok,2,4.0,30,False,101.0
+network_a,23,42,6,ok,2,3.5,40,False,104.5
+network_a,23,43,6,carry,,,58,False,33.6
+network_a,23,44,6,ok,1,10.2,26,False,82.2
+network_a,23,45,6,ok,2,5.5,49,False,147.6
+network_a,23,46,6,back out,,,56,False,81.4
+network_a,23,47,6,ok,1,2.7,38,True,85.0
+script_only,22,0,1,ok,1,9.4,33,False,79.8
+script_only,22,1,1,ok,1,7.8,26,False,89.8
+script_only,22,2,1,ok,1,1.0,39,False,103.2
+script_only,22,3,1,ok,1,14.9,33,False,85.1
+script_only,22,4,1,ok,1,0.7,23,False,91.3
+script_only,22,5,1,ok,1,1.6,22,False,78.1
+script_only,22,6,1,ok,1,1.5,20,False,80.1
+script_only,22,7,1,carry,,,39,False,114.2
+script_only,22,8,1,ok,2,0.9,33,False,101.5
+script_only,22,9,1,ok,1,2.3,36,False,80.0
+script_only,22,10,1,ok,1,5.3,30,False,84.5
+script_only,22,11,1,ok,1,10.3,35,False,85.4
+script_only,22,12,2.5,ok,1,8.8,38,False,116.1
+script_only,22,13,2.5,ok,1,5.0,31,False,81.3
+script_only,22,14,2.5,ok,2,2.9,31,True,101.5
+script_only,22,15,2.5,ok,2,4.2,45,False,125.1
+script_only,22,16,2.5,ok,1,4.4,23,False,81.0
+script_only,22,17,2.5,ok,2,2.6,36,False,109.3
+script_only,22,18,2.5,ok,1,14.3,37,False,83.6
+script_only,22,19,2.5,not on the table,1,21.8,41,False,84.9
+script_only,22,20,2.5,ok,1,5.3,28,False,81.0
+script_only,22,21,2.5,ok,2,1.6,35,True,118.5
+script_only,22,22,2.5,carry,,,42,False,130.5
+script_only,22,23,2.5,ok,1,11.2,29,False,80.2
+script_only,22,24,4,ok,2,3.5,38,False,97.4
+script_only,22,25,4,ok,1,2.6,33,False,93.2
+script_only,22,26,4,ok,3,1.6,39,False,99.9
+script_only,22,27,4,ok,1,1.1,30,False,113.8
+script_only,22,28,4,ok,2,4.7,35,False,111.1
+script_only,22,29,4,ok,1,1.9,39,False,96.5
+script_only,22,30,4,ok,1,6.0,33,False,103.3
+script_only,22,31,4,ok,1,7.4,38,True,100.9
+script_only,22,32,4,ok,1,7.7,32,False,78.7
+script_only,22,33,4,ok,1,7.2,40,False,95.0
+script_only,22,34,4,ok,1,5.0,30,False,82.5
+script_only,22,35,4,ok,1,4.3,37,False,84.9
+script_only,22,36,6,carry,,,59,False,33.6
+script_only,22,37,6,ok,3,3.7,28,False,111.9
+script_only,22,38,6,ok,1,5.4,28,False,131.2
+script_only,22,39,6,ok,1,6.9,33,False,123.0
+script_only,22,40,6,ok,2,4.5,28,False,94.1
+script_only,22,41,6,carry,,,38,False,129.9
+script_only,22,42,6,ok,3,2.6,33,False,106.2
+script_only,22,43,6,ok,3,1.1,36,False,124.9
+script_only,22,44,6,ok,1,7.0,34,False,94.8
+script_only,22,45,6,ok,2,4.1,43,False,104.2
+script_only,22,46,6,ok,1,1.4,54,False,98.5
+script_only,22,47,6,back out,,,58,False,46.3
+script_only,23,0,1,walk up,,,0,False,180.0
+script_only,23,1,1,ok,3,1.3,36,False,112.6
+script_only,23,2,1,ok,1,1.5,29,False,79.4
+script_only,23,3,1,ok,2,2.7,38,False,92.4
+script_only,23,4,1,ok,1,8.6,29,False,133.9
+script_only,23,5,1,ok,1,0.8,25,False,118.6
+script_only,23,6,1,not on the table,1,79.6,25,False,81.5
+script_only,23,7,1,ok,2,2.3,41,False,103.0
+script_only,23,8,1,ok,1,1.8,25,False,95.1
+script_only,23,9,1,ok,1,4.8,49,False,130.7
+script_only,23,10,1,ok,3,6.9,38,False,108.4
+script_only,23,11,1,ok,3,6.0,41,False,100.7
+script_only,23,12,2.5,ok,4,6.6,35,False,122.8
+script_only,23,13,2.5,ok,1,0.9,30,False,83.1
+script_only,23,14,2.5,ok,1,5.0,42,False,89.8
+script_only,23,15,2.5,ok,2,3.1,40,False,93.1
+script_only,23,16,2.5,ok,2,4.2,32,False,91.4
+script_only,23,17,2.5,ok,1,5.2,33,False,78.6
+script_only,23,18,2.5,carry,,,63,False,100.8
+script_only,23,19,2.5,ok,1,4.1,36,False,105.4
+script_only,23,20,2.5,carry,,,31,False,120.1
+script_only,23,21,2.5,carry,,,40,False,110.1
+script_only,23,22,2.5,ok,2,12.4,36,False,118.2
+script_only,23,23,2.5,ok,3,4.8,45,False,120.2
+script_only,23,24,4,not on the table,1,10.7,41,False,98.7
+script_only,23,25,4,back out,,,58,False,29.8
+script_only,23,26,4,ok,2,2.1,33,False,118.5
+script_only,23,27,4,ok,1,1.8,45,False,108.8
+script_only,23,28,4,ok,3,1.9,34,False,103.2
+script_only,23,29,4,ok,1,2.4,30,False,117.2
+script_only,23,30,4,ok,2,4.4,34,False,118.2
+script_only,23,31,4,ok,1,6.8,42,False,84.4
+script_only,23,32,4,ok,2,5.3,36,False,102.4
+script_only,23,33,4,ok,2,5.4,37,False,105.0
+script_only,23,34,4,pick,,,59,False,14.8
+script_only,23,35,4,pick,,,58,False,19.8
+script_only,23,36,6,ok,2,3.3,45,False,91.1
+script_only,23,37,6,ok,1,0.7,36,False,78.8
+script_only,23,38,6,back out,,,47,False,46.8
+script_only,23,39,6,ok,1,2.4,37,False,88.0
+script_only,23,40,6,ok,2,6.2,34,False,101.0
+script_only,23,41,6,ok,1,5.7,39,False,84.9
+script_only,23,42,6,ok,2,3.3,49,False,102.1
+script_only,23,43,6,carry,,,59,False,30.1
+script_only,23,44,6,ok,2,3.1,37,False,89.1
+script_only,23,45,6,ok,1,2.8,47,False,137.0
+script_only,23,46,6,ok,2,0.4,56,False,150.2
+script_only,23,47,6,carry,,,55,False,109.7
+network_b,22,0,1,ok,1,8.5,54,False,78.7
+network_b,22,1,1,carry,,,58,False,33.2
+network_b,22,2,1,ok,2,5.9,33,False,113.1
+network_b,22,3,1,ok,2,2.9,55,False,95.5
+network_b,22,4,1,ok,1,2.3,43,False,91.6
+network_b,22,5,1,ok,1,9.0,37,False,76.9
+network_b,22,6,1,not on the table,2,40.2,31,False,89.6
+network_b,22,7,1,ok,1,8.7,39,False,82.9
+network_b,22,8,1,ok,2,10.0,32,False,102.0
+network_b,22,9,1,ok,1,11.7,43,False,79.5
+network_b,22,10,1,ok,1,3.3,53,False,82.3
+network_b,22,11,1,ok,1,2.7,44,False,82.9
+network_b,22,12,2.5,ok,1,13.1,38,False,115.5
+network_b,22,13,2.5,ok,2,10.5,36,False,93.5
+network_b,22,14,2.5,ok,4,6.4,34,False,114.2
+network_b,22,15,2.5,not on the table,3,11.5,34,False,137.4
+network_b,22,16,2.5,not on the table,2,15.3,27,False,89.2
+network_b,22,17,2.5,ok,2,1.7,42,False,89.3
+network_b,22,18,2.5,ok,1,4.5,37,False,86.1
+network_b,22,19,2.5,ok,2,14.7,49,False,98.1
+network_b,22,20,2.5,ok,1,13.4,29,False,81.7
+network_b,22,21,2.5,ok,1,9.6,37,False,110.6
+network_b,22,22,2.5,ok,2,9.6,32,False,117.3
+network_b,22,23,2.5,back out,,,58,False,16.6
+network_b,22,24,4,ok,2,12.0,36,False,97.7
+network_b,22,25,4,ok,2,4.9,33,False,107.9
+network_b,22,26,4,ok,3,2.5,27,False,106.6
+network_b,22,27,4,ok,3,3.5,33,False,121.8
+network_b,22,28,4,ok,2,5.2,29,False,111.3
+network_b,22,29,4,ok,1,2.3,32,False,96.4
+network_b,22,30,4,ok,3,4.0,41,False,125.8
+network_b,22,31,4,ok,2,4.3,30,False,111.6
+network_b,22,32,4,ok,2,5.6,34,False,92.7
+network_b,22,33,4,ok,2,7.0,33,False,104.5
+network_b,22,34,4,pick,,,58,False,15.9
+network_b,22,35,4,ok,3,11.2,35,False,105.6
+network_b,22,36,6,ok,2,1.9,39,False,98.3
+network_b,22,37,6,ok,1,3.0,28,False,92.9
+network_b,22,38,6,ok,1,4.8,29,False,131.2
+network_b,22,39,6,ok,1,11.5,33,False,126.6
+network_b,22,40,6,ok,1,6.2,32,False,86.8
+network_b,22,41,6,ok,2,3.6,34,False,113.6
+network_b,22,42,6,back out,,,27,False,22.0
+network_b,22,43,6,ok,2,6.3,33,False,117.4
+network_b,22,44,6,ok,2,6.1,35,False,107.8
+network_b,22,45,6,back out,,,57,False,30.4
+network_b,22,46,6,back out,,,50,False,35.7
+network_b,22,47,6,carry,,,61,False,68.7
+network_b,23,0,1,walk up,,,0,False,180.0
+network_b,23,1,1,ok,2,5.6,39,False,103.5
+network_b,23,2,1,ok,1,6.5,45,False,79.6
+network_b,23,3,1,ok,1,9.4,33,False,80.8
+network_b,23,4,1,pick,,,60,False,68.5
+network_b,23,5,1,ok,4,9.0,28,False,145.7
+network_b,23,6,1,not on the table,1,53.1,30,False,79.9
+network_b,23,7,1,ok,4,0.3,34,False,129.3
+network_b,23,8,1,ok,1,12.1,32,False,93.4
+network_b,23,9,1,ok,1,3.3,36,False,100.6
+network_b,23,10,1,ok,2,0.6,45,False,100.6
+network_b,23,11,1,ok,3,3.8,36,False,100.3
+network_b,23,12,2.5,ok,4,6.3,42,False,128.8
+network_b,23,13,2.5,ok,1,1.0,27,False,80.1
+network_b,23,14,2.5,ok,1,2.3,34,False,89.8
+network_b,23,15,2.5,ok,2,1.2,38,False,96.5
+network_b,23,16,2.5,not on the table,1,12.5,41,False,79.2
+network_b,23,17,2.5,ok,1,4.9,45,False,78.4
+network_b,23,18,2.5,ok,2,9.7,40,False,89.9
+network_b,23,19,2.5,ok,1,8.2,56,False,102.2
+network_b,23,20,2.5,ok,2,1.6,30,False,104.5
+network_b,23,21,2.5,ok,2,3.9,39,False,91.3
+network_b,23,22,2.5,ok,1,6.4,35,False,90.1
+network_b,23,23,2.5,ok,1,7.3,47,False,92.6
+network_b,23,24,4,ok,3,14.0,31,False,122.4
+network_b,23,25,4,back out,,,58,False,31.3
+network_b,23,26,4,ok,1,15.7,34,False,108.5
+network_b,23,27,4,ok,2,2.8,36,False,118.6
+network_b,23,28,4,ok,5,2.4,32,False,126.4
+network_b,23,29,4,not on the table,2,14.7,31,False,107.8
+network_b,23,30,4,ok,3,9.2,35,False,131.2
+network_b,23,31,4,ok,2,3.3,51,False,96.9
+network_b,23,32,4,ok,2,3.8,33,False,104.1
+network_b,23,33,4,ok,4,3.2,40,False,133.1
+network_b,23,34,4,ok,3,6.9,50,False,104.6
+network_b,23,35,4,ok,2,3.9,42,False,96.5
+network_b,23,36,6,ok,2,0.8,42,False,92.9
+network_b,23,37,6,ok,2,4.2,34,False,89.7
+network_b,23,38,6,back out,,,38,False,45.8
+network_b,23,39,6,carry,,,59,False,51.8
+network_b,23,40,6,back out,,,59,False,31.1
+network_b,23,41,6,ok,5,3.8,31,False,137.2
+network_b,23,42,6,carry,,,54,False,40.9
+network_b,23,43,6,carry,,,59,False,40.5
+network_b,23,44,6,carry,,,60,False,41.8
+network_b,23,45,6,carry,,,50,False,84.7
+network_b,23,46,6,back out,,,59,False,78.4
+network_b,23,47,6,carry,,,59,False,48.7

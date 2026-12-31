@@ -1,7 +1,8 @@
 # Humanoid tote carry with ROS 2
 
 A Unitree G1 (29 DoF) carries a 2.5 kg tote down a warehouse aisle, goes around
-a pallet and gives way to a moving AGV. Everything runs in MuJoCo.
+a pallet and gives way to a moving AGV. A second task takes a crate from a shelf
+with the fingers. Everything runs in simulation.
 
 ![G1 carrying a tote past a pallet and an AGV](docs/demo.gif)
 
@@ -9,6 +10,19 @@ The project compares locomotion policies trained here (PPO in MJX and Isaac Lab)
 with NVIDIA SONIC, a pretrained whole-body controller. SONIC was not trained in
 this project; it drives the legs and waist, and the warehouse demo uses it.
 The arms always use classical bimanual control (damped least squares IK and PD).
+
+## Shelf pick and carry
+
+The robot takes a loose crate (1 to 6 kg) from a shelf with its fingers, carries it
+about 13 m between obstacles and puts it down on a table. A head depth camera finds
+the crate. This is a chain of skills on top of SONIC, with a small learned correction.
+
+![G1 picking a 6 kg crate from a shelf and carrying it to a table](docs/shelf_chain.gif)
+
+The clip shows one successful run. Over 96 random situations not used for tuning
+(MuJoCo), the crate ended level on the table in 85, against 78 without the learned
+correction, a gap that could be chance. Method, tables and limitations are in
+[shelf_chain](shelf_chain/).
 
 ## Results
 
